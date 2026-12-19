@@ -1,0 +1,372 @@
+{
+  "subject": "computer",
+  "lessons": {
+    "computer-a-machine": {
+      "cards": [
+        {
+          "emoji": "🤖",
+          "title": "A computer is a machine",
+          "text": "A machine helps us do work easily and fast.\nA computer is a machine. It works with electricity.",
+          "examples": []
+        },
+        {
+          "emoji": "🏠",
+          "title": "Machines at home",
+          "text": "We use many machines at home.",
+          "examples": [
+            {
+              "q": "Keeps us cool",
+              "a": "Fan 🌀"
+            },
+            {
+              "q": "Washes clothes",
+              "a": "Washing machine 🧺"
+            },
+            {
+              "q": "Shows cartoons",
+              "a": "Television 📺"
+            }
+          ]
+        },
+        {
+          "emoji": "⚡",
+          "title": "A computer is fast",
+          "text": "A computer works very fast.\nIt does not get tired.\nIt only does what we tell it.",
+          "examples": [
+            {
+              "q": "Can a computer think on its own?",
+              "a": "No, it follows our instructions."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "What does it do?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🌀 fan",
+              "a": "keeps us cool"
+            },
+            {
+              "q": "📺 TV",
+              "a": "shows cartoons"
+            },
+            {
+              "q": "🧺 washing machine",
+              "a": "washes clothes"
+            },
+            {
+              "q": "💻 computer",
+              "a": "helps us learn"
+            }
+          ]
+        }
+      ]
+    },
+    "parts-of-computer": {
+      "cards": [
+        {
+          "emoji": "🖥️",
+          "title": "Monitor",
+          "text": "The monitor looks like a TV.\nWe see pictures and words on it.",
+          "examples": []
+        },
+        {
+          "emoji": "🧠",
+          "title": "CPU",
+          "text": "The CPU is the brain of the computer.\nCPU means Central Processing Unit.",
+          "examples": []
+        },
+        {
+          "type": "info",
+          "emoji": "💻",
+          "title": "All the parts",
+          "pictures": "🖥️ ⌨️ 🖱️ 🔊 🖨️"
+        },
+        {
+          "emoji": "⌨️",
+          "title": "Keyboard and mouse",
+          "text": "We type with the keyboard.\nWe point and click with the mouse.",
+          "examples": []
+        },
+        {
+          "emoji": "🔊",
+          "title": "Speakers and printer",
+          "text": "Speakers give us sound.\nA printer prints on paper.",
+          "examples": [
+            {
+              "q": "Which part prints on paper?",
+              "a": "Printer"
+            },
+            {
+              "q": "Which part is the brain?",
+              "a": "CPU"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Part and job",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🖥️ Monitor",
+              "a": "shows pictures"
+            },
+            {
+              "q": "⌨️ Keyboard",
+              "a": "types letters"
+            },
+            {
+              "q": "🖱️ Mouse",
+              "a": "points and clicks"
+            },
+            {
+              "q": "🔊 Speaker",
+              "a": "gives sound"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "CPU",
+            "is",
+            "the",
+            "brain."
+          ]
+        }
+      ]
+    },
+    "uses-of-computer": {
+      "cards": [
+        {
+          "emoji": "🎨",
+          "title": "At home",
+          "text": "We can draw, play games, watch cartoons and listen to songs on a computer.",
+          "examples": []
+        },
+        {
+          "emoji": "🏫",
+          "title": "At school and work",
+          "text": "Teachers teach with computers.\nShops give bills. Hospitals keep records.\nRailway stations book tickets.",
+          "examples": [
+            {
+              "q": "Where do computers book train tickets?",
+              "a": "Railway station 🚉"
+            },
+            {
+              "q": "Where do computers keep records of patients?",
+              "a": "Hospital 🏥"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Where are computers used?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🏥 hospital",
+              "a": "patient records"
+            },
+            {
+              "q": "🚉 station",
+              "a": "train tickets"
+            },
+            {
+              "q": "🛒 shop",
+              "a": "bills"
+            },
+            {
+              "q": "🏫 school",
+              "a": "teaching"
+            }
+          ]
+        }
+      ]
+    },
+    "keyboard": {
+      "cards": [
+        {
+          "emoji": "⌨️",
+          "title": "The keyboard",
+          "text": "A keyboard has many keys.\nA to Z are alphabet keys. 0 to 9 are number keys.",
+          "examples": []
+        },
+        {
+          "emoji": "␣",
+          "title": "Special keys",
+          "text": "Spacebar: the longest key, gives a space.\nEnter: takes us to the next line.\nBackspace: rubs out the letter on the left.",
+          "examples": [
+            {
+              "q": "Which is the longest key?",
+              "a": "Spacebar"
+            },
+            {
+              "q": "Which key goes to the next line?",
+              "a": "Enter"
+            }
+          ]
+        },
+        {
+          "emoji": "⬆️",
+          "title": "Caps Lock and arrows",
+          "text": "Caps Lock types CAPITAL letters.\nThere are 4 arrow keys: up, down, left, right.",
+          "examples": [
+            {
+              "q": "How many arrow keys?",
+              "a": "4"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Which key?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "longest key",
+              "a": "Spacebar"
+            },
+            {
+              "q": "next line",
+              "a": "Enter"
+            },
+            {
+              "q": "rub out",
+              "a": "Backspace"
+            },
+            {
+              "q": "capital letters",
+              "a": "Caps Lock"
+            }
+          ]
+        }
+      ]
+    },
+    "mouse": {
+      "cards": [
+        {
+          "emoji": "🖱️",
+          "title": "The mouse",
+          "text": "A mouse has 2 buttons and a wheel.\nWe keep it on a mouse pad.\nThe arrow on the screen is the pointer.",
+          "examples": []
+        },
+        {
+          "emoji": "👆",
+          "title": "Click, double-click, drag",
+          "text": "Click: press the left button once.\nDouble-click: press it two times quickly.\nDrag: hold the button and move the mouse.",
+          "examples": [
+            {
+              "q": "Press two times quickly is…",
+              "a": "Double-click"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Mouse words",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "press once",
+              "a": "click"
+            },
+            {
+              "q": "press twice",
+              "a": "double-click"
+            },
+            {
+              "q": "hold and move",
+              "a": "drag"
+            },
+            {
+              "q": "arrow on screen",
+              "a": "pointer"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "How many buttons?",
+          "pictures": "🖱️🖱️"
+        }
+      ]
+    },
+    "care-of-computer": {
+      "cards": [
+        {
+          "emoji": "🧽",
+          "title": "Keep it clean",
+          "text": "Touch the computer with clean, dry hands.\nCover it with a dust cover.",
+          "examples": []
+        },
+        {
+          "emoji": "🚫",
+          "title": "Do not",
+          "text": "Do not eat or drink near the computer.\nDo not bang the keys.",
+          "examples": []
+        },
+        {
+          "emoji": "🪑",
+          "title": "Sit right",
+          "text": "Sit straight and a little away from the monitor.\nSwitch it off properly with an elder's help.",
+          "examples": [
+            {
+              "q": "Should we sit very close to the screen?",
+              "a": "No, it hurts our eyes."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Do or don't?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "clean hands",
+              "a": "✅ Do"
+            },
+            {
+              "q": "eat near it",
+              "a": "❌ Don't"
+            },
+            {
+              "q": "dust cover",
+              "a": "✅ Do it"
+            },
+            {
+              "q": "bang the keys",
+              "a": "❌ Never"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Keep",
+            "the",
+            "computer",
+            "clean."
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,876 @@
+{
+  "id": "computer",
+  "name": "Computer",
+  "nativeName": "कंप्यूटर",
+  "book": "Computer Basics",
+  "icon": "💻",
+  "theme": "computer",
+  "order": 5,
+  "chapters": [
+    {
+      "id": "computer-a-machine",
+      "number": 1,
+      "title": "Computer: A Machine",
+      "icon": "🤖",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "A computer is a ____.",
+          "options": [
+            "machine",
+            "toy",
+            "animal",
+            "plant"
+          ],
+          "answer": [
+            "machine"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these is a machine?",
+          "options": [
+            "Computer",
+            "Tree",
+            "Dog",
+            "Stone"
+          ],
+          "answer": [
+            "Computer"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which machine keeps us cool?",
+          "options": [
+            "Fan",
+            "Mixer",
+            "Washing machine",
+            "Iron"
+          ],
+          "answer": [
+            "Fan"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which machine washes clothes?",
+          "options": [
+            "Washing machine",
+            "Fan",
+            "Television",
+            "Mixer"
+          ],
+          "answer": [
+            "Washing machine"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which machine is used to talk to people far away?",
+          "options": [
+            "Mobile phone",
+            "Fan",
+            "Cooler",
+            "Iron"
+          ],
+          "answer": [
+            "Mobile phone"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which machine shows cartoons and news?",
+          "options": [
+            "Television",
+            "Fan",
+            "Iron",
+            "Mixer"
+          ],
+          "answer": [
+            "Television"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which machine helps us grind spices?",
+          "options": [
+            "Mixer",
+            "Fan",
+            "Computer",
+            "Cooler"
+          ],
+          "answer": [
+            "Mixer"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "A computer works with electricity.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "A computer can think on its own like us.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ],
+          "section": "Q. True or False",
+          "explain": "A computer only follows our instructions."
+        },
+        {
+          "type": "mcq",
+          "text": "A computer works very fast.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "A computer gets tired like us.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "fill",
+          "text": "A computer is a ____ (fast / slow) machine.",
+          "answer": [
+            "fast"
+          ],
+          "section": "Q. Fill in the blank"
+        }
+      ]
+    },
+    {
+      "id": "parts-of-computer",
+      "number": 2,
+      "title": "Parts of a Computer",
+      "icon": "🖥️",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Which part looks like a TV?",
+          "options": [
+            "Monitor",
+            "Mouse",
+            "Keyboard",
+            "CPU"
+          ],
+          "answer": [
+            "Monitor"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which part is called the brain of the computer?",
+          "options": [
+            "CPU",
+            "Monitor",
+            "Mouse",
+            "Speaker"
+          ],
+          "answer": [
+            "CPU"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which part has many keys?",
+          "options": [
+            "Keyboard",
+            "Mouse",
+            "Monitor",
+            "Speaker"
+          ],
+          "answer": [
+            "Keyboard"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which part looks like a little mouse?",
+          "options": [
+            "Mouse",
+            "Keyboard",
+            "CPU",
+            "Printer"
+          ],
+          "answer": [
+            "Mouse"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which part gives us sound?",
+          "options": [
+            "Speakers",
+            "Monitor",
+            "Mouse",
+            "Keyboard"
+          ],
+          "answer": [
+            "Speakers"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which part prints on paper?",
+          "options": [
+            "Printer",
+            "Monitor",
+            "Mouse",
+            "CPU"
+          ],
+          "answer": [
+            "Printer"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "We see pictures and words on the ____.",
+          "options": [
+            "monitor",
+            "mouse",
+            "keyboard",
+            "CPU"
+          ],
+          "answer": [
+            "monitor"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "We type letters with the ____.",
+          "options": [
+            "keyboard",
+            "monitor",
+            "speaker",
+            "printer"
+          ],
+          "answer": [
+            "keyboard"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "What is the full name of CPU?",
+          "options": [
+            "Central Processing Unit",
+            "Computer Play Unit",
+            "Colour Picture Unit",
+            "Central Printing Unit"
+          ],
+          "answer": [
+            "Central Processing Unit"
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "fill",
+          "text": "The ____ is the brain of the computer.",
+          "answer": [
+            "CPU"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "The monitor looks like a TV.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        }
+      ]
+    },
+    {
+      "id": "uses-of-computer",
+      "number": 3,
+      "title": "Uses of a Computer",
+      "icon": "🎨",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "We can ____ pictures on a computer.",
+          "options": [
+            "draw",
+            "eat",
+            "cook",
+            "plant"
+          ],
+          "answer": [
+            "draw"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these can we do on a computer?",
+          "options": [
+            "Play games",
+            "Eat food",
+            "Take a bath",
+            "Sleep"
+          ],
+          "answer": [
+            "Play games"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Where are computers used to book train tickets?",
+          "options": [
+            "Railway station",
+            "Garden",
+            "River",
+            "Forest"
+          ],
+          "answer": [
+            "Railway station"
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Where are computers used to keep records of patients?",
+          "options": [
+            "Hospital",
+            "Park",
+            "Farm",
+            "Zoo"
+          ],
+          "answer": [
+            "Hospital"
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Where are computers used to give bills?",
+          "options": [
+            "Shops",
+            "Rivers",
+            "Mountains",
+            "Gardens"
+          ],
+          "answer": [
+            "Shops"
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "On a computer we can watch ____.",
+          "options": [
+            "cartoons",
+            "rain",
+            "stars",
+            "birds outside"
+          ],
+          "answer": [
+            "cartoons"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "We can listen to songs on a computer.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "A computer can cook food for us.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "Teachers use computers in schools.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "We can learn new things on a computer.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        }
+      ]
+    },
+    {
+      "id": "keyboard",
+      "number": 4,
+      "title": "The Keyboard",
+      "icon": "⌨️",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Which key gives a space between two words?",
+          "options": [
+            "Spacebar",
+            "Enter",
+            "Shift",
+            "Backspace"
+          ],
+          "answer": [
+            "Spacebar"
+          ],
+          "section": "Q. Name it",
+          "explain": "The spacebar is the longest key."
+        },
+        {
+          "type": "mcq",
+          "text": "Which is the longest key on the keyboard?",
+          "options": [
+            "Spacebar",
+            "Enter",
+            "Delete",
+            "Tab"
+          ],
+          "answer": [
+            "Spacebar"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which key takes us to the next line?",
+          "options": [
+            "Enter",
+            "Spacebar",
+            "Backspace",
+            "Shift"
+          ],
+          "answer": [
+            "Enter"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which key rubs out the letter on its left?",
+          "options": [
+            "Backspace",
+            "Enter",
+            "Spacebar",
+            "Caps Lock"
+          ],
+          "answer": [
+            "Backspace"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which key types CAPITAL letters?",
+          "options": [
+            "Caps Lock",
+            "Spacebar",
+            "Enter",
+            "Backspace"
+          ],
+          "answer": [
+            "Caps Lock"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Which keys move the cursor up, down, left and right?",
+          "options": [
+            "Arrow keys",
+            "Number keys",
+            "Spacebar",
+            "Enter"
+          ],
+          "answer": [
+            "Arrow keys"
+          ],
+          "section": "Q. Name it"
+        },
+        {
+          "type": "mcq",
+          "text": "Keys with A to Z are called ____ keys.",
+          "options": [
+            "alphabet",
+            "number",
+            "arrow",
+            "space"
+          ],
+          "answer": [
+            "alphabet"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Keys with 0 to 9 are called ____ keys.",
+          "options": [
+            "number",
+            "alphabet",
+            "arrow",
+            "enter"
+          ],
+          "answer": [
+            "number"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "fill",
+          "text": "How many arrow keys are there on a keyboard?",
+          "answer": [
+            "4",
+            "four"
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "We use the keyboard to type.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        }
+      ]
+    },
+    {
+      "id": "mouse",
+      "number": 5,
+      "title": "The Mouse",
+      "icon": "🖱️",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "How many buttons does a mouse usually have?",
+          "options": [
+            "2",
+            "1",
+            "5",
+            "10"
+          ],
+          "answer": [
+            "2"
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Pressing the left button once is called ____.",
+          "options": [
+            "click",
+            "type",
+            "drag",
+            "print"
+          ],
+          "answer": [
+            "click"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Pressing the left button two times quickly is called ____.",
+          "options": [
+            "double-click",
+            "single click",
+            "drag",
+            "type"
+          ],
+          "answer": [
+            "double-click"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "The small arrow on the screen that moves with the mouse is the ____.",
+          "options": [
+            "pointer",
+            "keyboard",
+            "printer",
+            "CPU"
+          ],
+          "answer": [
+            "pointer"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "A mouse is kept on a ____.",
+          "options": [
+            "mouse pad",
+            "pillow",
+            "plate",
+            "chair"
+          ],
+          "answer": [
+            "mouse pad"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Holding the button and moving the mouse is called ____.",
+          "options": [
+            "drag",
+            "click",
+            "type",
+            "space"
+          ],
+          "answer": [
+            "drag"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "The mouse has a ____ in the middle to scroll up and down.",
+          "options": [
+            "wheel",
+            "key",
+            "screen",
+            "tail"
+          ],
+          "answer": [
+            "wheel"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "A mouse helps us point and click on the screen.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "The computer mouse eats cheese.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ],
+          "section": "Q. True or False"
+        }
+      ]
+    },
+    {
+      "id": "care-of-computer",
+      "number": 6,
+      "title": "Taking Care of a Computer",
+      "icon": "🧽",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "We should eat and drink near the computer.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ],
+          "section": "Q. True or False",
+          "explain": "Food and water can spoil the computer."
+        },
+        {
+          "type": "mcq",
+          "text": "We should touch the computer with clean, dry hands.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "We should cover the computer with a dust cover.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "We should bang the keys hard.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "We should switch off the computer properly after use.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "We should sit straight while using a computer.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "section": "Q. True or False"
+        },
+        {
+          "type": "mcq",
+          "text": "We should sit very close to the monitor.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ],
+          "section": "Q. True or False",
+          "explain": "Sit a little away to keep your eyes safe."
+        },
+        {
+          "type": "mcq",
+          "text": "We should touch the computer with ____ hands.",
+          "options": [
+            "clean and dry",
+            "wet",
+            "dirty",
+            "oily"
+          ],
+          "answer": [
+            "clean and dry"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "A computer room should be ____.",
+          "options": [
+            "clean and dust-free",
+            "dusty",
+            "wet",
+            "full of food"
+          ],
+          "answer": [
+            "clean and dust-free"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Who should help us switch on the computer?",
+          "options": [
+            "A teacher or an elder",
+            "Nobody",
+            "A pet",
+            "A stranger"
+          ],
+          "answer": [
+            "A teacher or an elder"
+          ],
+          "section": "Q. Answer the question"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,945 @@
+{
+  "subject": "maths",
+  "lessons": {
+    "finding-the-furry-cat": {
+      "cards": [
+        {
+          "emoji": "🐱",
+          "title": "Where is the cat?",
+          "text": "Words like on, under, inside, outside, above and below tell us WHERE something is.",
+          "examples": []
+        },
+        {
+          "emoji": "📦",
+          "title": "Inside and outside",
+          "text": "The ball is INSIDE the box.\nThe shoes are OUTSIDE the room.",
+          "examples": [
+            {
+              "q": "Where do we throw garbage?",
+              "a": "Inside the dustbin 🗑️"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🐱",
+          "title": "Look and say",
+          "text": "The cat is ON the bed. The ball is UNDER the table.",
+          "pictures": "🐱🛏️   ⚽⬇️🪑"
+        },
+        {
+          "emoji": "🌳",
+          "title": "On and under",
+          "text": "Birds sit ON the tree.\nThe boy sits UNDER the tree.",
+          "examples": [
+            {
+              "q": "The cat hides ___ the mat.",
+              "a": "under"
+            }
+          ]
+        },
+        {
+          "emoji": "🇮🇳",
+          "title": "Above and below",
+          "text": "Our eyebrows are ABOVE our eyes.\nOur mouth is BELOW our nose.\nTiranga: saffron on top, white in the middle, green below.",
+          "examples": [
+            {
+              "q": "Which colour is at the top of the tiranga?",
+              "a": "Saffron"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Match the opposites",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "inside",
+              "a": "outside"
+            },
+            {
+              "q": "above",
+              "a": "below"
+            },
+            {
+              "q": "on",
+              "a": "under"
+            },
+            {
+              "q": "near",
+              "a": "far"
+            }
+          ]
+        }
+      ]
+    },
+    "what-is-long-what-is-round": {
+      "cards": [
+        {
+          "emoji": "⚽",
+          "title": "Round things",
+          "text": "A ball, an orange and a bangle are round.\nRound things can ROLL.",
+          "examples": []
+        },
+        {
+          "emoji": "✏️",
+          "title": "Long things",
+          "text": "A pencil, a ruler and a stick are long.",
+          "examples": [
+            {
+              "q": "Pencil — long or round?",
+              "a": "Long"
+            },
+            {
+              "q": "Orange — long or round?",
+              "a": "Round"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🔎",
+          "title": "Round or long?",
+          "text": "Round: ⚽ 🍊 🍩 🪙\nLong: ✏️ 📏 🥢 🐍",
+          "pictures": "⚽🍊🍩   ✏️📏🥢"
+        },
+        {
+          "emoji": "📦",
+          "title": "Roll or slide?",
+          "text": "A ball rolls. A book slides.\nA glass can do both!",
+          "examples": [
+            {
+              "q": "Does a carrom striker roll or slide?",
+              "a": "Slide"
+            }
+          ]
+        },
+        {
+          "emoji": "🥁",
+          "title": "Wise Grandmother",
+          "text": "Grandmother put the lamb in a round dholak.\nThe dholak rolled fast and the wolf could not catch her!",
+          "examples": []
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Same shape",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "⚽ ball",
+              "a": "🍊 orange"
+            },
+            {
+              "q": "🧢 birthday cap",
+              "a": "🍦 cone"
+            },
+            {
+              "q": "📦 matchbox",
+              "a": "🧱 brick"
+            },
+            {
+              "q": "🥫 tin",
+              "a": "🥛 glass"
+            }
+          ]
+        }
+      ]
+    },
+    "mango-treat": {
+      "cards": [
+        {
+          "emoji": "🥭",
+          "title": "Counting 1 to 9",
+          "text": "One more bird joined each time: 1, 2, 3, 4, 5, 6, 7, 8, 9.",
+          "examples": [
+            {
+              "q": "1 more than 4 is…",
+              "a": "5"
+            },
+            {
+              "q": "1 more than 8 is…",
+              "a": "9"
+            }
+          ]
+        },
+        {
+          "emoji": "🔢",
+          "title": "Missing numbers",
+          "text": "Numbers go in order. Find the one that is missing.",
+          "examples": [
+            {
+              "q": "4, 5, 6, __, 8",
+              "a": "7"
+            },
+            {
+              "q": "1, 2, __, 4",
+              "a": "3"
+            }
+          ]
+        },
+        {
+          "emoji": "⚖️",
+          "title": "More, less, same",
+          "text": "5 children and 3 pencils → pencils are LESS.\n4 cups and 4 spoons → they are the SAME.",
+          "examples": [
+            {
+              "q": "Which is bigger, 9 or 6?",
+              "a": "9"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the birds",
+          "pictures": "🐦🐦🐦🐦🐦🐦🐦"
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the mangoes",
+          "pictures": "🥭🥭🥭🥭🥭"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Number and name",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "3",
+              "a": "three"
+            },
+            {
+              "q": "5",
+              "a": "five"
+            },
+            {
+              "q": "7",
+              "a": "seven"
+            },
+            {
+              "q": "9",
+              "a": "nine"
+            }
+          ]
+        }
+      ]
+    },
+    "making-10": {
+      "cards": [
+        {
+          "emoji": "0️⃣",
+          "title": "Zero",
+          "text": "Zero means nothing. Gola monkey lost all 4 buttons: 0 buttons left.",
+          "examples": [
+            {
+              "q": "How many suns at night?",
+              "a": "0"
+            }
+          ]
+        },
+        {
+          "emoji": "🔟",
+          "title": "Making 10",
+          "text": "Two numbers can join to make 10. Use your fingers!",
+          "examples": [
+            {
+              "q": "1 + __ = 10",
+              "a": "9"
+            },
+            {
+              "q": "6 + __ = 10",
+              "a": "4"
+            },
+            {
+              "q": "5 + __ = 10",
+              "a": "5"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🖐️",
+          "title": "Ten fingers",
+          "text": "5 fingers on one hand + 5 on the other = 10!",
+          "pictures": "🖐️➕🖐️🟰🔟"
+        },
+        {
+          "emoji": "✋",
+          "title": "Making 5",
+          "text": "",
+          "examples": [
+            {
+              "q": "2 + __ = 5",
+              "a": "3"
+            },
+            {
+              "q": "4 + __ = 5",
+              "a": "1"
+            }
+          ]
+        },
+        {
+          "emoji": "🍊",
+          "title": "Numbers 11 to 19",
+          "text": "10 and 1 is 11. 10 and 5 is 15. 10 and 9 is 19.",
+          "examples": [
+            {
+              "q": "10 and 3 is…",
+              "a": "13"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the ladybugs",
+          "pictures": "🐞🐞🐞🐞🐞🐞"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Pairs that make 10",
+          "text": "Tap a number, then the number that makes 10 with it.",
+          "pairs": [
+            {
+              "q": "1",
+              "a": "9"
+            },
+            {
+              "q": "3",
+              "a": "7"
+            },
+            {
+              "q": "4",
+              "a": "6"
+            },
+            {
+              "q": "2",
+              "a": "8"
+            }
+          ]
+        }
+      ]
+    },
+    "vegetable-farm": {
+      "cards": [
+        {
+          "emoji": "➕",
+          "title": "Adding",
+          "text": "Adding means putting together.\nCount the first number, then count on.",
+          "examples": [
+            {
+              "q": "7 + 5",
+              "a": "12"
+            },
+            {
+              "q": "9 + 4",
+              "a": "13"
+            },
+            {
+              "q": "12 + 6",
+              "a": "18"
+            }
+          ]
+        },
+        {
+          "emoji": "➖",
+          "title": "Taking away",
+          "text": "Subtracting means taking away.\nCount back from the bigger number.",
+          "examples": [
+            {
+              "q": "15 − 9",
+              "a": "6"
+            },
+            {
+              "q": "16 − 4",
+              "a": "12"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🥕",
+          "title": "Add with pictures",
+          "text": "3 carrots and 2 carrots make 5 carrots.",
+          "pictures": "🥕🥕🥕 ➕ 🥕🥕 🟰 5"
+        },
+        {
+          "emoji": "🚌",
+          "title": "Story sums",
+          "text": "Read the story, then add or take away.",
+          "examples": [
+            {
+              "q": "12 bananas, ate some, 5 left. How many eaten?",
+              "a": "7"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the tomatoes",
+          "pictures": "🍅🍅🍅🍅🍅🍅🍅🍅"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Match the sums",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "7 + 5",
+              "a": "12"
+            },
+            {
+              "q": "8 + 8",
+              "a": "16"
+            },
+            {
+              "q": "15 − 9",
+              "a": "6"
+            },
+            {
+              "q": "14 − 7",
+              "a": "7"
+            }
+          ]
+        }
+      ]
+    },
+    "fun-with-numbers": {
+      "cards": [
+        {
+          "emoji": "🔟",
+          "title": "Tens",
+          "text": "10 oranges fill one box.\n2 boxes = 20, 3 boxes = 30, 4 boxes = 40.",
+          "examples": [
+            {
+              "q": "How many tens in 40?",
+              "a": "4"
+            }
+          ]
+        },
+        {
+          "emoji": "🔢",
+          "title": "Numbers 21 to 50",
+          "text": "21 twenty-one, 35 thirty-five, 48 forty-eight.",
+          "examples": [
+            {
+              "q": "Thirty Five in numbers",
+              "a": "35"
+            },
+            {
+              "q": "Just after 29",
+              "a": "30"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "📦",
+          "title": "Tens and ones",
+          "text": "34 = 3 tens and 4 ones.",
+          "pictures": "🔟🔟🔟 + 1️⃣1️⃣1️⃣1️⃣"
+        },
+        {
+          "emoji": "💯",
+          "title": "Numbers up to 99",
+          "text": "2 tens and 7 ones make 27.",
+          "examples": [
+            {
+              "q": "Which is bigger, 52 or 25?",
+              "a": "52"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Number and words",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "21",
+              "a": "twenty-one"
+            },
+            {
+              "q": "35",
+              "a": "thirty-five"
+            },
+            {
+              "q": "48",
+              "a": "forty-eight"
+            },
+            {
+              "q": "60",
+              "a": "sixty"
+            }
+          ]
+        }
+      ]
+    },
+    "utsav": {
+      "cards": [
+        {
+          "emoji": "🪁",
+          "title": "Patterns",
+          "text": "A pattern repeats again and again. Find the rule and continue it.",
+          "examples": [
+            {
+              "q": "🔴 🔵 🔴 🔵 🔴 __",
+              "a": "🔵"
+            }
+          ]
+        },
+        {
+          "emoji": "🔢",
+          "title": "Number patterns",
+          "text": "Count in 2s, 5s or 10s.",
+          "examples": [
+            {
+              "q": "2, 4, 6, 8, __",
+              "a": "10"
+            },
+            {
+              "q": "5, 10, 15, __",
+              "a": "20"
+            },
+            {
+              "q": "10, 20, 30, __",
+              "a": "40"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🔁",
+          "title": "Find the rule",
+          "text": "Look at what repeats.",
+          "pictures": "🔺🟦🔺🟦🔺🟦",
+          "examples": [
+            {
+              "q": "🌙⭐⭐🌙⭐⭐🌙 __",
+              "a": "⭐"
+            }
+          ]
+        },
+        {
+          "emoji": "🌾",
+          "title": "Festivals",
+          "text": "Makar Sankranti, Pongal, Bihu and Lohri celebrate the harvest. We see many patterns in kolam and rangoli.",
+          "examples": []
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "What comes next?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "2, 4, 6, __",
+              "a": "8"
+            },
+            {
+              "q": "5, 10, 15, __",
+              "a": "20"
+            },
+            {
+              "q": "10, 20, 30, __",
+              "a": "40"
+            },
+            {
+              "q": "1, 3, 5, __",
+              "a": "7"
+            }
+          ]
+        }
+      ]
+    },
+    "how-do-i-spend-my-day": {
+      "cards": [
+        {
+          "emoji": "🌅",
+          "title": "Morning",
+          "text": "The sun rises. We wake up, brush, bathe and eat breakfast.",
+          "examples": []
+        },
+        {
+          "emoji": "🌞",
+          "title": "Afternoon and evening",
+          "text": "Afternoon: the sun is high, we have lunch.\nEvening: the sun sets, we play.",
+          "examples": []
+        },
+        {
+          "emoji": "🌙",
+          "title": "Night",
+          "text": "We see the moon and stars. We eat dinner and sleep.",
+          "examples": [
+            {
+              "q": "When do we see stars?",
+              "a": "Night"
+            }
+          ]
+        },
+        {
+          "emoji": "☔",
+          "title": "Seasons",
+          "text": "Summer is hot. Winter is cold. Monsoon brings rain. Spring brings flowers.",
+          "examples": [
+            {
+              "q": "When do we need an umbrella?",
+              "a": "Monsoon"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "When do we do it?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🪥 Brush teeth",
+              "a": "Morning"
+            },
+            {
+              "q": "🍱 Lunch",
+              "a": "Afternoon"
+            },
+            {
+              "q": "⚽ Play",
+              "a": "Evening"
+            },
+            {
+              "q": "😴 Sleep",
+              "a": "Night"
+            }
+          ]
+        }
+      ]
+    },
+    "how-many-times": {
+      "cards": [
+        {
+          "emoji": "🎠",
+          "title": "Groups",
+          "text": "2 + 2 + 2 + 2 means 4 groups of 2.\nWe say 4 times 2 = 8.",
+          "examples": []
+        },
+        {
+          "emoji": "✖️",
+          "title": "Times",
+          "text": "",
+          "examples": [
+            {
+              "q": "3 + 3 + 3 =",
+              "a": "9 (3 times 3)"
+            },
+            {
+              "q": "6 times 3 =",
+              "a": "18"
+            },
+            {
+              "q": "4 times 5 =",
+              "a": "20"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🍪",
+          "title": "Groups of 3",
+          "text": "4 plates with 3 cookies each.\n3 + 3 + 3 + 3 = 12 → 4 times 3 = 12",
+          "pictures": "🍪🍪🍪 🍪🍪🍪 🍪🍪🍪 🍪🍪🍪"
+        },
+        {
+          "emoji": "🚲",
+          "title": "Story",
+          "text": "A cycle has 2 wheels. 3 cycles have 2 + 2 + 2 = 6 wheels.",
+          "examples": []
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "How many cycles?",
+          "pictures": "🚲🚲🚲🚲"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Match the times",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "2 times 5",
+              "a": "10"
+            },
+            {
+              "q": "3 times 3",
+              "a": "9"
+            },
+            {
+              "q": "4 times 2",
+              "a": "8"
+            },
+            {
+              "q": "6 times 3",
+              "a": "18"
+            }
+          ]
+        }
+      ]
+    },
+    "how-much-can-we-spend": {
+      "cards": [
+        {
+          "emoji": "🪙",
+          "title": "Coins and notes",
+          "text": "Coins: ₹1, ₹2, ₹5, ₹10.\nNotes: ₹10, ₹20, ₹50, ₹100.",
+          "examples": []
+        },
+        {
+          "emoji": "🛒",
+          "title": "Paying",
+          "text": "₹20 = 4 coins of ₹5 = 2 notes of ₹10.",
+          "examples": [
+            {
+              "q": "₹10 + ₹10 + ₹5",
+              "a": "₹25"
+            },
+            {
+              "q": "Car ₹14, Riya has ₹10. How much more?",
+              "a": "₹4"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🪙",
+          "title": "Make ₹10",
+          "text": "₹5 + ₹5 = ₹10\n₹2 + ₹2 + ₹2 + ₹2 + ₹2 = ₹10"
+        },
+        {
+          "emoji": "🐷",
+          "title": "Saving",
+          "text": "Saving money is a good habit. Keep coins in a gullak.",
+          "examples": []
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Same money",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "₹5 + ₹5",
+              "a": "₹10"
+            },
+            {
+              "q": "₹10 + ₹10",
+              "a": "₹20"
+            },
+            {
+              "q": "₹20 + ₹5",
+              "a": "₹25"
+            },
+            {
+              "q": "₹2 + ₹1",
+              "a": "₹3"
+            }
+          ]
+        }
+      ]
+    },
+    "so-many-toys": {
+      "cards": [
+        {
+          "emoji": "🧸",
+          "title": "More, less, equal",
+          "text": "5 dolls and 3 cars → dolls are MORE.\n2 and 6 → 2 is LESS.\n4 and 4 → EQUAL.",
+          "examples": []
+        },
+        {
+          "emoji": "🕵️",
+          "title": "Who am I?",
+          "text": "Read the clue and think.",
+          "examples": [
+            {
+              "q": "Just before 40",
+              "a": "39"
+            },
+            {
+              "q": "3 more than 8",
+              "a": "11"
+            },
+            {
+              "q": "Add 5 to me and get 24",
+              "a": "19"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🧸",
+          "title": "Compare",
+          "text": "🧸🧸🧸🧸🧸 and 🚗🚗🚗\nTeddies are MORE than cars."
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the teddies",
+          "pictures": "🧸🧸🧸🧸🧸"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Who am I?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "Just after 35",
+              "a": "36"
+            },
+            {
+              "q": "Just before 40",
+              "a": "39"
+            },
+            {
+              "q": "3 more than 8",
+              "a": "11"
+            },
+            {
+              "q": "Between 44 and 46",
+              "a": "45"
+            }
+          ]
+        }
+      ]
+    },
+    "dodging-tables": {
+      "cards": [
+        {
+          "emoji": "✖️",
+          "title": "Tables 2 to 10",
+          "text": "Multiplication is quick adding.\n3 × 6 means 6 + 6 + 6 = 18.",
+          "examples": []
+        },
+        {
+          "emoji": "🧠",
+          "title": "Easy tricks",
+          "text": "× 10: put a 0 at the end (7 × 10 = 70).\n× 5: answers end in 5 or 0.\n× 2: double the number.",
+          "examples": [
+            {
+              "q": "10 × 7",
+              "a": "70"
+            },
+            {
+              "q": "5 × 9",
+              "a": "45"
+            },
+            {
+              "q": "2 × 8",
+              "a": "16"
+            }
+          ]
+        },
+        {
+          "emoji": "🎯",
+          "title": "Dodging practice",
+          "text": "Say your tables aloud, then try these.",
+          "examples": [
+            {
+              "q": "6 × 7",
+              "a": "42"
+            },
+            {
+              "q": "9 × 6",
+              "a": "54"
+            },
+            {
+              "q": "8 × 6",
+              "a": "48"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Table of 2",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "2 × 3",
+              "a": "6"
+            },
+            {
+              "q": "2 × 6",
+              "a": "12"
+            },
+            {
+              "q": "2 × 8",
+              "a": "16"
+            },
+            {
+              "q": "2 × 9",
+              "a": "18"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Table of 5",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "5 × 2",
+              "a": "10"
+            },
+            {
+              "q": "5 × 5",
+              "a": "25"
+            },
+            {
+              "q": "5 × 7",
+              "a": "35"
+            },
+            {
+              "q": "5 × 9",
+              "a": "45"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Mixed tables",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "3 × 6",
+              "a": "18"
+            },
+            {
+              "q": "4 × 3",
+              "a": "12"
+            },
+            {
+              "q": "8 × 6",
+              "a": "48"
+            },
+            {
+              "q": "10 × 4",
+              "a": "40"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1853 @@
+{
+  "id": "grammar",
+  "name": "English Grammar",
+  "nativeName": "",
+  "book": "Class 1 Grammar",
+  "icon": "✏️",
+  "theme": "grammar",
+  "order": 4,
+  "chapters": [
+    {
+      "id": "make-sentences",
+      "number": 1,
+      "title": "Sentences",
+      "icon": "🧩",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'book'.",
+          "options": [
+            "This is my book.",
+            "Book my is this.",
+            "My this book is.",
+            "Is book this my."
+          ],
+          "answer": [
+            "This is my book."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'fish'.",
+          "options": [
+            "The fish lives in water.",
+            "Water fish the in lives.",
+            "Lives the water fish in.",
+            "In fish water lives the."
+          ],
+          "answer": [
+            "The fish lives in water."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'mango'.",
+          "options": [
+            "The mango is yellow.",
+            "Yellow mango the is.",
+            "Is the yellow mango.",
+            "Mango yellow is the."
+          ],
+          "answer": [
+            "The mango is yellow."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'cat'.",
+          "options": [
+            "The cat chases the rat.",
+            "Rat the cat chases the.",
+            "Chases cat the rat the.",
+            "The rat the cat chases."
+          ],
+          "answer": [
+            "The cat chases the rat."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'rain'.",
+          "options": [
+            "I like the rain.",
+            "Rain the like I.",
+            "Like I rain the.",
+            "The I rain like."
+          ],
+          "answer": [
+            "I like the rain."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'school'.",
+          "options": [
+            "I go to school.",
+            "School to go I.",
+            "Go school I to.",
+            "To I school go."
+          ],
+          "answer": [
+            "I go to school."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'tree'.",
+          "options": [
+            "The tree is tall.",
+            "Tall tree the is.",
+            "Is tall the tree.",
+            "Tree the tall is."
+          ],
+          "answer": [
+            "The tree is tall."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'cow'.",
+          "options": [
+            "The cow eats grass.",
+            "Grass cow eats the.",
+            "Eats the grass cow.",
+            "Cow grass the eats."
+          ],
+          "answer": [
+            "The cow eats grass."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is a correct sentence?",
+          "options": [
+            "It is a garden.",
+            "it is a garden",
+            "It is a garden",
+            "it is a garden."
+          ],
+          "answer": [
+            "It is a garden."
+          ],
+          "explain": "A sentence starts with a capital letter and ends with a full stop.",
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "A sentence begins with a ____ letter.",
+          "options": [
+            "capital",
+            "small",
+            "red",
+            "number"
+          ],
+          "answer": [
+            "capital"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "A telling sentence ends with a ____.",
+          "options": [
+            "full stop (.)",
+            "comma (,)",
+            "question mark (?)",
+            "nothing"
+          ],
+          "answer": [
+            "full stop (.)"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Put in order to make a sentence: is / round / The sun",
+          "answer": [
+            "The sun is round",
+            "The sun is round."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word should start with a capital letter?",
+          "options": [
+            "Ravi",
+            "ball",
+            "red",
+            "run"
+          ],
+          "answer": [
+            "Ravi"
+          ],
+          "section": "Q. Capital letters",
+          "explain": "Names of people start with a capital letter."
+        },
+        {
+          "type": "mcq",
+          "text": "Which is written correctly?",
+          "options": [
+            "I like mangoes.",
+            "i like mangoes.",
+            "I like mangoes",
+            "i Like Mangoes"
+          ],
+          "answer": [
+            "I like mangoes."
+          ],
+          "section": "Q. Capital letters"
+        },
+        {
+          "type": "mcq",
+          "text": "Which mark ends an asking sentence?",
+          "options": [
+            "?",
+            ".",
+            ",",
+            "!"
+          ],
+          "answer": [
+            "?"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the asking sentence.",
+          "options": [
+            "What is your name?",
+            "My name is Ravi.",
+            "I am six.",
+            "Sit down."
+          ],
+          "answer": [
+            "What is your name?"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Put in order to make a sentence: a / is / This / pen",
+          "answer": [
+            "This is a pen",
+            "This is a pen."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "fill",
+          "text": "Put in order to make a sentence: can / I / run",
+          "answer": [
+            "I can run",
+            "I can run."
+          ],
+          "section": "Q. Make sentence"
+        }
+      ]
+    },
+    {
+      "id": "naming-words",
+      "number": 2,
+      "title": "Naming Words (Nouns)",
+      "icon": "🏷️",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Which is a naming word?",
+          "options": [
+            "apple",
+            "run",
+            "big",
+            "jump"
+          ],
+          "answer": [
+            "apple"
+          ],
+          "section": "Q. Find the naming word",
+          "explain": "Naming words are names of people, animals, places and things."
+        },
+        {
+          "type": "mcq",
+          "text": "Which is a naming word?",
+          "options": [
+            "school",
+            "sing",
+            "happy",
+            "fast"
+          ],
+          "answer": [
+            "school"
+          ],
+          "section": "Q. Find the naming word"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is a naming word?",
+          "options": [
+            "cat",
+            "eat",
+            "red",
+            "slow"
+          ],
+          "answer": [
+            "cat"
+          ],
+          "section": "Q. Find the naming word"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is a naming word?",
+          "options": [
+            "teacher",
+            "clap",
+            "tall",
+            "sleep"
+          ],
+          "answer": [
+            "teacher"
+          ],
+          "section": "Q. Find the naming word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the naming word: The dog barks.",
+          "options": [
+            "dog",
+            "barks",
+            "The"
+          ],
+          "answer": [
+            "dog"
+          ],
+          "section": "Q. Find the naming word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the naming word: Mini has a doll.",
+          "options": [
+            "doll",
+            "has",
+            "a"
+          ],
+          "answer": [
+            "doll"
+          ],
+          "section": "Q. Find the naming word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the naming word: The bird can fly.",
+          "options": [
+            "bird",
+            "can",
+            "fly"
+          ],
+          "answer": [
+            "bird"
+          ],
+          "section": "Q. Find the naming word"
+        },
+        {
+          "type": "mcq",
+          "text": "'Delhi' is the name of a ____.",
+          "options": [
+            "place",
+            "animal",
+            "thing",
+            "person"
+          ],
+          "answer": [
+            "place"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "'Rahul' is the name of a ____.",
+          "options": [
+            "person",
+            "place",
+            "animal",
+            "thing"
+          ],
+          "answer": [
+            "person"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "'Lion' is the name of an ____.",
+          "options": [
+            "animal",
+            "place",
+            "thing",
+            "person"
+          ],
+          "answer": [
+            "animal"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "'Pencil' is the name of a ____.",
+          "options": [
+            "thing",
+            "person",
+            "place",
+            "animal"
+          ],
+          "answer": [
+            "thing"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Fill a naming word: I eat an ____. (a red fruit)",
+          "answer": [
+            "apple"
+          ],
+          "section": "Q. Fill in the blank"
+        }
+      ]
+    },
+    {
+      "id": "action-words",
+      "number": 3,
+      "title": "Action Words (Verbs)",
+      "icon": "🏃",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Which is an action word?",
+          "options": [
+            "run",
+            "ball",
+            "red",
+            "tree"
+          ],
+          "answer": [
+            "run"
+          ],
+          "section": "Q. Find the action word",
+          "explain": "Action words tell what we do."
+        },
+        {
+          "type": "mcq",
+          "text": "Which is an action word?",
+          "options": [
+            "jump",
+            "cat",
+            "big",
+            "pen"
+          ],
+          "answer": [
+            "jump"
+          ],
+          "section": "Q. Find the action word"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is an action word?",
+          "options": [
+            "sing",
+            "book",
+            "blue",
+            "sun"
+          ],
+          "answer": [
+            "sing"
+          ],
+          "section": "Q. Find the action word"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is an action word?",
+          "options": [
+            "eat",
+            "table",
+            "small",
+            "milk"
+          ],
+          "answer": [
+            "eat"
+          ],
+          "section": "Q. Find the action word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the action word: The baby sleeps.",
+          "options": [
+            "sleeps",
+            "baby",
+            "The"
+          ],
+          "answer": [
+            "sleeps"
+          ],
+          "section": "Q. Find the action word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the action word: Birds fly.",
+          "options": [
+            "fly",
+            "Birds"
+          ],
+          "answer": [
+            "fly"
+          ],
+          "section": "Q. Find the action word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the action word: I read a book.",
+          "options": [
+            "read",
+            "book",
+            "I"
+          ],
+          "answer": [
+            "read"
+          ],
+          "section": "Q. Find the action word"
+        },
+        {
+          "type": "mcq",
+          "text": "A fish can ____.",
+          "options": [
+            "swim",
+            "fly",
+            "run",
+            "climb"
+          ],
+          "answer": [
+            "swim"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "A bird can ____.",
+          "options": [
+            "fly",
+            "swim",
+            "bark",
+            "crawl"
+          ],
+          "answer": [
+            "fly"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "We ____ with our eyes.",
+          "options": [
+            "see",
+            "hear",
+            "eat",
+            "smell"
+          ],
+          "answer": [
+            "see"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "The dog ____.",
+          "options": [
+            "barks",
+            "moos",
+            "quacks",
+            "meows"
+          ],
+          "answer": [
+            "barks"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "She is ____ (dance) on the stage.",
+          "options": [
+            "dancing",
+            "dance",
+            "danced",
+            "dances"
+          ],
+          "answer": [
+            "dancing"
+          ],
+          "section": "Q. Fill in the blank"
+        }
+      ]
+    },
+    {
+      "id": "a-an-the",
+      "number": 4,
+      "title": "A, An, The",
+      "icon": "🔤",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "____ apple",
+          "options": [
+            "an",
+            "a"
+          ],
+          "answer": [
+            "an"
+          ],
+          "section": "Q. Fill a or an",
+          "explain": "Use 'an' before words starting with a, e, i, o, u sounds."
+        },
+        {
+          "type": "mcq",
+          "text": "____ ball",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": [
+            "a"
+          ],
+          "section": "Q. Fill a or an",
+          "explain": "Use 'a' before other sounds."
+        },
+        {
+          "type": "mcq",
+          "text": "____ egg",
+          "options": [
+            "an",
+            "a"
+          ],
+          "answer": [
+            "an"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ cat",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": [
+            "a"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ owl",
+          "options": [
+            "an",
+            "a"
+          ],
+          "answer": [
+            "an"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ umbrella",
+          "options": [
+            "an",
+            "a"
+          ],
+          "answer": [
+            "an"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ dog",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": [
+            "a"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ ice-cream",
+          "options": [
+            "an",
+            "a"
+          ],
+          "answer": [
+            "an"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ kite",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": [
+            "a"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ elephant",
+          "options": [
+            "an",
+            "a"
+          ],
+          "answer": [
+            "an"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ orange",
+          "options": [
+            "an",
+            "a"
+          ],
+          "answer": [
+            "an"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ tree",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": [
+            "a"
+          ],
+          "section": "Q. Fill a or an"
+        },
+        {
+          "type": "mcq",
+          "text": "____ sun is hot. (only one sun)",
+          "options": [
+            "The",
+            "A",
+            "An"
+          ],
+          "answer": [
+            "The"
+          ],
+          "section": "Q. Fill a, an or the",
+          "explain": "Use 'the' for one special thing."
+        },
+        {
+          "type": "mcq",
+          "text": "____ moon is bright.",
+          "options": [
+            "The",
+            "A",
+            "An"
+          ],
+          "answer": [
+            "The"
+          ],
+          "section": "Q. Fill a, an or the"
+        },
+        {
+          "type": "mcq",
+          "text": "Which letters are vowels?",
+          "options": [
+            "a, e, i, o, u",
+            "b, c, d, f, g",
+            "a, b, c, d, e",
+            "x, y, z"
+          ],
+          "answer": [
+            "a, e, i, o, u"
+          ],
+          "section": "Q. Choose the correct answer"
+        }
+      ]
+    },
+    {
+      "id": "one-and-many",
+      "number": 5,
+      "title": "One and Many",
+      "icon": "🍎",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "one cat → many ____",
+          "answer": [
+            "cats"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "fill",
+          "text": "one book → many ____",
+          "answer": [
+            "books"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "fill",
+          "text": "one pen → many ____",
+          "answer": [
+            "pens"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "fill",
+          "text": "one ball → many ____",
+          "answer": [
+            "balls"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "fill",
+          "text": "one box → many ____",
+          "answer": [
+            "boxes"
+          ],
+          "section": "Q. Write the plural (one → many)",
+          "explain": "Add 'es' to words ending in x, s, sh, ch."
+        },
+        {
+          "type": "fill",
+          "text": "one bus → many ____",
+          "answer": [
+            "buses"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "fill",
+          "text": "one bench → many ____",
+          "answer": [
+            "benches"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "fill",
+          "text": "one dish → many ____",
+          "answer": [
+            "dishes"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "mcq",
+          "text": "one mango → many ____",
+          "options": [
+            "mangoes",
+            "mangos",
+            "mangoies",
+            "mangoss"
+          ],
+          "answer": [
+            "mangoes"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "mcq",
+          "text": "one child → many ____",
+          "options": [
+            "children",
+            "childs",
+            "childes",
+            "childrens"
+          ],
+          "answer": [
+            "children"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "mcq",
+          "text": "one man → many ____",
+          "options": [
+            "men",
+            "mans",
+            "manes",
+            "mens"
+          ],
+          "answer": [
+            "men"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "mcq",
+          "text": "one foot → many ____",
+          "options": [
+            "feet",
+            "foots",
+            "footes",
+            "feets"
+          ],
+          "answer": [
+            "feet"
+          ],
+          "section": "Q. Write the plural (one → many)"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word means MANY?",
+          "options": [
+            "toys",
+            "toy",
+            "a toy",
+            "one toy"
+          ],
+          "answer": [
+            "toys"
+          ],
+          "section": "Q. Choose the correct answer"
+        }
+      ]
+    },
+    {
+      "id": "has-have",
+      "number": 6,
+      "title": "Has / Have",
+      "icon": "✏️",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "She ____ a doll.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "explain": "Use 'has' with he, she, it and one person or thing.",
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "They ____ books.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "explain": "Use 'have' with I, you, we, they and many things.",
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "I ____ an umbrella.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Camels ____ long legs.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "It ____ a long tail.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "He ____ a red ball.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "We ____ two hands.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "You ____ a nice bag.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "The cat ____ soft fur.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Birds ____ wings.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Mini ____ a basket of flowers.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "The cap-seller ____ many caps.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Monkeys ____ long tails.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "A parrot ____ a red beak.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "fill",
+          "text": "Fill has or have: I ____ a pencil.",
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "fill",
+          "text": "Fill has or have: She ____ a cat.",
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "fill",
+          "text": "Fill has or have: They ____ a big house.",
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Which words go with 'has'?",
+          "options": [
+            "He, she, it",
+            "We, they, I",
+            "You, we",
+            "They, you"
+          ],
+          "answer": [
+            "He, she, it"
+          ],
+          "section": "Q. Choose the correct answer"
+        }
+      ]
+    },
+    {
+      "id": "is-am-are",
+      "number": 7,
+      "title": "Is, Am, Are",
+      "icon": "🙋",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "I ____ a girl.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": [
+            "am"
+          ],
+          "section": "Q. Fill is, am or are",
+          "explain": "Use 'am' with I."
+        },
+        {
+          "type": "mcq",
+          "text": "He ____ my friend.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "answer": [
+            "is"
+          ],
+          "section": "Q. Fill is, am or are",
+          "explain": "Use 'is' with he, she, it and one thing."
+        },
+        {
+          "type": "mcq",
+          "text": "They ____ playing.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": [
+            "are"
+          ],
+          "section": "Q. Fill is, am or are",
+          "explain": "Use 'are' with we, you, they and many things."
+        },
+        {
+          "type": "mcq",
+          "text": "The cat ____ black.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "answer": [
+            "is"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "mcq",
+          "text": "We ____ happy.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": [
+            "are"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "mcq",
+          "text": "She ____ singing.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": [
+            "is"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "mcq",
+          "text": "You ____ kind.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": [
+            "are"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "mcq",
+          "text": "I ____ six years old.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": [
+            "am"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "mcq",
+          "text": "The apples ____ red.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": [
+            "are"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "mcq",
+          "text": "It ____ a pen.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": [
+            "is"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "mcq",
+          "text": "Birds ____ in the sky.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": [
+            "are"
+          ],
+          "section": "Q. Fill is, am or are"
+        },
+        {
+          "type": "fill",
+          "text": "Fill is, am or are: The sun ____ hot.",
+          "answer": [
+            "is"
+          ],
+          "section": "Q. Fill is, am or are"
+        }
+      ]
+    },
+    {
+      "id": "this-that",
+      "number": 8,
+      "title": "This, That, These, Those",
+      "icon": "👉",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "____ is my bag. (near, one)",
+          "options": [
+            "This",
+            "These",
+            "Those"
+          ],
+          "answer": [
+            "This"
+          ],
+          "section": "Q. Fill this, that, these or those",
+          "explain": "This = one thing near. That = one thing far."
+        },
+        {
+          "type": "mcq",
+          "text": "____ is a bird in the sky. (far, one)",
+          "options": [
+            "That",
+            "These",
+            "This"
+          ],
+          "answer": [
+            "That"
+          ],
+          "section": "Q. Fill this, that, these or those"
+        },
+        {
+          "type": "mcq",
+          "text": "____ are my shoes. (near, many)",
+          "options": [
+            "These",
+            "This",
+            "That"
+          ],
+          "answer": [
+            "These"
+          ],
+          "section": "Q. Fill this, that, these or those",
+          "explain": "These = many things near. Those = many things far."
+        },
+        {
+          "type": "mcq",
+          "text": "____ are stars in the sky. (far, many)",
+          "options": [
+            "Those",
+            "This",
+            "These"
+          ],
+          "answer": [
+            "Those"
+          ],
+          "section": "Q. Fill this, that, these or those"
+        },
+        {
+          "type": "mcq",
+          "text": "____ is a pen in my hand.",
+          "options": [
+            "This",
+            "Those",
+            "That"
+          ],
+          "answer": [
+            "This"
+          ],
+          "section": "Q. Fill this, that, these or those"
+        },
+        {
+          "type": "mcq",
+          "text": "____ are trees far away.",
+          "options": [
+            "Those",
+            "This",
+            "These"
+          ],
+          "answer": [
+            "Those"
+          ],
+          "section": "Q. Fill this, that, these or those"
+        },
+        {
+          "type": "mcq",
+          "text": "____ are books on my table (near).",
+          "options": [
+            "These",
+            "That",
+            "This"
+          ],
+          "answer": [
+            "These"
+          ],
+          "section": "Q. Fill this, that, these or those"
+        },
+        {
+          "type": "mcq",
+          "text": "____ is the moon (far).",
+          "options": [
+            "That",
+            "These",
+            "This"
+          ],
+          "answer": [
+            "That"
+          ],
+          "section": "Q. Fill this, that, these or those"
+        }
+      ]
+    },
+    {
+      "id": "opposites",
+      "number": 9,
+      "title": "Opposite Words",
+      "icon": "↔️",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "big ↔ ____",
+          "answer": [
+            "small",
+            "little"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "hot ↔ ____",
+          "answer": [
+            "cold"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "up ↔ ____",
+          "answer": [
+            "down"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "day ↔ ____",
+          "answer": [
+            "night"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "in ↔ ____",
+          "answer": [
+            "out"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "happy ↔ ____",
+          "answer": [
+            "sad"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "tall ↔ ____",
+          "answer": [
+            "short"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "fast ↔ ____",
+          "answer": [
+            "slow"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "fill",
+          "text": "open ↔ ____",
+          "answer": [
+            "close",
+            "closed"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "mcq",
+          "text": "old ↔ ____",
+          "options": [
+            "new",
+            "big",
+            "tall",
+            "hot"
+          ],
+          "answer": [
+            "new"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "mcq",
+          "text": "long ↔ ____",
+          "options": [
+            "short",
+            "tall",
+            "small",
+            "slow"
+          ],
+          "answer": [
+            "short"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "mcq",
+          "text": "fat ↔ ____",
+          "options": [
+            "thin",
+            "big",
+            "short",
+            "sad"
+          ],
+          "answer": [
+            "thin"
+          ],
+          "section": "Q. Write the opposite"
+        },
+        {
+          "type": "mcq",
+          "text": "clean ↔ ____",
+          "options": [
+            "dirty",
+            "neat",
+            "white",
+            "new"
+          ],
+          "answer": [
+            "dirty"
+          ],
+          "section": "Q. Write the opposite"
+        }
+      ]
+    },
+    {
+      "id": "describing-words",
+      "number": 10,
+      "title": "Describing Words",
+      "icon": "🌈",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Find the describing word: a red ball",
+          "options": [
+            "red",
+            "ball",
+            "a"
+          ],
+          "answer": [
+            "red"
+          ],
+          "section": "Q. Find the describing word",
+          "explain": "Describing words tell how something looks or feels."
+        },
+        {
+          "type": "mcq",
+          "text": "Find the describing word: a tall tree",
+          "options": [
+            "tall",
+            "tree",
+            "a"
+          ],
+          "answer": [
+            "tall"
+          ],
+          "section": "Q. Find the describing word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the describing word: a big elephant",
+          "options": [
+            "big",
+            "elephant",
+            "a"
+          ],
+          "answer": [
+            "big"
+          ],
+          "section": "Q. Find the describing word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the describing word: a sweet mango",
+          "options": [
+            "sweet",
+            "mango",
+            "a"
+          ],
+          "answer": [
+            "sweet"
+          ],
+          "section": "Q. Find the describing word"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the describing word: The cat is soft.",
+          "options": [
+            "soft",
+            "cat",
+            "is"
+          ],
+          "answer": [
+            "soft"
+          ],
+          "section": "Q. Find the describing word"
+        },
+        {
+          "type": "mcq",
+          "text": "Ice is ____.",
+          "options": [
+            "cold",
+            "hot",
+            "sweet",
+            "loud"
+          ],
+          "answer": [
+            "cold"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Sugar is ____.",
+          "options": [
+            "sweet",
+            "sour",
+            "salty",
+            "bitter"
+          ],
+          "answer": [
+            "sweet"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "A crow is ____.",
+          "options": [
+            "black",
+            "green",
+            "pink",
+            "white"
+          ],
+          "answer": [
+            "black"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "An elephant is ____.",
+          "options": [
+            "big",
+            "tiny",
+            "thin",
+            "small"
+          ],
+          "answer": [
+            "big"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "A rabbit is ____.",
+          "options": [
+            "soft",
+            "hard",
+            "hot",
+            "tall"
+          ],
+          "answer": [
+            "soft"
+          ],
+          "section": "Q. Fill in the blank"
+        }
+      ]
+    },
+    {
+      "id": "tenses",
+      "number": 11,
+      "title": "Yesterday, Today, Tomorrow",
+      "icon": "📅",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Yesterday ____ Sunday.",
+          "options": [
+            "was",
+            "is",
+            "will be"
+          ],
+          "answer": [
+            "was"
+          ],
+          "section": "Q. Fill was, is or will",
+          "explain": "Yesterday → was. Today → is. Tomorrow → will be."
+        },
+        {
+          "type": "mcq",
+          "text": "Today ____ Monday.",
+          "options": [
+            "is",
+            "was",
+            "will be"
+          ],
+          "answer": [
+            "is"
+          ],
+          "section": "Q. Fill was, is or will"
+        },
+        {
+          "type": "mcq",
+          "text": "Tomorrow ____ Tuesday.",
+          "options": [
+            "will be",
+            "was",
+            "is"
+          ],
+          "answer": [
+            "will be"
+          ],
+          "section": "Q. Fill was, is or will"
+        },
+        {
+          "type": "mcq",
+          "text": "Yesterday I ____ to the park.",
+          "options": [
+            "went",
+            "go",
+            "will go"
+          ],
+          "answer": [
+            "went"
+          ],
+          "section": "Q. Fill was, is or will"
+        },
+        {
+          "type": "mcq",
+          "text": "Tomorrow I ____ to school.",
+          "options": [
+            "will go",
+            "went",
+            "goes"
+          ],
+          "answer": [
+            "will go"
+          ],
+          "section": "Q. Fill was, is or will"
+        },
+        {
+          "type": "mcq",
+          "text": "Now I ____ a book.",
+          "options": [
+            "am reading",
+            "read yesterday",
+            "will read tomorrow"
+          ],
+          "answer": [
+            "am reading"
+          ],
+          "section": "Q. Fill was, is or will"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word tells about the past?",
+          "options": [
+            "yesterday",
+            "today",
+            "tomorrow",
+            "now"
+          ],
+          "answer": [
+            "yesterday"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word tells about the future?",
+          "options": [
+            "tomorrow",
+            "yesterday",
+            "was",
+            "went"
+          ],
+          "answer": [
+            "tomorrow"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Yesterday it ____ raining.",
+          "options": [
+            "was",
+            "is",
+            "will"
+          ],
+          "answer": [
+            "was"
+          ],
+          "section": "Q. Fill was, is or will"
+        },
+        {
+          "type": "mcq",
+          "text": "The day after Monday is ____.",
+          "options": [
+            "Tuesday",
+            "Sunday",
+            "Friday",
+            "Wednesday"
+          ],
+          "answer": [
+            "Tuesday"
+          ],
+          "section": "Q. Choose the correct answer"
+        }
+      ]
+    }
+  ]
+}

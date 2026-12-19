@@ -1,0 +1,12 @@
+# Render Blueprint: free web service built from the Dockerfile in this repo.
+services:
+  - type: web
+    name: starpractice
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /
+    autoDeploy: true
+    domains:
+      - starpractice.in
+      - www.starpractice.in

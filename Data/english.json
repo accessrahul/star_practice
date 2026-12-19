@@ -1,0 +1,2491 @@
+{
+  "id": "english",
+  "name": "English",
+  "nativeName": "",
+  "book": "Mridang",
+  "icon": "🔤",
+  "theme": "english",
+  "order": 2,
+  "chapters": [
+    {
+      "id": "two-little-hands",
+      "number": 1,
+      "unit": "Unit 1 · My Family and Me",
+      "title": "Two Little Hands",
+      "icon": "👐",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "Two little hands go clap, clap, ____.",
+          "answer": [
+            "clap"
+          ],
+          "explain": "The poem says: Two little hands go clap, clap, clap.",
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "fill",
+          "text": "Two little legs go tap, tap, ____.",
+          "answer": [
+            "tap"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "We see with our ____.",
+          "options": [
+            "eyes",
+            "ears",
+            "nose",
+            "hands"
+          ],
+          "answer": [
+            "eyes"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "We hear with our ____.",
+          "options": [
+            "ears",
+            "eyes",
+            "legs",
+            "mouth"
+          ],
+          "answer": [
+            "ears"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "We smell with our ____.",
+          "options": [
+            "nose",
+            "hands",
+            "ears",
+            "feet"
+          ],
+          "answer": [
+            "nose"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "We eat with our ____.",
+          "options": [
+            "mouth",
+            "eyes",
+            "nose",
+            "ears"
+          ],
+          "answer": [
+            "mouth"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "We feel with our ____.",
+          "options": [
+            "skin",
+            "hair",
+            "teeth",
+            "nails"
+          ],
+          "answer": [
+            "skin"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How many little heads do you have?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": [
+            "One"
+          ],
+          "explain": "One little head goes side to side.",
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Head, shoulders, knees and ____.",
+          "options": [
+            "toes",
+            "nose",
+            "hands",
+            "ears"
+          ],
+          "answer": [
+            "toes"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which letter comes after C?",
+          "options": [
+            "D",
+            "B",
+            "E",
+            "F"
+          ],
+          "answer": [
+            "D"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "a is for ____.",
+          "options": [
+            "ant",
+            "bag",
+            "cat",
+            "dog"
+          ],
+          "answer": [
+            "ant"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "z is for ____.",
+          "options": [
+            "zebra",
+            "yarn",
+            "x-ray",
+            "van"
+          ],
+          "answer": [
+            "zebra"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the odd one out (different first sound): bag, cap, balloon",
+          "options": [
+            "cap",
+            "bag",
+            "balloon"
+          ],
+          "answer": [
+            "cap"
+          ],
+          "explain": "bag and balloon start with b. cap starts with c.",
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Find the odd one out (different first sound): apple, ant, clock",
+          "options": [
+            "clock",
+            "apple",
+            "ant"
+          ],
+          "answer": [
+            "clock"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Fill in the missing letter: A B C _ E",
+          "answer": [
+            "D"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Which one do we use to wash our hands?",
+          "options": [
+            "Soap",
+            "Sand",
+            "Paint",
+            "Oil"
+          ],
+          "answer": [
+            "Soap"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What do we do with our hands?",
+          "options": [
+            "We clap with our hands.",
+            "We hear with our hands.",
+            "We smell with our hands.",
+            "We see with our hands."
+          ],
+          "answer": [
+            "We clap with our hands."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Eyes →",
+          "options": [
+            "I see with my eyes.",
+            "Eyes my with see I.",
+            "See I eyes with my.",
+            "My eyes see I with."
+          ],
+          "answer": [
+            "I see with my eyes."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Nose →",
+          "options": [
+            "I smell with my nose.",
+            "Nose smell my I with.",
+            "With my nose I smell",
+            "smell I nose my with."
+          ],
+          "answer": [
+            "I smell with my nose."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Two little legs go tap, tap, tap. Fill: Two little legs ____ tap.",
+          "options": [
+            "go",
+            "goes"
+          ],
+          "answer": [
+            "go"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "mouth",
+            "mouht",
+            "mauth",
+            "mout"
+          ],
+          "answer": [
+            "mouth"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "shoulders",
+            "sholders",
+            "shoulder s",
+            "shouldres"
+          ],
+          "answer": [
+            "shoulders"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "greetings",
+      "number": 2,
+      "unit": "Unit 1 · My Family and Me",
+      "title": "Greetings",
+      "icon": "🙏",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "What do you say when you meet someone in the morning?",
+          "options": [
+            "Good morning",
+            "Good night",
+            "Good evening",
+            "Goodbye"
+          ],
+          "answer": [
+            "Good morning"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What do you say when you go to bed?",
+          "options": [
+            "Good night",
+            "Good morning",
+            "Good afternoon",
+            "Hello"
+          ],
+          "answer": [
+            "Good night"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "When you meet someone in the evening, you say ____.",
+          "options": [
+            "Good evening",
+            "Good morning",
+            "Good night",
+            "Good afternoon"
+          ],
+          "answer": [
+            "Good evening"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "When you meet someone in the afternoon, you say ____.",
+          "options": [
+            "Good afternoon",
+            "Good night",
+            "Good morning",
+            "Good evening"
+          ],
+          "answer": [
+            "Good afternoon"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "When I meet someone, I say '____'. (a greeting with folded hands)",
+          "answer": [
+            "Namaste",
+            "namaskar"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "I comb my ____.",
+          "options": [
+            "hair",
+            "food",
+            "bell",
+            "football"
+          ],
+          "answer": [
+            "hair"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "I hear the ____ ring.",
+          "options": [
+            "bell",
+            "hair",
+            "teacher",
+            "food"
+          ],
+          "answer": [
+            "bell"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which letter comes after G?",
+          "options": [
+            "H",
+            "F",
+            "I",
+            "J"
+          ],
+          "answer": [
+            "H"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "f is for ____.",
+          "options": [
+            "fox",
+            "goat",
+            "house",
+            "jug"
+          ],
+          "answer": [
+            "fox"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word starts with 'j'?",
+          "options": [
+            "jug",
+            "goat",
+            "hut",
+            "fish"
+          ],
+          "answer": [
+            "jug"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Hop a little, jump a little, one two ____.",
+          "answer": [
+            "three",
+            "3"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Stamp a little, skip a little, tap one ____.",
+          "options": [
+            "knee",
+            "hand",
+            "head",
+            "nose"
+          ],
+          "answer": [
+            "knee"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Yawn a little, sleep a little, in your ____.",
+          "options": [
+            "bed",
+            "bag",
+            "box",
+            "bus"
+          ],
+          "answer": [
+            "bed"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which one is an action word?",
+          "options": [
+            "jump",
+            "table",
+            "apple",
+            "red"
+          ],
+          "answer": [
+            "jump"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "In hopscotch, if your foot goes outside the box, you are ____.",
+          "options": [
+            "out",
+            "in",
+            "first",
+            "up"
+          ],
+          "answer": [
+            "out"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What do you say when you meet someone in the morning?",
+          "options": [
+            "I say 'Good morning'.",
+            "I say 'Good night'.",
+            "I say 'Goodbye'.",
+            "I say 'Sorry'."
+          ],
+          "answer": [
+            "I say 'Good morning'."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Football →",
+          "options": [
+            "I play football.",
+            "Football play I.",
+            "Play I football.",
+            "I football play."
+          ],
+          "answer": [
+            "I play football."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Teacher →",
+          "options": [
+            "I see my teacher.",
+            "Teacher my see I.",
+            "See teacher I my.",
+            "My I teacher see."
+          ],
+          "answer": [
+            "I see my teacher."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "morning",
+            "mornig",
+            "morming",
+            "moring"
+          ],
+          "answer": [
+            "morning"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "evening",
+            "evning",
+            "eveneng",
+            "evenning"
+          ],
+          "answer": [
+            "evening"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "five-little-monkeys",
+      "number": 3,
+      "unit": "Unit 2 · Life Around Us",
+      "title": "Picture Time",
+      "icon": "🐒",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "One, two, three, four, five, once I caught a fish ____.",
+          "answer": [
+            "alive"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "After catching the fish, what did the child do?",
+          "options": [
+            "Let it go again",
+            "Ate it",
+            "Took it home",
+            "Gave it to a cat"
+          ],
+          "answer": [
+            "Let it go again"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Where were the five little monkeys jumping?",
+          "options": [
+            "On a tree",
+            "On a bed",
+            "In a pool",
+            "On a bus"
+          ],
+          "answer": [
+            "On a tree"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What did the monkey bump when it fell down?",
+          "options": [
+            "His knee",
+            "His nose",
+            "His hand",
+            "His tail"
+          ],
+          "answer": [
+            "His knee"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Five little monkeys, one fell down. How many are left?",
+          "options": [
+            "Four",
+            "Three",
+            "Five",
+            "Two"
+          ],
+          "answer": [
+            "Four"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word rhymes with 'five'?",
+          "options": [
+            "alive",
+            "fish",
+            "four",
+            "tree"
+          ],
+          "answer": [
+            "alive"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word rhymes with 'tree'?",
+          "options": [
+            "knee",
+            "two",
+            "fell",
+            "ten"
+          ],
+          "answer": [
+            "knee"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word rhymes with 'ten'?",
+          "options": [
+            "hen",
+            "tan",
+            "tin",
+            "toe"
+          ],
+          "answer": [
+            "hen"
+          ],
+          "explain": "ten, hen, pen, men and den all rhyme.",
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Make a rhyming word for 'ten' using p: __en",
+          "answer": [
+            "pen"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Which number comes after six?",
+          "options": [
+            "seven",
+            "five",
+            "eight",
+            "nine"
+          ],
+          "answer": [
+            "seven"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these is an animal that lives in water?",
+          "options": [
+            "Fish",
+            "Lion",
+            "Monkey",
+            "Rabbit"
+          ],
+          "answer": [
+            "Fish"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Six, seven, eight, nine, ____.",
+          "answer": [
+            "ten",
+            "10"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Where were the monkeys jumping?",
+          "options": [
+            "The monkeys were jumping on a tree.",
+            "The monkeys were jumping on a bed.",
+            "The monkeys were jumping in a pool.",
+            "The monkeys were jumping on a bus."
+          ],
+          "answer": [
+            "The monkeys were jumping on a tree."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Monkey →",
+          "options": [
+            "The monkey is on the tree.",
+            "Tree the monkey on is the.",
+            "On the is monkey tree.",
+            "The tree monkey is on."
+          ],
+          "answer": [
+            "The monkey is on the tree."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Fish →",
+          "options": [
+            "The fish lives in water.",
+            "Water fish lives the in.",
+            "Lives in the fish water.",
+            "In water the fish lives."
+          ],
+          "answer": [
+            "The fish lives in water."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "monkey",
+            "monky",
+            "mankey",
+            "munkey"
+          ],
+          "answer": [
+            "monkey"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "elephant",
+            "elefant",
+            "elephent",
+            "eliphant"
+          ],
+          "answer": [
+            "elephant"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "cap-seller",
+      "number": 4,
+      "unit": "Unit 2 · Life Around Us",
+      "title": "The Cap-seller and the Monkeys",
+      "icon": "🧢",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "What did the man sell?",
+          "options": [
+            "Caps",
+            "Fruits",
+            "Toys",
+            "Shoes"
+          ],
+          "answer": [
+            "Caps"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Where did the cap-seller carry the caps?",
+          "options": [
+            "In a basket on his head",
+            "In a bag",
+            "On a cart",
+            "In his hands"
+          ],
+          "answer": [
+            "In a basket on his head"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Where did the cap-seller sleep?",
+          "options": [
+            "Under a tree",
+            "In his house",
+            "On a bench",
+            "In a shop"
+          ],
+          "answer": [
+            "Under a tree"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who took away the caps?",
+          "options": [
+            "Monkeys",
+            "Birds",
+            "Children",
+            "Dogs"
+          ],
+          "answer": [
+            "Monkeys"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "When the cap-seller woke up, the basket was ____.",
+          "options": [
+            "empty",
+            "full",
+            "broken",
+            "lost"
+          ],
+          "answer": [
+            "empty"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What did the monkeys do when the cap-seller shook his fists?",
+          "options": [
+            "They did the same",
+            "They ran away",
+            "They slept",
+            "They cried"
+          ],
+          "answer": [
+            "They did the same"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What was the cap-seller's idea?",
+          "options": [
+            "He threw his cap into the basket",
+            "He climbed the tree",
+            "He called the police",
+            "He bought new caps"
+          ],
+          "answer": [
+            "He threw his cap into the basket"
+          ],
+          "explain": "The monkeys copied him and threw their caps into the basket too.",
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How did the cap-seller feel at the end?",
+          "options": [
+            "Happy",
+            "Sad",
+            "Angry",
+            "Sleepy"
+          ],
+          "answer": [
+            "Happy"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word starts with the same sound as 'cap'?",
+          "options": [
+            "cat",
+            "mat",
+            "bat",
+            "rat"
+          ],
+          "answer": [
+            "cat"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word starts with the same sound as 'monkey'?",
+          "options": [
+            "mango",
+            "basket",
+            "cap",
+            "tree"
+          ],
+          "answer": [
+            "mango"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word has the letter 'p' in it?",
+          "options": [
+            "apple",
+            "mat",
+            "fan",
+            "sat"
+          ],
+          "answer": [
+            "apple"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Break into two parts (syllables): monkey = mon + ____",
+          "answer": [
+            "key"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "fill",
+          "text": "Kk is for K____ (something that flies in the sky).",
+          "answer": [
+            "kite",
+            "Kite"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Butterflies, butterflies, up, up, ____.",
+          "options": [
+            "up",
+            "down",
+            "in",
+            "out"
+          ],
+          "answer": [
+            "up"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What did the cap-seller sell?",
+          "options": [
+            "The cap-seller sold caps.",
+            "The cap-seller sold fruits.",
+            "The cap-seller sold shoes.",
+            "The cap-seller sold toys."
+          ],
+          "answer": [
+            "The cap-seller sold caps."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Who took away the caps?",
+          "options": [
+            "The monkeys took away the caps.",
+            "The birds took away the caps.",
+            "The children took away the caps.",
+            "The dog took away the caps."
+          ],
+          "answer": [
+            "The monkeys took away the caps."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Cap →",
+          "options": [
+            "This is a red cap.",
+            "Cap red a this is.",
+            "Is this cap a red.",
+            "Red cap this a is."
+          ],
+          "answer": [
+            "This is a red cap."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "The cap-seller ____ many caps.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "basket",
+            "baskit",
+            "bascket",
+            "bastek"
+          ],
+          "answer": [
+            "basket"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "monkeys",
+            "monkies",
+            "monkys",
+            "munkeys"
+          ],
+          "answer": [
+            "monkeys"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "a-farm",
+      "number": 5,
+      "unit": "Unit 2 · Life Around Us",
+      "title": "A Farm",
+      "icon": "🐄",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Who had a farm in the song?",
+          "options": [
+            "Grandpa",
+            "Grandma",
+            "Uncle",
+            "Teacher"
+          ],
+          "answer": [
+            "Grandpa"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What sound does a cow make?",
+          "options": [
+            "moo-moo",
+            "cluck-cluck",
+            "bow-wow",
+            "quack-quack"
+          ],
+          "answer": [
+            "moo-moo"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What sound does a hen make?",
+          "options": [
+            "cluck-cluck",
+            "moo-moo",
+            "meow",
+            "baa-baa"
+          ],
+          "answer": [
+            "cluck-cluck"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Where does Jaggu live?",
+          "options": [
+            "Nagpur",
+            "Delhi",
+            "Mumbai",
+            "Shimla"
+          ],
+          "answer": [
+            "Nagpur"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What does the cow eat?",
+          "options": [
+            "Grass",
+            "Meat",
+            "Fish",
+            "Bread"
+          ],
+          "answer": [
+            "Grass"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who chases the rat?",
+          "options": [
+            "The cat",
+            "The cow",
+            "The crow",
+            "The dog"
+          ],
+          "answer": [
+            "The cat"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What colour is a crow?",
+          "options": [
+            "Black",
+            "Green",
+            "Grey",
+            "Red"
+          ],
+          "answer": [
+            "Black"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What colour is a pigeon?",
+          "options": [
+            "Grey",
+            "Black",
+            "Green",
+            "Yellow"
+          ],
+          "answer": [
+            "Grey"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "A parrot is green and has a ____ beak.",
+          "options": [
+            "red",
+            "blue",
+            "black",
+            "white"
+          ],
+          "answer": [
+            "red"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which bird has many colours?",
+          "options": [
+            "Peacock",
+            "Crow",
+            "Sparrow",
+            "Pigeon"
+          ],
+          "answer": [
+            "Peacock"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is a small bird?",
+          "options": [
+            "Sparrow",
+            "Peacock",
+            "Ostrich",
+            "Eagle"
+          ],
+          "answer": [
+            "Sparrow"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which animal lives in the jungle?",
+          "options": [
+            "Tiger",
+            "Cow",
+            "Cat",
+            "Hen"
+          ],
+          "answer": [
+            "Tiger"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "What is the last sound in the word 'rat'?",
+          "answer": [
+            "t"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "fill",
+          "text": "What is the last sound in the word 'cap'?",
+          "answer": [
+            "p"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "The monkeys swing and jump in the ____.",
+          "options": [
+            "trees",
+            "water",
+            "house",
+            "field"
+          ],
+          "answer": [
+            "trees"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What does the cow eat?",
+          "options": [
+            "The cow eats grass.",
+            "The cow eats fish.",
+            "The cow eats bread.",
+            "The cow eats meat."
+          ],
+          "answer": [
+            "The cow eats grass."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "What is the colour of a crow?",
+          "options": [
+            "A crow is black.",
+            "A crow is green.",
+            "A crow is red.",
+            "A crow is white."
+          ],
+          "answer": [
+            "A crow is black."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Parrot →",
+          "options": [
+            "The parrot is green.",
+            "Green parrot the is.",
+            "Is green the parrot.",
+            "Parrot is the green."
+          ],
+          "answer": [
+            "The parrot is green."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "A peacock ____ many colours.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "peacock",
+            "peecock",
+            "pecock",
+            "peacok"
+          ],
+          "answer": [
+            "peacock"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "sparrow",
+            "sparow",
+            "sperrow",
+            "sparro"
+          ],
+          "answer": [
+            "sparrow"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "visit-to-the-market",
+      "number": 6,
+      "unit": "Unit 3 · Food",
+      "title": "Fun with Pictures",
+      "icon": "🥭",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "How many yellow mangoes were hanging on the tree?",
+          "options": [
+            "Five",
+            "Three",
+            "Ten",
+            "Two"
+          ],
+          "answer": [
+            "Five"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who rests under the tree in the poem?",
+          "options": [
+            "The traveller",
+            "The farmer",
+            "The teacher",
+            "The king"
+          ],
+          "answer": [
+            "The traveller"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who runs up the tree?",
+          "options": [
+            "The squirrel",
+            "The rabbit",
+            "The bird",
+            "The traveller"
+          ],
+          "answer": [
+            "The squirrel"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who nests on the tree?",
+          "options": [
+            "The bird",
+            "The rabbit",
+            "The squirrel",
+            "The cat"
+          ],
+          "answer": [
+            "The bird"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What does Mini's father do?",
+          "options": [
+            "He is a farmer",
+            "He is a doctor",
+            "He is a teacher",
+            "He is a driver"
+          ],
+          "answer": [
+            "He is a farmer"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "On which day does Mini go to the market?",
+          "options": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Friday"
+          ],
+          "answer": [
+            "Saturday"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What does Mini's mother make with jasmine flowers?",
+          "options": [
+            "A string (garland)",
+            "A cake",
+            "A hat",
+            "Tea"
+          ],
+          "answer": [
+            "A string (garland)"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What is the big green fruit on the left of the apples?",
+          "options": [
+            "Watermelon",
+            "Orange",
+            "Pineapple",
+            "Banana"
+          ],
+          "answer": [
+            "Watermelon"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What fruits were kept on the right of the apples?",
+          "options": [
+            "Oranges",
+            "Mangoes",
+            "Grapes",
+            "Guavas"
+          ],
+          "answer": [
+            "Oranges"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What colour is a brinjal?",
+          "options": [
+            "Purple",
+            "Yellow",
+            "White",
+            "Orange"
+          ],
+          "answer": [
+            "Purple"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What colour is a radish?",
+          "options": [
+            "White",
+            "Purple",
+            "Green",
+            "Blue"
+          ],
+          "answer": [
+            "White"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Are these potatoes? ____, they are not.",
+          "answer": [
+            "No"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "fill",
+          "text": "Are these carrots? ____, they are.",
+          "answer": [
+            "Yes"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Which one is a flower?",
+          "options": [
+            "Rose",
+            "Potato",
+            "Apple",
+            "Onion"
+          ],
+          "answer": [
+            "Rose"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What does Mini's father do?",
+          "options": [
+            "Mini's father is a farmer.",
+            "Mini's father is a doctor.",
+            "Mini's father is a driver.",
+            "Mini's father is a teacher."
+          ],
+          "answer": [
+            "Mini's father is a farmer."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "When does Mini go to the market?",
+          "options": [
+            "Mini goes to the market every Saturday.",
+            "Mini goes to the market every Sunday.",
+            "Mini goes to the market every Monday.",
+            "Mini never goes to the market."
+          ],
+          "answer": [
+            "Mini goes to the market every Saturday."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Mango →",
+          "options": [
+            "The mango is yellow.",
+            "Yellow mango is the.",
+            "Is the mango yellow mango.",
+            "Mango the yellow is."
+          ],
+          "answer": [
+            "The mango is yellow."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Her father ____ a bag of fruits.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "watermelon",
+            "watermelan",
+            "watarmelon",
+            "watermellon"
+          ],
+          "answer": [
+            "watermelon"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "pineapple",
+            "pinapple",
+            "pineaple",
+            "pineapel"
+          ],
+          "answer": [
+            "pineapple"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "food-we-eat",
+      "number": 7,
+      "unit": "Unit 3 · Food",
+      "title": "The Food We Eat",
+      "icon": "🍱",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Why did one child have no lunch?",
+          "options": [
+            "His mother was sick",
+            "He forgot it",
+            "He ate it",
+            "It fell down"
+          ],
+          "answer": [
+            "His mother was sick"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What did the friends do when a child had no lunch?",
+          "options": [
+            "They shared their food",
+            "They laughed",
+            "They went home",
+            "They ate alone"
+          ],
+          "answer": [
+            "They shared their food"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What should we say when someone shares food with us?",
+          "options": [
+            "Thank you",
+            "Go away",
+            "No",
+            "Sorry"
+          ],
+          "answer": [
+            "Thank you"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "We get honey from ____.",
+          "options": [
+            "bees",
+            "cows",
+            "hens",
+            "goats"
+          ],
+          "answer": [
+            "bees"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "We get milk from ____.",
+          "options": [
+            "cows",
+            "bees",
+            "parrots",
+            "fish"
+          ],
+          "answer": [
+            "cows"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "We make curds and butter from ____.",
+          "options": [
+            "milk",
+            "water",
+            "honey",
+            "rice"
+          ],
+          "answer": [
+            "milk"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who grows the food we eat?",
+          "options": [
+            "Farmers",
+            "Drivers",
+            "Tailors",
+            "Painters"
+          ],
+          "answer": [
+            "Farmers"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Riddle: I am a fruit. My name is my colour. Who am I?",
+          "answer": [
+            "orange",
+            "an orange"
+          ],
+          "section": "Riddles"
+        },
+        {
+          "type": "fill",
+          "text": "Riddle: I am hard and brown outside, soft and white inside. Who am I?",
+          "answer": [
+            "coconut",
+            "a coconut"
+          ],
+          "section": "Riddles"
+        },
+        {
+          "type": "fill",
+          "text": "Riddle: If you cut me, I make you cry. Who am I?",
+          "answer": [
+            "onion",
+            "an onion"
+          ],
+          "section": "Riddles"
+        },
+        {
+          "type": "fill",
+          "text": "Riddle: I am a fruit. I come in green or purple, in a bunch. Who am I?",
+          "answer": [
+            "grapes",
+            "grape"
+          ],
+          "section": "Riddles"
+        },
+        {
+          "type": "mcq",
+          "text": "How many syllables (claps) are in 'farmer'?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "answer": [
+            "2"
+          ],
+          "explain": "far + mer = 2 claps.",
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word has only one syllable?",
+          "options": [
+            "cat",
+            "carrot",
+            "market",
+            "dinner"
+          ],
+          "answer": [
+            "cat"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Should we waste food?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": [
+            "No"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who grows the food we eat?",
+          "options": [
+            "Farmers grow the food we eat.",
+            "Drivers grow the food we eat.",
+            "Doctors grow the food we eat.",
+            "Tailors grow the food we eat."
+          ],
+          "answer": [
+            "Farmers grow the food we eat."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "What do we get from cows?",
+          "options": [
+            "We get milk from cows.",
+            "We get honey from cows.",
+            "We get eggs from cows.",
+            "We get wool from cows."
+          ],
+          "answer": [
+            "We get milk from cows."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Lunch →",
+          "options": [
+            "I share my lunch.",
+            "Lunch my share I.",
+            "Share I lunch my.",
+            "My lunch I share."
+          ],
+          "answer": [
+            "I share my lunch."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "I ____ roti with sabzi.",
+          "options": [
+            "have",
+            "has"
+          ],
+          "answer": [
+            "have"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "breakfast",
+            "brekfast",
+            "breakfst",
+            "brakefast"
+          ],
+          "answer": [
+            "breakfast"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "dinner",
+            "diner",
+            "dinnar",
+            "dinnr"
+          ],
+          "answer": [
+            "dinner"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "four-seasons",
+      "number": 8,
+      "unit": "Unit 4 · Seasons",
+      "title": "The Four Seasons",
+      "icon": "🌦️",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "In which season do flowers bloom every day?",
+          "options": [
+            "Spring",
+            "Winter",
+            "Summer",
+            "Monsoon"
+          ],
+          "answer": [
+            "Spring"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which season is hot?",
+          "options": [
+            "Summer",
+            "Winter",
+            "Monsoon",
+            "Spring"
+          ],
+          "answer": [
+            "Summer"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which season is cold?",
+          "options": [
+            "Winter",
+            "Summer",
+            "Spring",
+            "Monsoon"
+          ],
+          "answer": [
+            "Winter"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Monsoon clouds are filled with ____.",
+          "options": [
+            "rain",
+            "snow",
+            "sand",
+            "smoke"
+          ],
+          "answer": [
+            "rain"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "In summer, everyone wants a dip in the ____.",
+          "options": [
+            "pool",
+            "mud",
+            "snow",
+            "fire"
+          ],
+          "answer": [
+            "pool"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which city did Brinda visit?",
+          "options": [
+            "Hyderabad",
+            "Shimla",
+            "Nagpur",
+            "Delhi"
+          ],
+          "answer": [
+            "Hyderabad"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What was Brinda wearing in the hot weather?",
+          "options": [
+            "A cotton frock",
+            "A woollen sweater",
+            "A raincoat",
+            "A jacket"
+          ],
+          "answer": [
+            "A cotton frock"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Prithvi went to Shimla. How was the weather there?",
+          "options": [
+            "Cold",
+            "Hot",
+            "Rainy",
+            "Sunny and hot"
+          ],
+          "answer": [
+            "Cold"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What do we use in the monsoon?",
+          "options": [
+            "Umbrella",
+            "Sunglasses",
+            "Woollen cap",
+            "Fan"
+          ],
+          "answer": [
+            "Umbrella"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Pitter patter ____, I am wet through.",
+          "answer": [
+            "raindrops"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Rain on the green ____.",
+          "options": [
+            "grass",
+            "sky",
+            "sun",
+            "moon"
+          ],
+          "answer": [
+            "grass"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which word goes with winter?",
+          "options": [
+            "woollen cap",
+            "holidays in the pool",
+            "new leaves",
+            "umbrella"
+          ],
+          "answer": [
+            "woollen cap"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What do you wear in winter?",
+          "options": [
+            "I wear a sweater in winter.",
+            "I wear a swimsuit in winter.",
+            "I wear a cotton frock in winter.",
+            "I wear nothing in winter."
+          ],
+          "answer": [
+            "I wear a sweater in winter."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Which season is hot?",
+          "options": [
+            "Summer is hot.",
+            "Winter is hot.",
+            "Monsoon is hot.",
+            "Spring is cold."
+          ],
+          "answer": [
+            "Summer is hot."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Umbrella →",
+          "options": [
+            "I have an umbrella.",
+            "Umbrella an have I.",
+            "Have I umbrella an.",
+            "An I umbrella have."
+          ],
+          "answer": [
+            "I have an umbrella."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Brinda ____ a cotton frock.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": [
+            "has"
+          ],
+          "section": "Q. Fill has or have"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "winter",
+            "wintar",
+            "wenter",
+            "wintr"
+          ],
+          "answer": [
+            "winter"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "summer",
+            "sumer",
+            "summar",
+            "sammer"
+          ],
+          "answer": [
+            "summer"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    },
+    {
+      "id": "anandis-rainbow",
+      "number": 9,
+      "unit": "Unit 4 · Seasons",
+      "title": "Anandi's Rainbow",
+      "icon": "🌈",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "What was Anandi dreaming of?",
+          "options": [
+            "Rainbows",
+            "Cats",
+            "Flowers",
+            "Stars"
+          ],
+          "answer": [
+            "Rainbows"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What is the name of Anandi's cat?",
+          "options": [
+            "Milli",
+            "Mini",
+            "Pihu",
+            "Jaggu"
+          ],
+          "answer": [
+            "Milli"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What did Anandi love to do?",
+          "options": [
+            "Draw and paint",
+            "Sing and dance",
+            "Cook",
+            "Swim"
+          ],
+          "answer": [
+            "Draw and paint"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What did Anandi want to paint?",
+          "options": [
+            "The flowers of her garden",
+            "Her house",
+            "The sky",
+            "Her cat"
+          ],
+          "answer": [
+            "The flowers of her garden"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which colour did Anandi leave for the Sun?",
+          "options": [
+            "Yellow",
+            "Red",
+            "Blue",
+            "Green"
+          ],
+          "answer": [
+            "Yellow"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Anandi coloured the leaves with ____.",
+          "options": [
+            "green",
+            "red",
+            "violet",
+            "orange"
+          ],
+          "answer": [
+            "green"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What was the weather when the story began?",
+          "options": [
+            "It was raining",
+            "It was snowing",
+            "It was very hot",
+            "It was night"
+          ],
+          "answer": [
+            "It was raining"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What happened to the rainbow at the end?",
+          "options": [
+            "It was gone",
+            "It grew bigger",
+            "It turned black",
+            "It fell down"
+          ],
+          "answer": [
+            "It was gone"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How many colours does a rainbow have?",
+          "options": [
+            "7",
+            "5",
+            "3",
+            "10"
+          ],
+          "answer": [
+            "7"
+          ],
+          "explain": "Violet, indigo, blue, green, yellow, orange and red.",
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "There was a huge, bright rainbow across a clear ____ sky.",
+          "answer": [
+            "blue"
+          ],
+          "section": "Q. Fill in the blank"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these is a colour of the rainbow?",
+          "options": [
+            "Indigo",
+            "Pink",
+            "Brown",
+            "Black"
+          ],
+          "answer": [
+            "Indigo"
+          ],
+          "section": "Q. Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Name the colours of the rainbow (VIBGYOR). V stands for ____.",
+          "answer": [
+            "Violet"
+          ],
+          "section": "Q. Name the colours of the rainbow"
+        },
+        {
+          "type": "fill",
+          "text": "VIBGYOR: I stands for ____.",
+          "answer": [
+            "Indigo"
+          ],
+          "section": "Q. Name the colours of the rainbow"
+        },
+        {
+          "type": "fill",
+          "text": "VIBGYOR: B stands for ____.",
+          "answer": [
+            "Blue"
+          ],
+          "section": "Q. Name the colours of the rainbow"
+        },
+        {
+          "type": "fill",
+          "text": "VIBGYOR: G stands for ____.",
+          "answer": [
+            "Green"
+          ],
+          "section": "Q. Name the colours of the rainbow"
+        },
+        {
+          "type": "fill",
+          "text": "VIBGYOR: Y stands for ____.",
+          "answer": [
+            "Yellow"
+          ],
+          "section": "Q. Name the colours of the rainbow"
+        },
+        {
+          "type": "fill",
+          "text": "VIBGYOR: O stands for ____.",
+          "answer": [
+            "Orange"
+          ],
+          "section": "Q. Name the colours of the rainbow"
+        },
+        {
+          "type": "fill",
+          "text": "VIBGYOR: R stands for ____.",
+          "answer": [
+            "Red"
+          ],
+          "section": "Q. Name the colours of the rainbow"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'garden'.",
+          "options": [
+            "It is a garden.",
+            "garden It is a.",
+            "Is garden a it.",
+            "A it garden is."
+          ],
+          "answer": [
+            "It is a garden."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'sun'.",
+          "options": [
+            "The sun is round.",
+            "Round the is sun.",
+            "Sun the round is.",
+            "Is round sun the."
+          ],
+          "answer": [
+            "The sun is round."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "Make a sentence with 'flower'.",
+          "options": [
+            "Anandi painted a flower.",
+            "Flower painted a Anandi.",
+            "Painted Anandi flower a.",
+            "A flower Anandi painted is."
+          ],
+          "answer": [
+            "Anandi painted a flower."
+          ],
+          "section": "Q. Make sentence"
+        },
+        {
+          "type": "mcq",
+          "text": "What was the name of Anandi's cat?",
+          "options": [
+            "Anandi's cat was Milli.",
+            "Anandi's cat was Mini.",
+            "Anandi's cat was Pihu.",
+            "Anandi's cat was Jaggu."
+          ],
+          "answer": [
+            "Anandi's cat was Milli."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "What did Anandi love to do?",
+          "options": [
+            "Anandi loved to draw and paint.",
+            "Anandi loved to swim.",
+            "Anandi loved to cook.",
+            "Anandi loved to sleep."
+          ],
+          "answer": [
+            "Anandi loved to draw and paint."
+          ],
+          "section": "Q. Answer the question"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "rainbow",
+            "rainbo",
+            "ranbow",
+            "reinbow"
+          ],
+          "answer": [
+            "rainbow"
+          ],
+          "section": "Q. Spell it right"
+        },
+        {
+          "type": "mcq",
+          "text": "Choose the correct spelling.",
+          "options": [
+            "garden",
+            "gardan",
+            "gardin",
+            "gaden"
+          ],
+          "answer": [
+            "garden"
+          ],
+          "section": "Q. Spell it right"
+        }
+      ]
+    }
+  ]
+}

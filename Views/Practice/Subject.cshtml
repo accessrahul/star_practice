@@ -1,0 +1,41 @@
+@model Subject
+@{
+    ViewData["Title"] = Model.Name;
+    ViewData["BodyClass"] = $"theme-{Model.Theme}";
+    string? lastUnit = null;
+}
+<nav class="crumbs"><a href="/">Home</a> <span>›</span> @Model.Name</nav>
+
+<section class="subject-head">
+    <span class="subject-icon big" aria-hidden="true">@Model.Icon</span>
+    <div>
+        <h1>@Model.Name @if (!string.IsNullOrEmpty(Model.NativeName)) { <small>@Model.NativeName</small> }</h1>
+        <p>Book: <b>@Model.Book</b> · Pick a chapter to practise</p>
+    </div>
+</section>
+
+<div class="chapter-list">
+    @foreach (var c in Model.Chapters.OrderBy(c => c.Number))
+    {
+        if (!string.IsNullOrEmpty(c.Unit) && c.Unit != lastUnit)
+        {
+            lastUnit = c.Unit;
+            <h2 class="unit-title">@c.Unit</h2>
+        }
+        <div class="chapter-card">
+            <span class="chapter-num">@c.Number</span>
+            <span class="chapter-body">
+                <span class="chapter-title">@c.Title</span>
+                <span class="chapter-meta">@c.Questions.Count questions</span>
+                <span class="chapter-actions">
+                    @if (c.Lesson is not null)
+                    {
+                        <a class="btn btn-small btn-ghost" href="/@Model.Id/@c.Id/learn">📖 Learn</a>
+                    }
+                    <a class="btn btn-small btn-primary" href="/@Model.Id/@c.Id/test">✏️ Practice</a>
+                </span>
+            </span>
+            <span class="chapter-icon" aria-hidden="true">@c.Icon</span>
+        </div>
+    }
+</div>

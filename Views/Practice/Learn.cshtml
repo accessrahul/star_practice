@@ -1,0 +1,159 @@
+@model LearnViewModel
+@{
+    ViewData["Title"] = $"Learn: {Model.Chapter.Title}";
+    ViewData["BodyClass"] = $"theme-{Model.Subject.Theme} learn-page";
+    var cards = Model.Lesson.Cards;
+    var total = cards.Count + 1; // + Try it / finish card
+    var i = 0;
+}
+<nav class="crumbs"><a href="/">Home</a> <span>›</span> <a href="/@Model.Subject.Id">@Model.Subject.Name</a> <span>›</span> Learn</nav>
+
+<div class="lesson" id="lesson" data-lang="@Model.Subject.SpeechLang" data-total="@total">
+    <div class="lesson-top">
+        <div>
+            <p class="eyebrow">📖 Learn · Chapter @Model.Chapter.Number</p>
+            <h1>@Model.Chapter.Title</h1>
+        </div>
+        <div class="star-meter" aria-live="polite"><span data-stars>0</span> ⭐</div>
+    </div>
+
+    <div class="lesson-progress" aria-hidden="true"><span data-bar></span></div>
+
+    <div class="mascot" aria-hidden="true">
+        <span class="mascot-face">🦉</span>
+        <span class="mascot-bubble" data-mascot>Let's learn together!</span>
+    </div>
+
+    @foreach (var card in cards)
+    {
+        i++;
+        <section class="lesson-card type-@card.Type" data-card data-type="@card.Type" aria-label="Card @i of @total">
+            <div class="lesson-emoji" aria-hidden="true">@card.Emoji</div>
+            <h2 class="lesson-title">@card.Title</h2>
+            @if (!string.IsNullOrEmpty(card.Text))
+            {
+                <div class="lesson-text" data-speak>
+                    @foreach (var line in card.Text.Split('\n', StringSplitOptions.RemoveEmptyEntries))
+                    {
+                        <p>@line</p>
+                    }
+                </div>
+            }
+            @if (!string.IsNullOrEmpty(card.Pictures) && card.Type != "count")
+            {
+                <div class="pictures" aria-hidden="true">@card.Pictures</div>
+            }
+
+            @switch (card.Type)
+            {
+                case "match":
+                    var right = Enumerable.Range(0, card.Pairs.Count).OrderBy(_ => Random.Shared.Next()).ToList();
+                    <div class="match" data-match>
+                        <div class="match-col">
+                            @for (var k = 0; k < card.Pairs.Count; k++)
+                            {
+                                <button type="button" class="tile" data-left="@k">@card.Pairs[k].Q</button>
+                            }
+                        </div>
+                        <div class="match-col">
+                            @foreach (var k in right)
+                            {
+                                <button type="button" class="tile" data-right="@k">@card.Pairs[k].A</button>
+                            }
+                        </div>
+                    </div>
+                    break;
+
+                case "build":
+                    var shuffled = card.Words.Select((w, k) => (w, k)).OrderBy(_ => Random.Shared.Next()).ToList();
+                    <div class="build" data-build data-target="@string.Join(" ", card.Words)">
+                        <div class="build-line" data-line><span class="build-hint">Tap the words below</span></div>
+                        <div class="build-bank">
+                            @foreach (var (w, k) in shuffled)
+                            {
+                                <button type="button" class="tile word" data-word="@w">@w</button>
+                            }
+                        </div>
+                        <button type="button" class="btn btn-small btn-ghost" data-build-reset>↺ Start again</button>
+                    </div>
+                    break;
+
+                case "count":
+                    var pics = new List<string>();
+                    var e2 = System.Globalization.StringInfo.GetTextElementEnumerator(card.Pictures ?? "");
+                    while (e2.MoveNext()) { var t = (string)e2.Current; if (!string.IsNullOrWhiteSpace(t)) pics.Add(t); }
+                    var answer = pics.Count;
+                    var opts = new[] { answer - 1, answer + 1, answer + 2 }.Where(x => x > 0).Take(2).Append(answer).OrderBy(x => x).ToList();
+                    <div class="count" data-count-game data-answer="@answer">
+                        <div class="count-items">
+                            @foreach (var p in pics)
+                            {
+                                <span class="count-item" data-tick>@p</span>
+                            }
+                        </div>
+                        <p class="count-ask">How many? Tap each one to count, then pick the number.</p>
+                        <div class="count-opts">
+                            @foreach (var o in opts)
+                            {
+                                <button type="button" class="tile num" data-num="@o">@o</button>
+                            }
+                        </div>
+                    </div>
+                    break;
+            }
+
+            @if (card.Examples.Count > 0)
+            {
+                <ul class="examples">
+                    @foreach (var ex in card.Examples)
+                    {
+                        <li>
+                            <span class="ex-q">@ex.Q</span>
+                            <button type="button" class="ex-reveal" data-reveal>Tap to see 👀</button>
+                            <span class="ex-a" hidden>@ex.A</span>
+                        </li>
+                    }
+                </ul>
+            }
+            @if (!card.IsGame)
+            {
+                <button type="button" class="btn btn-small btn-ghost listen" data-listen>🔊 Listen</button>
+            }
+            <p class="game-msg" aria-live="polite"></p>
+        </section>
+    }
+
+    <section class="lesson-card try-it" data-card data-type="try" aria-label="Try it">
+        <div class="lesson-emoji" aria-hidden="true">🎯</div>
+        <h2 class="lesson-title">Try it!</h2>
+        @foreach (var item in Model.TryIt)
+        {
+            <div class="try-q" data-try data-answer="@item.Question.Answer[0]">
+                @if (!string.IsNullOrEmpty(item.Question.Section))
+                {
+                    <p class="q-section">@item.Question.Section</p>
+                }
+                <p class="q-text">@item.Question.Text</p>
+                <div class="options @(item.ShuffledOptions.Any(o => o.Length > 16) ? "long" : "")">
+                    @foreach (var opt in item.ShuffledOptions)
+                    {
+                        <button type="button" class="try-opt" data-opt="@opt">@opt</button>
+                    }
+                </div>
+                <p class="try-msg" aria-live="polite"></p>
+            </div>
+        }
+        <div class="finish">
+            <p class="finish-stars" data-finish>🌟 Lesson complete! 🌟</p>
+            <a class="btn btn-primary btn-big" href="/@Model.Subject.Id/@Model.Chapter.Id/test">I'm ready! Start practice ✏️</a>
+        </div>
+    </section>
+
+    <div class="lesson-nav">
+        <button type="button" class="btn btn-ghost" data-prev>← Back</button>
+        <span class="lesson-count" data-count></span>
+        <button type="button" class="btn btn-primary" data-next>Next →</button>
+    </div>
+    <p class="center sound-toggle"><button type="button" class="linkish" data-sound>🔈 Sound on</button> · <a href="/@Model.Subject.Id/@Model.Chapter.Id/test">Skip to practice →</a></p>
+</div>
+<div class="confetti" aria-hidden="true" data-confetti></div>

@@ -1,0 +1,984 @@
+{
+  "subject": "grammar",
+  "lessons": {
+    "make-sentences": {
+      "cards": [
+        {
+          "emoji": "🧩",
+          "title": "What is a sentence?",
+          "text": "A sentence is a group of words that makes sense.\nWords must be in the right order.",
+          "examples": [
+            {
+              "q": "cat / The / sleeping / is",
+              "a": "The cat is sleeping."
+            },
+            {
+              "q": "is / a / This / pen",
+              "a": "This is a pen."
+            }
+          ]
+        },
+        {
+          "emoji": "🔠",
+          "title": "Capital letter first",
+          "text": "Every sentence starts with a CAPITAL letter.\nNames of people and places also start with a capital letter.",
+          "examples": [
+            {
+              "q": "i like mangoes.",
+              "a": "I like mangoes."
+            },
+            {
+              "q": "my name is ravi.",
+              "a": "My name is Ravi."
+            }
+          ]
+        },
+        {
+          "emoji": "⏺️",
+          "title": "Full stop and question mark",
+          "text": "A telling sentence ends with a full stop ( . )\nAn asking sentence ends with a question mark ( ? )",
+          "examples": [
+            {
+              "q": "What is your name",
+              "a": "What is your name?"
+            },
+            {
+              "q": "The sun is round",
+              "a": "The sun is round."
+            }
+          ]
+        },
+        {
+          "emoji": "✍️",
+          "title": "Make a sentence",
+          "text": "Take one word and say something about it.",
+          "examples": [
+            {
+              "q": "Garden →",
+              "a": "It is a garden."
+            },
+            {
+              "q": "Sun →",
+              "a": "The sun is round."
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "sun",
+            "is",
+            "round."
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "This",
+            "is",
+            "my",
+            "book."
+          ]
+        }
+      ]
+    },
+    "naming-words": {
+      "cards": [
+        {
+          "emoji": "🏷️",
+          "title": "Naming words",
+          "text": "Naming words are names.\nThey name a person, an animal, a place or a thing.",
+          "examples": []
+        },
+        {
+          "emoji": "👧",
+          "title": "Person and animal",
+          "text": "Ravi, mother, teacher are names of people.\nCat, dog, lion are names of animals.",
+          "examples": [
+            {
+              "q": "Teacher is a name of a…",
+              "a": "person"
+            },
+            {
+              "q": "Lion is a name of an…",
+              "a": "animal"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🗂️",
+          "title": "Four kinds of names",
+          "pictures": "👧 🐶 🏫 ✏️",
+          "examples": [
+            {
+              "q": "Person",
+              "a": "Ravi, teacher"
+            },
+            {
+              "q": "Animal",
+              "a": "dog, lion"
+            },
+            {
+              "q": "Place",
+              "a": "school, park"
+            },
+            {
+              "q": "Thing",
+              "a": "pen, ball"
+            }
+          ]
+        },
+        {
+          "emoji": "🏫",
+          "title": "Place and thing",
+          "text": "School, park, Delhi are names of places.\nPen, ball, book are names of things.",
+          "examples": [
+            {
+              "q": "Park is a name of a…",
+              "a": "place"
+            },
+            {
+              "q": "Ball is a name of a…",
+              "a": "thing"
+            }
+          ]
+        },
+        {
+          "emoji": "🔍",
+          "title": "Find the naming word",
+          "text": "Look for the word that is a name.",
+          "examples": [
+            {
+              "q": "The dog barks.",
+              "a": "dog"
+            },
+            {
+              "q": "Mini has a doll.",
+              "a": "Mini, doll"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Which kind?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "Ravi",
+              "a": "person"
+            },
+            {
+              "q": "lion",
+              "a": "animal"
+            },
+            {
+              "q": "park",
+              "a": "place"
+            },
+            {
+              "q": "ball",
+              "a": "thing"
+            }
+          ]
+        }
+      ]
+    },
+    "action-words": {
+      "cards": [
+        {
+          "emoji": "🏃",
+          "title": "Action words",
+          "text": "Action words tell what we do.\nRun, jump, eat, sing, read are action words.",
+          "examples": []
+        },
+        {
+          "emoji": "🤸",
+          "title": "Do the action!",
+          "text": "Stand up and do these actions.",
+          "examples": [
+            {
+              "q": "clap",
+              "a": "👏 Clap your hands!"
+            },
+            {
+              "q": "jump",
+              "a": "🦘 Jump up!"
+            },
+            {
+              "q": "sleep",
+              "a": "😴 Close your eyes!"
+            }
+          ]
+        },
+        {
+          "emoji": "🐦",
+          "title": "What can they do?",
+          "text": "Animals do actions too.",
+          "examples": [
+            {
+              "q": "A bird can…",
+              "a": "fly"
+            },
+            {
+              "q": "A fish can…",
+              "a": "swim"
+            },
+            {
+              "q": "A dog can…",
+              "a": "bark"
+            }
+          ]
+        },
+        {
+          "emoji": "🔍",
+          "title": "Find the action word",
+          "text": "Look for the word that tells what someone does.",
+          "examples": [
+            {
+              "q": "The baby sleeps.",
+              "a": "sleeps"
+            },
+            {
+              "q": "I read a book.",
+              "a": "read"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Who does what?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🐦 bird",
+              "a": "flies"
+            },
+            {
+              "q": "🐟 fish",
+              "a": "swims"
+            },
+            {
+              "q": "🐶 dog",
+              "a": "barks"
+            },
+            {
+              "q": "🐄 cow",
+              "a": "moos"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "baby",
+            "is",
+            "sleeping."
+          ]
+        }
+      ]
+    },
+    "a-an-the": {
+      "cards": [
+        {
+          "emoji": "🅰️",
+          "title": "Vowels",
+          "text": "a, e, i, o, u are vowels.\nAll other letters are consonants.",
+          "examples": []
+        },
+        {
+          "emoji": "🍎",
+          "title": "Use 'an'",
+          "text": "Use 'an' before words that start with a vowel sound.",
+          "examples": [
+            {
+              "q": "___ apple",
+              "a": "an apple"
+            },
+            {
+              "q": "___ egg",
+              "a": "an egg"
+            },
+            {
+              "q": "___ owl",
+              "a": "an owl"
+            }
+          ]
+        },
+        {
+          "emoji": "⚽",
+          "title": "Use 'a'",
+          "text": "Use 'a' before other words.",
+          "examples": [
+            {
+              "q": "___ ball",
+              "a": "a ball"
+            },
+            {
+              "q": "___ cat",
+              "a": "a cat"
+            },
+            {
+              "q": "___ kite",
+              "a": "a kite"
+            }
+          ]
+        },
+        {
+          "emoji": "☀️",
+          "title": "Use 'the'",
+          "text": "Use 'the' for one special thing.\nThere is only one sun and one moon.",
+          "examples": [
+            {
+              "q": "___ sun is hot.",
+              "a": "The sun is hot."
+            },
+            {
+              "q": "___ moon is bright.",
+              "a": "The moon is bright."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "a or an?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "___ apple",
+              "a": "an apple"
+            },
+            {
+              "q": "___ ball",
+              "a": "a ball"
+            },
+            {
+              "q": "___ egg",
+              "a": "an egg"
+            },
+            {
+              "q": "___ kite",
+              "a": "a kite"
+            }
+          ]
+        }
+      ]
+    },
+    "one-and-many": {
+      "cards": [
+        {
+          "emoji": "🍎",
+          "title": "One and many",
+          "text": "One thing is ONE. More than one is MANY.\nTo show many, we usually add 's'.",
+          "examples": [
+            {
+              "q": "one cat →",
+              "a": "many cats"
+            },
+            {
+              "q": "one pen →",
+              "a": "many pens"
+            }
+          ]
+        },
+        {
+          "emoji": "📦",
+          "title": "Add 'es'",
+          "text": "Words ending in s, x, sh, ch get 'es'.",
+          "examples": [
+            {
+              "q": "one box →",
+              "a": "many boxes"
+            },
+            {
+              "q": "one bus →",
+              "a": "many buses"
+            },
+            {
+              "q": "one bench →",
+              "a": "many benches"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🍎",
+          "title": "One → many",
+          "pictures": "🍎 ➡️ 🍎🍎🍎"
+        },
+        {
+          "emoji": "🥭",
+          "title": "Mango and potato",
+          "text": "Some words ending in 'o' also get 'es'.",
+          "examples": [
+            {
+              "q": "one mango →",
+              "a": "many mangoes"
+            },
+            {
+              "q": "one potato →",
+              "a": "many potatoes"
+            }
+          ]
+        },
+        {
+          "emoji": "👨‍👩‍👧",
+          "title": "Special words",
+          "text": "Some words change fully!",
+          "examples": [
+            {
+              "q": "one man →",
+              "a": "many men"
+            },
+            {
+              "q": "one child →",
+              "a": "many children"
+            },
+            {
+              "q": "one foot →",
+              "a": "many feet"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "One and many",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "cat",
+              "a": "cats"
+            },
+            {
+              "q": "box",
+              "a": "boxes"
+            },
+            {
+              "q": "man",
+              "a": "men"
+            },
+            {
+              "q": "child",
+              "a": "children"
+            }
+          ]
+        }
+      ]
+    },
+    "has-have": {
+      "cards": [
+        {
+          "emoji": "✏️",
+          "title": "Has",
+          "text": "Use HAS with he, she, it and one person or thing.",
+          "examples": [
+            {
+              "q": "She ___ a doll.",
+              "a": "She has a doll."
+            },
+            {
+              "q": "It ___ a long tail.",
+              "a": "It has a long tail."
+            }
+          ]
+        },
+        {
+          "emoji": "📚",
+          "title": "Have",
+          "text": "Use HAVE with I, you, we, they and many things.",
+          "examples": [
+            {
+              "q": "They ___ books.",
+              "a": "They have books."
+            },
+            {
+              "q": "I ___ an umbrella.",
+              "a": "I have an umbrella."
+            }
+          ]
+        },
+        {
+          "emoji": "🐫",
+          "title": "Many animals",
+          "text": "Many animals → have.\nOne animal → has.",
+          "examples": [
+            {
+              "q": "Camels ___ long legs.",
+              "a": "Camels have long legs."
+            },
+            {
+              "q": "The cat ___ soft fur.",
+              "a": "The cat has soft fur."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "has or have?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "She",
+              "a": "has"
+            },
+            {
+              "q": "They",
+              "a": "have"
+            },
+            {
+              "q": "It",
+              "a": "has a tail"
+            },
+            {
+              "q": "We",
+              "a": "have hands"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "She",
+            "has",
+            "a",
+            "doll."
+          ]
+        }
+      ]
+    },
+    "is-am-are": {
+      "cards": [
+        {
+          "emoji": "🙋",
+          "title": "Am",
+          "text": "Use AM only with I.",
+          "examples": [
+            {
+              "q": "I ___ a girl.",
+              "a": "I am a girl."
+            },
+            {
+              "q": "I ___ six years old.",
+              "a": "I am six years old."
+            }
+          ]
+        },
+        {
+          "emoji": "🐱",
+          "title": "Is",
+          "text": "Use IS with he, she, it and one thing.",
+          "examples": [
+            {
+              "q": "He ___ my friend.",
+              "a": "He is my friend."
+            },
+            {
+              "q": "The cat ___ black.",
+              "a": "The cat is black."
+            }
+          ]
+        },
+        {
+          "emoji": "👫",
+          "title": "Are",
+          "text": "Use ARE with we, you, they and many things.",
+          "examples": [
+            {
+              "q": "They ___ playing.",
+              "a": "They are playing."
+            },
+            {
+              "q": "The apples ___ red.",
+              "a": "The apples are red."
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "is, am or are?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "I",
+              "a": "am"
+            },
+            {
+              "q": "He",
+              "a": "is"
+            },
+            {
+              "q": "They",
+              "a": "are"
+            },
+            {
+              "q": "You",
+              "a": "are kind"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "I",
+            "am",
+            "a",
+            "good",
+            "child."
+          ]
+        }
+      ]
+    },
+    "this-that": {
+      "cards": [
+        {
+          "emoji": "👇",
+          "title": "This and These",
+          "text": "THIS → one thing near me.\nTHESE → many things near me.",
+          "examples": [
+            {
+              "q": "___ is my bag. (near, one)",
+              "a": "This"
+            },
+            {
+              "q": "___ are my shoes. (near, many)",
+              "a": "These"
+            }
+          ]
+        },
+        {
+          "emoji": "👉",
+          "title": "That and Those",
+          "text": "THAT → one thing far away.\nTHOSE → many things far away.",
+          "examples": [
+            {
+              "q": "___ is the moon. (far, one)",
+              "a": "That"
+            },
+            {
+              "q": "___ are stars. (far, many)",
+              "a": "Those"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "📏",
+          "title": "Near and far",
+          "pictures": "👦👉🎒 near   👦👉🌙 far"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Near or far?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "this",
+              "a": "one, near"
+            },
+            {
+              "q": "that",
+              "a": "one, far"
+            },
+            {
+              "q": "these",
+              "a": "many, near"
+            },
+            {
+              "q": "those",
+              "a": "many, far"
+            }
+          ]
+        }
+      ]
+    },
+    "opposites": {
+      "cards": [
+        {
+          "emoji": "↔️",
+          "title": "Opposite words",
+          "text": "Opposite words mean the other way round.",
+          "examples": [
+            {
+              "q": "big ↔",
+              "a": "small"
+            },
+            {
+              "q": "hot ↔",
+              "a": "cold"
+            }
+          ]
+        },
+        {
+          "emoji": "☀️",
+          "title": "More opposites",
+          "text": "Say them aloud with actions!",
+          "examples": [
+            {
+              "q": "up ↔",
+              "a": "down"
+            },
+            {
+              "q": "day ↔",
+              "a": "night"
+            },
+            {
+              "q": "happy ↔",
+              "a": "sad"
+            }
+          ]
+        },
+        {
+          "emoji": "🐢",
+          "title": "Even more",
+          "text": "",
+          "examples": [
+            {
+              "q": "fast ↔",
+              "a": "slow"
+            },
+            {
+              "q": "tall ↔",
+              "a": "short"
+            },
+            {
+              "q": "open ↔",
+              "a": "close"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Opposites",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "big",
+              "a": "small"
+            },
+            {
+              "q": "hot",
+              "a": "cold"
+            },
+            {
+              "q": "happy",
+              "a": "sad"
+            },
+            {
+              "q": "fast",
+              "a": "slow"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "More opposites",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "up",
+              "a": "down"
+            },
+            {
+              "q": "day",
+              "a": "night"
+            },
+            {
+              "q": "open",
+              "a": "close"
+            },
+            {
+              "q": "old",
+              "a": "new"
+            }
+          ]
+        }
+      ]
+    },
+    "describing-words": {
+      "cards": [
+        {
+          "emoji": "🌈",
+          "title": "Describing words",
+          "text": "Describing words tell how something looks, feels or tastes.\nRed, big, soft, sweet are describing words.",
+          "examples": []
+        },
+        {
+          "emoji": "🔴",
+          "title": "Colour and size",
+          "text": "",
+          "examples": [
+            {
+              "q": "a ___ ball (colour)",
+              "a": "a red ball"
+            },
+            {
+              "q": "a ___ elephant (size)",
+              "a": "a big elephant"
+            }
+          ]
+        },
+        {
+          "emoji": "🍬",
+          "title": "Taste and touch",
+          "text": "",
+          "examples": [
+            {
+              "q": "Sugar is…",
+              "a": "sweet"
+            },
+            {
+              "q": "Ice is…",
+              "a": "cold"
+            },
+            {
+              "q": "A rabbit is…",
+              "a": "soft"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Describe it",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🍬 sugar",
+              "a": "sweet"
+            },
+            {
+              "q": "🧊 ice",
+              "a": "cold"
+            },
+            {
+              "q": "🐘 elephant",
+              "a": "big"
+            },
+            {
+              "q": "🐇 rabbit",
+              "a": "soft"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "red",
+            "ball",
+            "is",
+            "big."
+          ]
+        }
+      ]
+    },
+    "tenses": {
+      "cards": [
+        {
+          "emoji": "📅",
+          "title": "Yesterday, today, tomorrow",
+          "text": "Yesterday → was (it is over).\nToday → is (now).\nTomorrow → will be (not yet).",
+          "examples": []
+        },
+        {
+          "emoji": "🗓️",
+          "title": "Days",
+          "text": "",
+          "examples": [
+            {
+              "q": "Yesterday ___ Sunday.",
+              "a": "Yesterday was Sunday."
+            },
+            {
+              "q": "Today ___ Monday.",
+              "a": "Today is Monday."
+            },
+            {
+              "q": "Tomorrow ___ Tuesday.",
+              "a": "Tomorrow will be Tuesday."
+            }
+          ]
+        },
+        {
+          "emoji": "🚶",
+          "title": "Go → went → will go",
+          "text": "",
+          "examples": [
+            {
+              "q": "Yesterday I ___ to the park.",
+              "a": "went"
+            },
+            {
+              "q": "Tomorrow I ___ to school.",
+              "a": "will go"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Past, now, future",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "yesterday",
+              "a": "was"
+            },
+            {
+              "q": "today",
+              "a": "is"
+            },
+            {
+              "q": "tomorrow",
+              "a": "will be"
+            },
+            {
+              "q": "go",
+              "a": "went"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Yesterday",
+            "was",
+            "Sunday."
+          ]
+        }
+      ]
+    }
+  }
+}

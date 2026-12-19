@@ -1,0 +1,58 @@
+@model ResultViewModel
+@{
+    ViewData["Title"] = "Your score";
+    ViewData["BodyClass"] = $"theme-{Model.Subject.Theme}";
+    var message = Model.Stars switch
+    {
+        3 => "Superstar! Amazing work! 🎉",
+        2 => "Great job! Keep it up! 👏",
+        1 => "Good try! Practice makes perfect! 💪",
+        _ => "Let's try again together! 🌱",
+    };
+    var n = 0;
+}
+<nav class="crumbs"><a href="/">Home</a> <span>›</span> <a href="/@Model.Subject.Id">@Model.Subject.Name</a> <span>›</span> Result</nav>
+
+<section class="score-card">
+    <div class="stars" aria-label="@Model.Stars of 3 stars">
+        @for (var i = 1; i <= 3; i++)
+        {
+            <span class="star @(i <= Model.Stars ? "on" : "")" style="--d:@(i * 0.15)s">★</span>
+        }
+    </div>
+    <p class="score-big"><b>@Model.Correct</b> / @Model.Total</p>
+    <p class="score-msg">@message</p>
+    <p class="score-sub">@Model.Chapter.Title · @Model.Percent% correct</p>
+    <div class="score-actions">
+        <a class="btn btn-primary" href="/@Model.Subject.Id/@Model.Chapter.Id/test">Try again 🔁</a>
+        <a class="btn btn-ghost" href="/@Model.Subject.Id">Other chapters</a>
+    </div>
+</section>
+
+<h2 class="section-title">Check your answers</h2>
+<div class="review">
+    @foreach (var item in Model.Items)
+    {
+        n++;
+        <article class="review-item @(item.IsCorrect ? "ok" : "bad")">
+            <header>
+                <span class="q-num">Q@(n)</span>
+                <span class="badge">@(item.IsCorrect ? "✔ Correct" : "✘ Not quite")</span>
+            </header>
+            @if (!string.IsNullOrEmpty(item.Question.Section))
+            {
+                <p class="q-section">@item.Question.Section</p>
+            }
+            <p class="q-text">@item.Question.Text</p>
+            <p class="ans">Your answer: <b>@(string.IsNullOrWhiteSpace(item.Given) ? "(left blank)" : item.Given)</b></p>
+            @if (!item.IsCorrect)
+            {
+                <p class="ans right">Correct answer: <b>@item.Question.Answer[0]</b></p>
+            }
+            @if (!string.IsNullOrEmpty(item.Question.Explain))
+            {
+                <p class="explain">💡 @item.Question.Explain</p>
+            }
+        </article>
+    }
+</div>

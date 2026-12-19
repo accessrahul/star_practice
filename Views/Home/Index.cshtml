@@ -1,0 +1,38 @@
+@model IReadOnlyList<Subject>
+@{
+    ViewData["Title"] = "Home";
+}
+<section class="hero">
+    <div class="hero-text">
+        <h1>Hello, little star! <span aria-hidden="true">👋</span></h1>
+        <p>Pick a subject, choose a chapter and start your practice test.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">🚀</div>
+</section>
+
+<h2 class="section-title">Choose a subject</h2>
+<div class="subject-grid">
+    @foreach (var s in Model)
+    {
+        <a class="subject-card theme-@s.Theme" href="/@s.Id">
+            <span class="subject-icon" aria-hidden="true">@s.Icon</span>
+            <span class="subject-name">@s.Name</span>
+            @if (!string.IsNullOrEmpty(s.NativeName))
+            {
+                <span class="subject-native">@s.NativeName</span>
+            }
+            <span class="subject-meta">@s.Book · @s.Chapters.Count chapters</span>
+            <span class="subject-go">Let's go →</span>
+        </a>
+    }
+</div>
+
+<section class="how">
+    <h2 class="section-title">How it works</h2>
+    <ol class="steps">
+        <li><span>1</span>Pick a subject</li>
+        <li><span>2</span>Choose a chapter</li>
+        <li><span>3</span>Answer 10 questions</li>
+        <li><span>4</span>See your stars ⭐</li>
+    </ol>
+</section>

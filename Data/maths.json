@@ -1,0 +1,2264 @@
+{
+  "id": "maths",
+  "name": "Maths",
+  "nativeName": "गणित",
+  "book": "Joyful Mathematics",
+  "icon": "🔢",
+  "theme": "maths",
+  "order": 1,
+  "chapters": [
+    {
+      "id": "finding-the-furry-cat",
+      "number": 1,
+      "title": "Finding the Furry Cat!",
+      "icon": "🐱",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Where do you put your shoes: inside or outside the room?",
+          "options": [
+            "Outside",
+            "Inside"
+          ],
+          "answer": [
+            "Outside"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Where do you throw the garbage?",
+          "options": [
+            "Inside the dustbin",
+            "Outside the dustbin"
+          ],
+          "answer": [
+            "Inside the dustbin"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Birds sit ____ the tree (on its branches).",
+          "options": [
+            "on",
+            "under",
+            "inside",
+            "below"
+          ],
+          "answer": [
+            "on"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Our eyebrows are ____ our eyes.",
+          "options": [
+            "above",
+            "below",
+            "inside",
+            "under"
+          ],
+          "answer": [
+            "above"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Our smile (mouth) is ____ our nose.",
+          "options": [
+            "below",
+            "above",
+            "on",
+            "inside"
+          ],
+          "answer": [
+            "below"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which colour is at the top of our National Flag (tiranga)?",
+          "options": [
+            "Saffron",
+            "White",
+            "Green",
+            "Blue"
+          ],
+          "answer": [
+            "Saffron"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Which colour is below the white colour on the tiranga?",
+          "options": [
+            "Green",
+            "Saffron",
+            "Pink",
+            "Blue"
+          ],
+          "answer": [
+            "Green"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Where is the Ashoka Chakra on the tiranga?",
+          "options": [
+            "In the middle",
+            "On a corner",
+            "On a side",
+            "At the bottom"
+          ],
+          "answer": [
+            "In the middle"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How many colours are there in the tiranga (not counting the chakra)?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "answer": [
+            "3"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "The cat was hiding ____ the mat.",
+          "options": [
+            "below",
+            "above",
+            "on top of",
+            "beside"
+          ],
+          "answer": [
+            "below"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "A train has 5 bogies after the engine. The red bogie is 3rd. How many bogies are before the red bogie?",
+          "options": [
+            "2",
+            "3",
+            "1",
+            "4"
+          ],
+          "answer": [
+            "2"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "The opposite of 'inside' is ____.",
+          "options": [
+            "outside",
+            "under",
+            "above",
+            "near"
+          ],
+          "answer": [
+            "outside"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "The opposite of 'far' is ____.",
+          "options": [
+            "near",
+            "above",
+            "below",
+            "out"
+          ],
+          "answer": [
+            "near"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "The cat is ____ the mat (hiding below it).",
+          "options": [
+            "under",
+            "on",
+            "above",
+            "outside"
+          ],
+          "answer": [
+            "under"
+          ],
+          "section": "Word problem"
+        }
+      ]
+    },
+    {
+      "id": "what-is-long-what-is-round",
+      "number": 2,
+      "title": "What is Long? What is Round?",
+      "icon": "⚽",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Which of these is round?",
+          "options": [
+            "Ball",
+            "Pencil",
+            "Ruler",
+            "Stick"
+          ],
+          "answer": [
+            "Ball"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these is long?",
+          "options": [
+            "Pencil box",
+            "Ball",
+            "Orange",
+            "Coin"
+          ],
+          "answer": [
+            "Pencil box"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which shape is like a matchbox?",
+          "options": [
+            "Box (cuboid)",
+            "Ball (sphere)",
+            "Cap (cone)",
+            "Glass (cylinder)"
+          ],
+          "answer": [
+            "Box (cuboid)"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "A birthday cap has the shape of a ____.",
+          "options": [
+            "cone",
+            "ball",
+            "box",
+            "cube"
+          ],
+          "answer": [
+            "cone"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these can roll?",
+          "options": [
+            "Ball",
+            "Book",
+            "Brick",
+            "Matchbox"
+          ],
+          "answer": [
+            "Ball"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these slides but does not roll?",
+          "options": [
+            "Book",
+            "Ball",
+            "Marble",
+            "Orange"
+          ],
+          "answer": [
+            "Book"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which of these can both roll and slide?",
+          "options": [
+            "Glass (tumbler)",
+            "Ball",
+            "Brick",
+            "Book"
+          ],
+          "answer": [
+            "Glass (tumbler)"
+          ],
+          "explain": "A glass rolls on its side and slides when standing.",
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "In 'Wise Grandmother', the lamb was put into a ____.",
+          "options": [
+            "dholak",
+            "basket",
+            "box",
+            "bag"
+          ],
+          "answer": [
+            "dholak"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Why could the dholak reach home fast?",
+          "options": [
+            "It is round, so it rolled",
+            "It had wheels",
+            "The wolf pushed it",
+            "It could fly"
+          ],
+          "answer": [
+            "It is round, so it rolled"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Who wanted to catch the lamb?",
+          "options": [
+            "The wolf",
+            "The lion",
+            "The grandmother",
+            "The dog"
+          ],
+          "answer": [
+            "The wolf"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Write 'R' for roll or 'S' for slide: a carrom striker ____",
+          "answer": [
+            "S"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Ravi has a ball, a pencil and a bangle. Which is long?",
+          "options": [
+            "Pencil",
+            "Ball",
+            "Bangle"
+          ],
+          "answer": [
+            "Pencil"
+          ],
+          "section": "Word problem"
+        }
+      ]
+    },
+    {
+      "id": "mango-treat",
+      "number": 3,
+      "title": "Mango Treat",
+      "icon": "🥭",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Who was eating the mango in the beginning?",
+          "options": [
+            "A squirrel",
+            "A monkey",
+            "A crow",
+            "A cat"
+          ],
+          "answer": [
+            "A squirrel"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How many more birds joined each time?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "answer": [
+            "1"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How many birds and animals ate the mango at the end?",
+          "options": [
+            "9",
+            "5",
+            "7",
+            "10"
+          ],
+          "answer": [
+            "9"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "fill",
+          "text": "1 more than 4 is __",
+          "answer": [
+            "5"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "1 more than 8 is __",
+          "answer": [
+            "9"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Missing number: 4, 5, 6, __, 8",
+          "answer": [
+            "7"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Missing number: 1, 2, __, 4, 5",
+          "answer": [
+            "3"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Missing number: 5, 6, 7, __, 9",
+          "answer": [
+            "8"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is the biggest number?",
+          "options": [
+            "9",
+            "6",
+            "3",
+            "7"
+          ],
+          "answer": [
+            "9"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is the smallest number?",
+          "options": [
+            "2",
+            "5",
+            "8",
+            "4"
+          ],
+          "answer": [
+            "2"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "There are 5 children and 3 pencils. Pencils are ____ the children.",
+          "options": [
+            "less than",
+            "more than",
+            "same as"
+          ],
+          "answer": [
+            "less than"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Which two groups together make 8?",
+          "options": [
+            "5 and 3",
+            "4 and 3",
+            "6 and 1",
+            "2 and 2"
+          ],
+          "answer": [
+            "5 and 3"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "The group of 7 stars we see at night is called ____.",
+          "options": [
+            "Saptarshi",
+            "Chandrayaan",
+            "Rainbow",
+            "Dhruv"
+          ],
+          "answer": [
+            "Saptarshi"
+          ],
+          "explain": "Saptarshi is also called the Big Dipper.",
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Ekta Diwas is celebrated on ____.",
+          "options": [
+            "31st October",
+            "15th August",
+            "26th January",
+            "2nd October"
+          ],
+          "answer": [
+            "31st October"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Put in order from smallest: 7, 2, 5. The first number is __",
+          "answer": [
+            "2"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "4 birds were eating. 1 more joined. Now there are __ birds.",
+          "answer": [
+            "5"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "fill",
+          "text": "1 more than 6 = __",
+          "answer": [
+            "7"
+          ],
+          "section": "Fill in the box"
+        }
+      ]
+    },
+    {
+      "id": "making-10",
+      "number": 4,
+      "title": "Making 10",
+      "icon": "🐞",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "Gola monkey had 4 buttons and lost them all. How many buttons are left?",
+          "options": [
+            "0",
+            "1",
+            "4",
+            "2"
+          ],
+          "answer": [
+            "0"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "How many suns do you see at night?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "Many"
+          ],
+          "answer": [
+            "0"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How many moons do you see at noon?",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "Many"
+          ],
+          "answer": [
+            "0"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Aastha is 9 years old. After 1 more year she will be __",
+          "answer": [
+            "10"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "1 + __ = 10",
+          "answer": [
+            "9"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "3 + __ = 10",
+          "answer": [
+            "7"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "6 + __ = 10",
+          "answer": [
+            "4"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "2 + __ = 5",
+          "answer": [
+            "3"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "4 + __ = 5",
+          "answer": [
+            "1"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "10 and 3 is ____.",
+          "options": [
+            "13",
+            "103",
+            "7",
+            "31"
+          ],
+          "answer": [
+            "13"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How do we write 16 in words?",
+          "options": [
+            "Sixteen",
+            "Sixty",
+            "Six",
+            "Fifteen"
+          ],
+          "answer": [
+            "Sixteen"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "10 and 9 is __",
+          "answer": [
+            "19"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Which pair makes 10?",
+          "options": [
+            "4 and 6",
+            "4 and 5",
+            "3 and 6",
+            "2 and 9"
+          ],
+          "answer": [
+            "4 and 6"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Count back: 5, 4, 3, 2, 1, __",
+          "options": [
+            "0",
+            "6",
+            "10",
+            "1"
+          ],
+          "answer": [
+            "0"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "7 + __ = 10",
+          "answer": [
+            "3"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "5 + __ = 10",
+          "answer": [
+            "5"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Riya has 8 bangles. How many more to make 10?",
+          "answer": [
+            "2"
+          ],
+          "section": "Word problem"
+        }
+      ]
+    },
+    {
+      "id": "vegetable-farm",
+      "number": 6,
+      "title": "Vegetable Farm",
+      "icon": "🥕",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "7 tomatoes and 5 tomatoes: 7 + 5 = __",
+          "answer": [
+            "12"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "9 carrots and 4 carrots: 9 + 4 = __",
+          "answer": [
+            "13"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "8 + 8 = __",
+          "answer": [
+            "16"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "12 + 4 = __",
+          "answer": [
+            "16"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "6 + 8 = __",
+          "answer": [
+            "14"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "15 − 9 = __",
+          "answer": [
+            "6"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "16 − 4 = __",
+          "answer": [
+            "12"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "14 − 7 = __",
+          "answer": [
+            "7"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "15 − 0 = __",
+          "answer": [
+            "15"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Aman has 8 laddoos. Charanjeet brought 6. How many laddoos in all?",
+          "options": [
+            "14",
+            "12",
+            "2",
+            "16"
+          ],
+          "answer": [
+            "14"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Sheena has 12 bangles and gets 6 more. How many now?",
+          "options": [
+            "18",
+            "6",
+            "16",
+            "20"
+          ],
+          "answer": [
+            "18"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "A bus has 18 seats. 9 children are sitting. How many more can sit?",
+          "options": [
+            "9",
+            "18",
+            "27",
+            "8"
+          ],
+          "answer": [
+            "9"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Raman had 12 bananas and has 5 left. How many did he eat?",
+          "options": [
+            "7",
+            "17",
+            "5",
+            "6"
+          ],
+          "answer": [
+            "7"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "A potter had 9 diyas, sold 5, then made 7 more. How many now?",
+          "options": [
+            "11",
+            "21",
+            "4",
+            "16"
+          ],
+          "answer": [
+            "11"
+          ],
+          "explain": "9 − 5 = 4, then 4 + 7 = 11.",
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Which one equals 15?",
+          "options": [
+            "8 + 7",
+            "9 + 9",
+            "10 + 2",
+            "11 + 3"
+          ],
+          "answer": [
+            "8 + 7"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "9 + 6 = __",
+          "answer": [
+            "15"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "17 − 9 = __",
+          "answer": [
+            "8"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Kuljeet had 14 toffees and has 6 left. How many did she share?",
+          "answer": [
+            "8"
+          ],
+          "section": "Word problem"
+        }
+      ]
+    },
+    {
+      "id": "fun-with-numbers",
+      "number": 8,
+      "title": "Fun with Numbers",
+      "icon": "🔟",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "Write in numbers: Twenty One",
+          "answer": [
+            "21"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Write in numbers: Thirty Five",
+          "answer": [
+            "35"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Write in numbers: Forty Eight",
+          "answer": [
+            "48"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Which number comes just after 29?",
+          "options": [
+            "30",
+            "28",
+            "39",
+            "20"
+          ],
+          "answer": [
+            "30"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which number comes just before 40?",
+          "options": [
+            "39",
+            "41",
+            "30",
+            "49"
+          ],
+          "answer": [
+            "39"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Fill the missing number: 33, 34, __, 36",
+          "answer": [
+            "35"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Fill the missing number: 45, 46, 47, __",
+          "answer": [
+            "48"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Each box holds 10 oranges. How many boxes for 30 oranges?",
+          "options": [
+            "3",
+            "10",
+            "30",
+            "4"
+          ],
+          "answer": [
+            "3"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "How many tens are there in 40?",
+          "options": [
+            "4",
+            "40",
+            "10",
+            "0"
+          ],
+          "answer": [
+            "4"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is bigger?",
+          "options": [
+            "52",
+            "25",
+            "49",
+            "38"
+          ],
+          "answer": [
+            "52"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How do we write 60 in words?",
+          "options": [
+            "Sixty",
+            "Sixteen",
+            "Six",
+            "Fifty"
+          ],
+          "answer": [
+            "Sixty"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Count back: 50, 49, 48, __",
+          "answer": [
+            "47"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "2 tens and 7 ones make ____.",
+          "options": [
+            "27",
+            "72",
+            "9",
+            "207"
+          ],
+          "answer": [
+            "27"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "What number is 1 ten more than 41?",
+          "answer": [
+            "51"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Number just after 59 = __",
+          "answer": [
+            "60"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Number between 44 and 46 = __",
+          "answer": [
+            "45"
+          ],
+          "section": "Fill in the box"
+        }
+      ]
+    },
+    {
+      "id": "utsav",
+      "number": 9,
+      "title": "Utsav (Patterns)",
+      "icon": "🪁",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "Complete the pattern: 2, 4, 6, 8, __",
+          "answer": [
+            "10"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Complete the pattern: 5, 10, 15, 20, __",
+          "answer": [
+            "25"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Complete the pattern: 1, 3, 5, 7, __",
+          "answer": [
+            "9"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Complete the pattern: 10, 20, 30, __",
+          "answer": [
+            "40"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "What comes next? 🔴 🔵 🔴 🔵 🔴 __",
+          "options": [
+            "🔵",
+            "🔴",
+            "🟢",
+            "🟡"
+          ],
+          "answer": [
+            "🔵"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What comes next? ⭐ ⭐ 🌙 ⭐ ⭐ 🌙 ⭐ ⭐ __",
+          "options": [
+            "🌙",
+            "⭐",
+            "☀️",
+            "🌈"
+          ],
+          "answer": [
+            "🌙"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "What comes next? 🔺 🟦 🟦 🔺 🟦 🟦 🔺 __",
+          "options": [
+            "🟦",
+            "🔺",
+            "⚪",
+            "⭐"
+          ],
+          "answer": [
+            "🟦"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Complete the pattern: 20, 18, 16, 14, __",
+          "answer": [
+            "12"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Which festival marks the start of the harvest season?",
+          "options": [
+            "Makar Sankranti",
+            "Diwali",
+            "Christmas",
+            "Holi"
+          ],
+          "answer": [
+            "Makar Sankranti"
+          ],
+          "explain": "Makar Sankranti, Pongal, Bihu and Lohri all celebrate the harvest.",
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Murthy and Vani help their Amma make a ____.",
+          "options": [
+            "kolam (rangoli)",
+            "cake",
+            "kite",
+            "pot"
+          ],
+          "answer": [
+            "kolam (rangoli)"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Complete: 3, 6, 9, 12, __",
+          "answer": [
+            "15"
+          ],
+          "section": "Fill in the box"
+        }
+      ]
+    },
+    {
+      "id": "how-do-i-spend-my-day",
+      "number": 10,
+      "title": "How do I Spend my Day?",
+      "icon": "⏰",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "When does the sun rise?",
+          "options": [
+            "Morning",
+            "Night",
+            "Evening",
+            "Afternoon"
+          ],
+          "answer": [
+            "Morning"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "When is the sun high in the sky?",
+          "options": [
+            "Afternoon",
+            "Night",
+            "Early morning",
+            "Evening"
+          ],
+          "answer": [
+            "Afternoon"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "When do we see the moon and stars?",
+          "options": [
+            "Night",
+            "Morning",
+            "Afternoon",
+            "Noon"
+          ],
+          "answer": [
+            "Night"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "When does the sun set?",
+          "options": [
+            "Evening",
+            "Morning",
+            "Afternoon",
+            "Midnight"
+          ],
+          "answer": [
+            "Evening"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Pihu eats breakfast in the ____.",
+          "options": [
+            "morning",
+            "night",
+            "evening",
+            "afternoon"
+          ],
+          "answer": [
+            "morning"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Pihu has dinner with her family at ____.",
+          "options": [
+            "night",
+            "morning",
+            "noon",
+            "sunrise"
+          ],
+          "answer": [
+            "night"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "How old is Pihu?",
+          "options": [
+            "6 years",
+            "8 years",
+            "4 years",
+            "10 years"
+          ],
+          "answer": [
+            "6 years"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which takes longer?",
+          "options": [
+            "Sleeping at night",
+            "Brushing teeth",
+            "Washing hands",
+            "Drinking water"
+          ],
+          "answer": [
+            "Sleeping at night"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which season is the hottest?",
+          "options": [
+            "Summer",
+            "Winter",
+            "Monsoon",
+            "Spring"
+          ],
+          "answer": [
+            "Summer"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "In which season do we need an umbrella the most?",
+          "options": [
+            "Monsoon",
+            "Winter",
+            "Spring",
+            "Summer"
+          ],
+          "answer": [
+            "Monsoon"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Which do we wear in winter?",
+          "options": [
+            "Sweater",
+            "Cotton frock",
+            "Raincoat",
+            "Swimsuit"
+          ],
+          "answer": [
+            "Sweater"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Pihu brushes her teeth in the ____.",
+          "options": [
+            "morning",
+            "afternoon",
+            "night only",
+            "never"
+          ],
+          "answer": [
+            "morning"
+          ],
+          "section": "Word problem"
+        }
+      ]
+    },
+    {
+      "id": "how-many-times",
+      "number": 11,
+      "title": "How Many Times?",
+      "icon": "🎠",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "2 + 2 + 2 + 2 = __",
+          "answer": [
+            "8"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "3 + 3 + 3 = __",
+          "answer": [
+            "9"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "6 times 3 = __",
+          "answer": [
+            "18"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "9 times 2 = __",
+          "answer": [
+            "18"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "4 times 5 = __",
+          "answer": [
+            "20"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "4 children sit in each compartment. There are 5 compartments. How many children in all?",
+          "options": [
+            "20",
+            "9",
+            "16",
+            "25"
+          ],
+          "answer": [
+            "20"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Each plate has 3 jalebis. 6 plates have how many jalebis?",
+          "options": [
+            "18",
+            "9",
+            "12",
+            "36"
+          ],
+          "answer": [
+            "18"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "2 + 2 + 2 + 2 + 2 is the same as ____.",
+          "options": [
+            "5 times 2",
+            "2 times 2",
+            "5 times 5",
+            "10 times 2"
+          ],
+          "answer": [
+            "5 times 2"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "A cycle has 2 wheels. How many wheels do 3 cycles have?",
+          "options": [
+            "6",
+            "5",
+            "3",
+            "8"
+          ],
+          "answer": [
+            "6"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "fill",
+          "text": "5 times 3 = __",
+          "answer": [
+            "15"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "3 times 3 = __",
+          "answer": [
+            "9"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "2 × 5 = __",
+          "answer": [
+            "10"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "3 × 4 = __",
+          "answer": [
+            "12"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Each bench has 2 children. 6 benches have __ children.",
+          "answer": [
+            "12"
+          ],
+          "section": "Word problem"
+        }
+      ]
+    },
+    {
+      "id": "how-much-can-we-spend",
+      "number": 12,
+      "title": "How Much Can We Spend?",
+      "icon": "💰",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "One ball costs ₹20. How many ₹5 coins make ₹20?",
+          "options": [
+            "4",
+            "5",
+            "2",
+            "10"
+          ],
+          "answer": [
+            "4"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "How many ₹10 notes make ₹20?",
+          "options": [
+            "2",
+            "1",
+            "10",
+            "20"
+          ],
+          "answer": [
+            "2"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "A car costs ₹14. Riya has ₹10. How much more does she need?",
+          "options": [
+            "₹4",
+            "₹24",
+            "₹10",
+            "₹14"
+          ],
+          "answer": [
+            "₹4"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "fill",
+          "text": "₹10 + ₹10 + ₹5 = ₹__",
+          "answer": [
+            "25"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "₹2 + ₹2 + ₹1 = ₹__",
+          "answer": [
+            "5"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is a coin, not a note?",
+          "options": [
+            "₹5",
+            "₹50",
+            "₹100",
+            "₹20 note"
+          ],
+          "answer": [
+            "₹5"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Which is more money?",
+          "options": [
+            "₹50",
+            "₹20",
+            "₹10",
+            "₹5"
+          ],
+          "answer": [
+            "₹50"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "mcq",
+          "text": "Riya and Sahil together have ₹30. Riya has ₹10. How much does Sahil have?",
+          "options": [
+            "₹20",
+            "₹10",
+            "₹30",
+            "₹40"
+          ],
+          "answer": [
+            "₹20"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "Where do we save coins at home?",
+          "options": [
+            "Gullak (piggy bank)",
+            "Dustbin",
+            "Shoe",
+            "Pillow"
+          ],
+          "answer": [
+            "Gullak (piggy bank)"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "₹20 = ₹10 + ₹__",
+          "answer": [
+            "10"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "₹5 + ₹5 + ₹5 + ₹5 = ₹__",
+          "answer": [
+            "20"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "A pencil costs ₹5. Two pencils cost ₹__",
+          "answer": [
+            "10"
+          ],
+          "section": "Word problem"
+        }
+      ]
+    },
+    {
+      "id": "so-many-toys",
+      "number": 13,
+      "title": "So Many Toys",
+      "icon": "🧸",
+      "questions": [
+        {
+          "type": "mcq",
+          "text": "5 dolls and 3 cars. The number of dolls is ____ the number of cars.",
+          "options": [
+            "more than",
+            "less than",
+            "equal to"
+          ],
+          "answer": [
+            "more than"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "4 elephants and 4 teddy bears. Elephants are ____ teddy bears.",
+          "options": [
+            "equal to",
+            "more than",
+            "less than"
+          ],
+          "answer": [
+            "equal to"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "mcq",
+          "text": "2 red flowers and 6 blue flowers. Red flowers are ____ blue flowers.",
+          "options": [
+            "less than",
+            "more than",
+            "equal to"
+          ],
+          "answer": [
+            "less than"
+          ],
+          "section": "Word problem"
+        },
+        {
+          "type": "fill",
+          "text": "Who am I? I am 3 more than 8 and 3 less than 14.",
+          "answer": [
+            "11"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Who am I? I am just before 40.",
+          "answer": [
+            "39"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Who am I? I am just after 35.",
+          "answer": [
+            "36"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Who am I? Add 5 to me and you will get 24.",
+          "answer": [
+            "19"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Who am I? Take 8 away from me and 14 is left.",
+          "answer": [
+            "22"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Who am I? I am between 5 and 10. Upside down I become 3 more.",
+          "answer": [
+            "6"
+          ],
+          "explain": "6 upside down is 9, and 9 is 3 more than 6.",
+          "section": "Fill in the box"
+        },
+        {
+          "type": "mcq",
+          "text": "How many times can you take away 5 from 25?",
+          "options": [
+            "5",
+            "4",
+            "25",
+            "20"
+          ],
+          "answer": [
+            "5"
+          ],
+          "section": "Choose the correct answer"
+        },
+        {
+          "type": "fill",
+          "text": "Who am I? I am after 50 and before 54. The sum of my digits is 7.",
+          "answer": [
+            "52"
+          ],
+          "section": "Fill in the box"
+        },
+        {
+          "type": "fill",
+          "text": "Which is more, 38 or 83? __",
+          "answer": [
+            "83"
+          ],
+          "section": "Fill in the box"
+        }
+      ]
+    },
+    {
+      "id": "dodging-tables",
+      "number": 14,
+      "unit": "Extra Practice",
+      "title": "Dodging Tables (2 to 10)",
+      "icon": "✖️",
+      "questions": [
+        {
+          "type": "fill",
+          "text": "5 × 10 = __",
+          "answer": [
+            "50"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "3 × 8 = __",
+          "answer": [
+            "24"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "5 × 3 = __",
+          "answer": [
+            "15"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "2 × 1 = __",
+          "answer": [
+            "2"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "10 × 10 = __",
+          "answer": [
+            "100"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "6 × 6 = __",
+          "answer": [
+            "36"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "5 × 4 = __",
+          "answer": [
+            "20"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "4 × 5 = __",
+          "answer": [
+            "20"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "4 × 2 = __",
+          "answer": [
+            "8"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "6 × 9 = __",
+          "answer": [
+            "54"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "7 × 8 = __",
+          "answer": [
+            "56"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "6 × 3 = __",
+          "answer": [
+            "18"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "2 × 2 = __",
+          "answer": [
+            "4"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "9 × 9 = __",
+          "answer": [
+            "81"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "5 × 9 = __",
+          "answer": [
+            "45"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "8 × 7 = __",
+          "answer": [
+            "56"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "3 × 1 = __",
+          "answer": [
+            "3"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "8 × 8 = __",
+          "answer": [
+            "64"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "3 × 7 = __",
+          "answer": [
+            "21"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "10 × 1 = __",
+          "answer": [
+            "10"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "9 × 2 = __",
+          "answer": [
+            "18"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "8 × 1 = __",
+          "answer": [
+            "8"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "4 × 6 = __",
+          "answer": [
+            "24"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "4 × 3 = __",
+          "answer": [
+            "12"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "2 × 6 = __",
+          "answer": [
+            "12"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "7 × 3 = __",
+          "answer": [
+            "21"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "7 × 9 = __",
+          "answer": [
+            "63"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "6 × 8 = __",
+          "answer": [
+            "48"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "8 × 2 = __",
+          "answer": [
+            "16"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "9 × 4 = __",
+          "answer": [
+            "36"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "7 × 7 = __",
+          "answer": [
+            "49"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "4 × 10 = __",
+          "answer": [
+            "40"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "4 × 1 = __",
+          "answer": [
+            "4"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "9 × 8 = __",
+          "answer": [
+            "72"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "5 × 2 = __",
+          "answer": [
+            "10"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "3 × 4 = __",
+          "answer": [
+            "12"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "2 × 4 = __",
+          "answer": [
+            "8"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "6 × 5 = __",
+          "answer": [
+            "30"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "9 × 7 = __",
+          "answer": [
+            "63"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "fill",
+          "text": "6 × 10 = __",
+          "answer": [
+            "60"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "mcq",
+          "text": "3 × 6 = ?",
+          "options": [
+            "18",
+            "9",
+            "36",
+            "16"
+          ],
+          "answer": [
+            "18"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "mcq",
+          "text": "5 × 10 = ?",
+          "options": [
+            "50",
+            "15",
+            "10",
+            "510"
+          ],
+          "answer": [
+            "50"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "mcq",
+          "text": "7 × 4 = ?",
+          "options": [
+            "28",
+            "11",
+            "24",
+            "32"
+          ],
+          "answer": [
+            "28"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "mcq",
+          "text": "9 × 6 = ?",
+          "options": [
+            "54",
+            "15",
+            "56",
+            "45"
+          ],
+          "answer": [
+            "54"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "mcq",
+          "text": "8 × 6 = ?",
+          "options": [
+            "48",
+            "14",
+            "42",
+            "56"
+          ],
+          "answer": [
+            "48"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        },
+        {
+          "type": "mcq",
+          "text": "10 × 7 = ?",
+          "options": [
+            "70",
+            "17",
+            "77",
+            "60"
+          ],
+          "answer": [
+            "70"
+          ],
+          "section": "Dodging tables (2 to 10)"
+        }
+      ]
+    }
+  ]
+}

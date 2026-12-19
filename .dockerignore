@@ -1,0 +1,8 @@
+bin/
+obj/
+publish/
+.vs/
+*.user
+.git/
+Dockerfile
+README.md

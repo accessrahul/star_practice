@@ -1,0 +1,57 @@
+@model TestViewModel
+@{
+    ViewData["Title"] = $"{Model.Chapter.Title} test";
+    ViewData["BodyClass"] = $"theme-{Model.Subject.Theme}";
+    var n = 0;
+}
+<nav class="crumbs"><a href="/">Home</a> <span>›</span> <a href="/@Model.Subject.Id">@Model.Subject.Name</a> <span>›</span> Test</nav>
+
+<div class="test-head">
+    <div>
+        <p class="eyebrow">@Model.Subject.Icon @Model.Subject.Name · Chapter @Model.Chapter.Number</p>
+        <h1>@Model.Chapter.Title</h1>
+    </div>
+    <div class="progress" aria-live="polite">
+        <div class="progress-bar"><span id="progressFill" style="width:0%"></span></div>
+        <span id="progressText">0 of @Model.Questions.Count answered</span>
+    </div>
+</div>
+
+<form method="post" action="/@Model.Subject.Id/@Model.Chapter.Id/result" id="testForm" data-total="@Model.Questions.Count">
+    @Html.AntiForgeryToken()
+    @foreach (var item in Model.Questions)
+    {
+        n++;
+        var q = item.Question;
+        <fieldset class="q-card" data-q>
+            <input type="hidden" name="Keys" value="@q.Key" />
+            @if (!string.IsNullOrEmpty(q.Section))
+            {
+                <p class="q-section">@q.Section</p>
+            }
+            <legend><span class="q-num">Q@(n)</span><span class="q-text">@q.Text</span></legend>
+            @if (q.IsMcq)
+            {
+                <div class="options @(item.ShuffledOptions.Any(o => o.Length > 16) ? "long" : "")">
+                    @foreach (var opt in item.ShuffledOptions)
+                    {
+                        <label class="option">
+                            <input type="radio" name="Answers[@q.Key]" value="@opt" />
+                            <span>@opt</span>
+                        </label>
+                    }
+                </div>
+            }
+            else
+            {
+                <label class="fill">
+                    <span class="sr-only">Your answer</span>
+                    <input type="text" name="Answers[@q.Key]" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Type your answer" />
+                </label>
+            }
+        </fieldset>
+    }
+    <div class="submit-bar">
+        <button type="submit" class="btn btn-primary btn-big">Check my answers ✅</button>
+    </div>
+</form>

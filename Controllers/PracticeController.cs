@@ -1,0 +1,75 @@
+using Microsoft.AspNetCore.Mvc;
+using StarPractice.Web.Models;
+using StarPractice.Web.Services;
+
+namespace StarPractice.Web.Controllers;
+
+public class PracticeController(QuestionBankService bank) : Controller
+{
+    private const int QuestionsPerTest = 10;
+
+    [HttpGet("/{subjectId}")]
+    public IActionResult Subject(string subjectId)
+    {
+        var subject = bank.GetSubject(subjectId);
+        return subject is null ? NotFound() : View(subject);
+    }
+
+    [HttpGet("/{subjectId}/{chapterId}/learn")]
+    public IActionResult Learn(string subjectId, string chapterId)
+    {
+        var subject = bank.GetSubject(subjectId);
+        var chapter = subject is null ? null : bank.GetChapter(subject, chapterId);
+        if (subject is null || chapter is null) return NotFound();
+        if (chapter.Lesson is null) return RedirectToAction(nameof(Test), new { subjectId, chapterId });
+
+        return View(new LearnViewModel
+        {
+            Subject = subject,
+            Chapter = chapter,
+            Lesson = chapter.Lesson,
+            TryIt = bank.BuildTryIt(chapter),
+        });
+    }
+
+    [HttpGet("/{subjectId}/{chapterId}/test")]
+    public IActionResult Test(string subjectId, string chapterId)
+    {
+        var subject = bank.GetSubject(subjectId);
+        var chapter = subject is null ? null : bank.GetChapter(subject, chapterId);
+        if (subject is null || chapter is null) return NotFound();
+
+        return View(new TestViewModel
+        {
+            Subject = subject,
+            Chapter = chapter,
+            Questions = bank.BuildTest(chapter, QuestionsPerTest),
+        });
+    }
+
+    [HttpPost("/{subjectId}/{chapterId}/result")]
+    [ValidateAntiForgeryToken]
+    public IActionResult Result(string subjectId, string chapterId, SubmitModel form)
+    {
+        var subject = bank.GetSubject(subjectId);
+        var chapter = subject is null ? null : bank.GetChapter(subject, chapterId);
+        if (subject is null || chapter is null) return NotFound();
+
+        var items = form.Keys
+            .Distinct()
+            .Select(bank.GetQuestion)
+            .OfType<Question>()
+            .Where(q => q.Key.StartsWith($"{subject.Id}-{chapter.Id}-"))
+            .Select(q =>
+            {
+                var given = form.Answers.GetValueOrDefault(q.Key);
+                return new ReviewItem(q, given, QuestionBankService.IsCorrect(q, given));
+            })
+            .ToList();
+
+        if (items.Count == 0)
+            return RedirectToAction(nameof(Test), new { subjectId, chapterId });
+
+        return View(new ResultViewModel { Subject = subject, Chapter = chapter, Items = items });
+    }
+}

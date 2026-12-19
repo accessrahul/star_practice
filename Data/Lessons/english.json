@@ -1,0 +1,773 @@
+{
+  "subject": "english",
+  "lessons": {
+    "two-little-hands": {
+      "cards": [
+        {
+          "emoji": "👐",
+          "title": "Two Little Hands",
+          "text": "Two little hands go clap, clap, clap.\nTwo little legs go tap, tap, tap.",
+          "examples": []
+        },
+        {
+          "emoji": "👀",
+          "title": "Parts of the body",
+          "text": "I see with my eyes. I hear with my ears.\nI smell with my nose. I eat with my mouth.",
+          "examples": [
+            {
+              "q": "We hear with our…",
+              "a": "ears"
+            },
+            {
+              "q": "We smell with our…",
+              "a": "nose"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🧍",
+          "title": "My body",
+          "text": "Head, shoulders, knees and toes, eyes and ears and mouth and nose!",
+          "pictures": "🙂👀👂👃👄✋🦵🦶"
+        },
+        {
+          "emoji": "🔤",
+          "title": "Letter sounds",
+          "text": "a is for ant, b is for bag, c is for cat, d is for dog.",
+          "examples": [
+            {
+              "q": "z is for…",
+              "a": "zebra"
+            },
+            {
+              "q": "Odd one out: bag, cap, balloon",
+              "a": "cap"
+            }
+          ]
+        },
+        {
+          "emoji": "🧼",
+          "title": "Wash your hands",
+          "text": "Open the tap, rub soap, wash between fingers, rinse.",
+          "examples": []
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "What do we use?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "see",
+              "a": "👀 eyes"
+            },
+            {
+              "q": "hear",
+              "a": "👂 ears"
+            },
+            {
+              "q": "smell",
+              "a": "👃 nose"
+            },
+            {
+              "q": "eat",
+              "a": "👄 mouth"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "I",
+            "clap",
+            "with",
+            "my",
+            "hands."
+          ]
+        }
+      ]
+    },
+    "greetings": {
+      "cards": [
+        {
+          "emoji": "🙏",
+          "title": "Greetings",
+          "text": "When I meet someone, I say 'Namaste'.",
+          "examples": []
+        },
+        {
+          "emoji": "🌅",
+          "title": "Good morning, good night",
+          "text": "Morning → Good morning. Afternoon → Good afternoon.\nEvening → Good evening. Bedtime → Good night.",
+          "examples": [
+            {
+              "q": "Meeting someone in the evening",
+              "a": "Good evening"
+            }
+          ]
+        },
+        {
+          "emoji": "🦘",
+          "title": "Hop a Little",
+          "text": "Hop a little, jump a little, one two three.\nStamp, skip, dance, twist, yawn and sleep are action words.",
+          "examples": [
+            {
+              "q": "Yawn a little, sleep a little, in your…",
+              "a": "bed"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "When do we say it?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🌅 Morning",
+              "a": "Good morning"
+            },
+            {
+              "q": "🌇 Evening",
+              "a": "Good evening"
+            },
+            {
+              "q": "🛏️ Bedtime",
+              "a": "Good night"
+            },
+            {
+              "q": "🙏 Meeting",
+              "a": "Namaste"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "I",
+            "walk",
+            "to",
+            "school."
+          ]
+        }
+      ]
+    },
+    "five-little-monkeys": {
+      "cards": [
+        {
+          "emoji": "🖼️",
+          "title": "Picture Time",
+          "text": "Look at the animals: lion, monkey, fish, elephant, frog, rabbit.",
+          "examples": []
+        },
+        {
+          "emoji": "🐟",
+          "title": "Fun with Numbers",
+          "text": "One, two, three, four, five, once I caught a fish alive.\nSix, seven, eight, nine, ten, then I let it go again.",
+          "examples": []
+        },
+        {
+          "emoji": "🐒",
+          "title": "Five Little Monkeys",
+          "text": "Five little monkeys jumping on a tree.\nOne fell down and bumped his knee.",
+          "examples": [
+            {
+              "q": "5 monkeys, 1 fell. How many left?",
+              "a": "4"
+            }
+          ]
+        },
+        {
+          "emoji": "🎵",
+          "title": "Rhyming words",
+          "text": "Words that sound the same at the end rhyme.",
+          "examples": [
+            {
+              "q": "five →",
+              "a": "alive"
+            },
+            {
+              "q": "tree →",
+              "a": "knee"
+            },
+            {
+              "q": "ten →",
+              "a": "hen, pen, men"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the monkeys",
+          "pictures": "🐒🐒🐒🐒🐒"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Rhyming words",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "five",
+              "a": "alive"
+            },
+            {
+              "q": "tree",
+              "a": "knee"
+            },
+            {
+              "q": "ten",
+              "a": "hen"
+            },
+            {
+              "q": "cat",
+              "a": "hat"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Animal names",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🦁",
+              "a": "Lion"
+            },
+            {
+              "q": "🐘",
+              "a": "Elephant"
+            },
+            {
+              "q": "🐸",
+              "a": "Frog"
+            },
+            {
+              "q": "🐇",
+              "a": "Rabbit"
+            }
+          ]
+        }
+      ]
+    },
+    "cap-seller": {
+      "cards": [
+        {
+          "emoji": "🧢",
+          "title": "The Cap-seller",
+          "text": "A man sold caps. He carried them in a basket on his head.",
+          "examples": []
+        },
+        {
+          "emoji": "🐒",
+          "title": "The monkeys",
+          "text": "He slept under a tree. Monkeys took all his caps!\nWhen he shook his fists, the monkeys did the same.",
+          "examples": [
+            {
+              "q": "Who took the caps?",
+              "a": "The monkeys"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🔁",
+          "title": "Monkey see, monkey do",
+          "text": "The monkeys copied the cap-seller.\nHe shook his fists — they shook theirs.\nHe threw his cap — they threw theirs!",
+          "pictures": "🧢🐒🐒🐒🧺"
+        },
+        {
+          "emoji": "💡",
+          "title": "His idea",
+          "text": "He threw his cap into the basket. The monkeys copied him and threw their caps too!\nHe got all his caps back.",
+          "examples": []
+        },
+        {
+          "emoji": "🔤",
+          "title": "First sounds",
+          "text": "",
+          "examples": [
+            {
+              "q": "cap, cat, coat start with…",
+              "a": "c"
+            },
+            {
+              "q": "monkey, mango, mouse start with…",
+              "a": "m"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "monkeys",
+            "took",
+            "the",
+            "caps."
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Same first sound",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "cap",
+              "a": "cat"
+            },
+            {
+              "q": "monkey",
+              "a": "mango"
+            },
+            {
+              "q": "basket",
+              "a": "ball"
+            },
+            {
+              "q": "tree",
+              "a": "tap"
+            }
+          ]
+        }
+      ]
+    },
+    "a-farm": {
+      "cards": [
+        {
+          "emoji": "🐄",
+          "title": "A Farm",
+          "text": "My dear grandpa had a farm, E-I-E-I-O!\nCow says moo-moo. Hen says cluck-cluck.",
+          "examples": []
+        },
+        {
+          "emoji": "🏡",
+          "title": "Jaggu's animals",
+          "text": "Jaggu lives in Nagpur. The dog lives near the gate. The cow eats grass. The cat chases the rat.",
+          "examples": [
+            {
+              "q": "What does the cow eat?",
+              "a": "Grass"
+            }
+          ]
+        },
+        {
+          "emoji": "🦜",
+          "title": "Birds",
+          "text": "Crow is black. Pigeon is grey. Sparrow is small.\nParrot is green with a red beak. Peacock has many colours.",
+          "examples": [
+            {
+              "q": "Colour of a crow?",
+              "a": "Black"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Animal sounds",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🐄 cow",
+              "a": "moo"
+            },
+            {
+              "q": "🐔 hen",
+              "a": "cluck"
+            },
+            {
+              "q": "🐶 dog",
+              "a": "bow-wow"
+            },
+            {
+              "q": "🐱 cat",
+              "a": "meow"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Bird colours",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "crow",
+              "a": "black"
+            },
+            {
+              "q": "pigeon",
+              "a": "grey"
+            },
+            {
+              "q": "parrot",
+              "a": "green"
+            },
+            {
+              "q": "peacock",
+              "a": "many colours"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "cow",
+            "eats",
+            "grass."
+          ]
+        }
+      ]
+    },
+    "visit-to-the-market": {
+      "cards": [
+        {
+          "emoji": "🥭",
+          "title": "Fruits for All",
+          "text": "Five yellow mangoes on the tree: for the traveller, the bird, the squirrel, the rabbit and you!",
+          "examples": []
+        },
+        {
+          "emoji": "🛒",
+          "title": "A Visit to the Market",
+          "text": "Mini's father is a farmer. Every Saturday Mini goes with him to the market.",
+          "examples": [
+            {
+              "q": "When does Mini go to the market?",
+              "a": "Every Saturday"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🥕",
+          "title": "Colourful food",
+          "text": "yellow mango, red apple, green guava,\npurple brinjal, orange carrot, white radish",
+          "pictures": "🥭🍎🍈🍆🥕"
+        },
+        {
+          "emoji": "🍉",
+          "title": "Fruits and flowers",
+          "text": "Roses, marigolds and jasmine are flowers.\nApples, oranges, pineapples and watermelons are fruits.",
+          "examples": [
+            {
+              "q": "Big green fruit with red inside?",
+              "a": "Watermelon"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Colour of the food",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "brinjal",
+              "a": "purple"
+            },
+            {
+              "q": "carrot",
+              "a": "orange"
+            },
+            {
+              "q": "radish",
+              "a": "white"
+            },
+            {
+              "q": "banana",
+              "a": "yellow"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Mini",
+            "goes",
+            "to",
+            "the",
+            "market."
+          ]
+        }
+      ]
+    },
+    "food-we-eat": {
+      "cards": [
+        {
+          "emoji": "🍱",
+          "title": "The Food We Eat",
+          "text": "Children bring roti, paratha, idli and fruits. A friend had no lunch, so they all shared!",
+          "examples": []
+        },
+        {
+          "emoji": "🙏",
+          "title": "Thank you",
+          "text": "Farmers grow our food. We get milk from cows and honey from bees.\nWe say 'thank you' and do not waste food.",
+          "examples": [
+            {
+              "q": "We get honey from…",
+              "a": "bees"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "👏",
+          "title": "Clap the syllables",
+          "text": "Clap once for each part.",
+          "examples": [
+            {
+              "q": "far-mer",
+              "a": "2 claps"
+            },
+            {
+              "q": "car-rot",
+              "a": "2 claps"
+            },
+            {
+              "q": "cat",
+              "a": "1 clap"
+            }
+          ]
+        },
+        {
+          "emoji": "🧩",
+          "title": "Riddles",
+          "text": "",
+          "examples": [
+            {
+              "q": "My name is my colour.",
+              "a": "Orange"
+            },
+            {
+              "q": "If you cut me, I make you cry.",
+              "a": "Onion"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Where does it come from?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "milk",
+              "a": "🐄 cow"
+            },
+            {
+              "q": "honey",
+              "a": "🐝 bee"
+            },
+            {
+              "q": "eggs",
+              "a": "🐔 hen"
+            },
+            {
+              "q": "rice",
+              "a": "🧑‍🌾 farmer"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "I",
+            "share",
+            "my",
+            "lunch."
+          ]
+        }
+      ]
+    },
+    "four-seasons": {
+      "cards": [
+        {
+          "emoji": "🌸",
+          "title": "Spring and summer",
+          "text": "Spring: flowers bloom every day.\nSummer: it is hot, we want a dip in the pool.",
+          "examples": []
+        },
+        {
+          "emoji": "🌧️",
+          "title": "Monsoon and winter",
+          "text": "Monsoon clouds are filled with rain.\nWinter is cold, we enjoy the sun.",
+          "examples": [
+            {
+              "q": "What do we use in the monsoon?",
+              "a": "Umbrella ☔"
+            }
+          ]
+        },
+        {
+          "emoji": "👗",
+          "title": "Clothes",
+          "text": "Brinda wears a cotton frock in hot Hyderabad.\nPrithvi wears warm clothes in cold Shimla.",
+          "examples": []
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Season and weather",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "☀️ Summer",
+              "a": "hot"
+            },
+            {
+              "q": "❄️ Winter",
+              "a": "cold"
+            },
+            {
+              "q": "🌧️ Monsoon",
+              "a": "rainy"
+            },
+            {
+              "q": "🌸 Spring",
+              "a": "flowers"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "What do we wear?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "Summer",
+              "a": "cotton frock"
+            },
+            {
+              "q": "Winter",
+              "a": "sweater"
+            },
+            {
+              "q": "Monsoon",
+              "a": "raincoat"
+            },
+            {
+              "q": "Sunny day",
+              "a": "cap"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Summer",
+            "is",
+            "hot."
+          ]
+        }
+      ]
+    },
+    "anandis-rainbow": {
+      "cards": [
+        {
+          "emoji": "🌈",
+          "title": "Anandi's Rainbow",
+          "text": "After the rain, Anandi saw a bright rainbow.\nShe ran to the garden with her cat Milli.",
+          "examples": []
+        },
+        {
+          "emoji": "🎨",
+          "title": "Painting flowers",
+          "text": "Anandi loved to draw and paint. She coloured the flowers with rainbow colours and left yellow for the Sun.",
+          "examples": []
+        },
+        {
+          "type": "info",
+          "emoji": "🌈",
+          "title": "Rainbow colours",
+          "text": "Violet, Indigo, Blue, Green, Yellow, Orange, Red.\nSay it fast: VIB-GYOR!",
+          "pictures": "🍇🫐💧🍀🌻🍊🍓"
+        },
+        {
+          "emoji": "🔤",
+          "title": "VIBGYOR",
+          "text": "The rainbow has 7 colours: Violet, Indigo, Blue, Green, Yellow, Orange, Red.",
+          "examples": [
+            {
+              "q": "V",
+              "a": "Violet"
+            },
+            {
+              "q": "I",
+              "a": "Indigo"
+            },
+            {
+              "q": "G",
+              "a": "Green"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "VIBGYOR",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "V",
+              "a": "Violet"
+            },
+            {
+              "q": "B",
+              "a": "Blue"
+            },
+            {
+              "q": "Y",
+              "a": "Yellow"
+            },
+            {
+              "q": "R",
+              "a": "Red"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Anandi",
+            "loved",
+            "to",
+            "paint."
+          ]
+        }
+      ]
+    }
+  }
+}
