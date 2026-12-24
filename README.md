@@ -33,7 +33,7 @@ Or open `StarPractice.Web.csproj` in Visual Studio 2022 and press F5.
 
 Edit any file in `Data/` (`maths`, `english`, `hindi`, `grammar`, `computer`, `gk`). A new JSON file there becomes a new subject, then restart the app.
 
-GK is a Learn-only subject (`"learnOnly": true` in `Data/gk.json`): it has lessons with question-and-answer cards and games, and no Practice tests. A chapter can set `"speechLang": "hi-IN"` to read its lesson aloud in Hindi.
+GK is a Learn-only subject (`"learnOnly": true` in `Data/gk.json`) with no Practice tests. Its Learn page is an audio lesson (`Views/Practice/Listen.cshtml`, `wwwroot/js/listen.js`): a teacher voice reads each fact, says "say it with me", asks every question with a pause to answer aloud, then recaps. The script is built from the lesson cards and questions by `Services/ListenScript.cs`. A chapter can set `"speechLang": "hi-IN"` to read its lesson aloud in Hindi.
 
 ```json
 { "type": "mcq",  "text": "Which season is hot?", "options": ["Summer", "Winter"], "answer": ["Summer"], "explain": "optional tip" }

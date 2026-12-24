@@ -24,6 +24,16 @@ public class PracticeController(QuestionBankService bank) : Controller
         if (chapter.Lesson is null && !subject.LearnOnly) return RedirectToAction(nameof(Test), new { subjectId, chapterId });
         if (chapter.Lesson is null) return NotFound();
 
+        // Learn-only subjects (GK) are taught by voice: a teacher-style audio lesson.
+        if (subject.LearnOnly)
+            return View("Listen", new ListenViewModel
+            {
+                Subject = subject,
+                Chapter = chapter,
+                Steps = ListenScript.Build(subject, chapter),
+                NextChapter = subject.Chapters.SkipWhile(c => c != chapter).Skip(1).FirstOrDefault(),
+            });
+
         return View(new LearnViewModel
         {
             Subject = subject,

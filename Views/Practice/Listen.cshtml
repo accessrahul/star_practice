@@ -1,0 +1,49 @@
+@model ListenViewModel
+@using System.Text.Json
+@{
+    ViewData["Title"] = $"Listen: {Model.Chapter.Title}";
+    ViewData["BodyClass"] = $"theme-{Model.Subject.Theme} listen-page";
+    var lang = Model.Chapter.SpeechLang ?? Model.Subject.SpeechLang;
+    var hindi = lang.StartsWith("hi");
+    var json = JsonSerializer.Serialize(Model.Steps, new JsonSerializerOptions { PropertyNamingPolicy = JsonNamingPolicy.CamelCase });
+}
+<nav class="crumbs"><a href="/">Home</a> <span>›</span> <a href="/@Model.Subject.Id">@Model.Subject.Name</a> <span>›</span> Listen</nav>
+
+<div class="listen" id="listen" data-lang="@lang">
+    <p class="eyebrow">🎧 @(hindi ? "सुनो और सीखो" : "Listen and learn") · Chapter @Model.Chapter.Number</p>
+    <h1>@Model.Chapter.Title</h1>
+
+    <div class="listen-progress" aria-hidden="true"><span data-bar></span></div>
+
+    <div class="listen-stage" data-stage>
+        <span class="listen-chip" data-chip>@(hindi ? "▶ दबाओ और सुनो" : "▶ Press play and listen")</span>
+        <div class="listen-emoji" data-emoji aria-hidden="true">@Model.Chapter.Icon</div>
+        <p class="listen-caption" data-caption aria-live="polite">@Model.Chapter.Title</p>
+        <div class="listen-wait" data-wait aria-hidden="true"><span></span></div>
+    </div>
+
+    <div class="listen-controls">
+        <button type="button" class="round-btn small" data-prev aria-label="@(hindi ? "पीछे" : "Back")">⏮</button>
+        <button type="button" class="round-btn big" data-play aria-label="Play">▶</button>
+        <button type="button" class="round-btn small" data-next aria-label="@(hindi ? "आगे" : "Next")">⏭</button>
+    </div>
+    <p class="center listen-options">
+        <button type="button" class="linkish" data-again>🔁 @(hindi ? "फिर से सुनो" : "Say it again")</button> ·
+        <button type="button" class="linkish" data-words>👁 @(hindi ? "शब्द छुपाओ" : "Hide words")</button>
+    </p>
+    <p class="listen-novoice" data-novoice hidden>🔇 @(hindi ? "इस डिवाइस में हिंदी आवाज़ नहीं मिली। Chrome या Edge में खोलें।" : "No voice found on this device. Please open the site in Chrome or Edge.")</p>
+
+    <div class="listen-finish" data-finish hidden>
+        <p class="finish-stars">🌟 @(hindi ? "पाठ पूरा हुआ!" : "Lesson complete!") 🌟</p>
+        @if (Model.NextChapter is not null)
+        {
+            <a class="btn btn-primary btn-big" href="/@Model.Subject.Id/@Model.NextChapter.Id/learn">@(hindi ? "अगला पाठ" : "Next lesson"): @Model.NextChapter.Title →</a>
+        }
+        else
+        {
+            <a class="btn btn-primary btn-big" href="/@Model.Subject.Id">@(hindi ? "सभी पाठ पूरे! वापस जाएँ" : "All lessons done! Back to chapters") 📚</a>
+        }
+    </div>
+</div>
+<script type="application/json" id="listen-steps">@Html.Raw(json.Replace("</", "<\\/"))</script>
+<script src="~/js/listen.js" asp-append-version="true"></script>

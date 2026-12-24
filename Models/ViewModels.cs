@@ -30,6 +30,14 @@ public class ResultViewModel
     public int Stars => Percent >= 90 ? 3 : Percent >= 60 ? 2 : Percent >= 30 ? 1 : 0;
 }
 
+public class ListenViewModel
+{
+    public required Subject Subject { get; init; }
+    public required Chapter Chapter { get; init; }
+    public required IReadOnlyList<StarPractice.Web.Services.ListenStep> Steps { get; init; }
+    public Chapter? NextChapter { get; init; }
+}
+
 public class LearnViewModel
 {
     public required Subject Subject { get; init; }
