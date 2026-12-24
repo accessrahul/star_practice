@@ -5621,6 +5621,410 @@
           }
         ]
       }
+    },
+    "leaders-of-india": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🏛️",
+          "title": "Leaders of India",
+          "text": "Many leaders work together to run our country."
+        },
+        {
+          "type": "info",
+          "emoji": "🏛️",
+          "title": "Leaders of India",
+          "text": "The President is the head of our country. Our President is Droupadi Murmu."
+        },
+        {
+          "type": "info",
+          "emoji": "🏛️",
+          "title": "Leaders of India",
+          "text": "The Vice President helps the President. Our Vice President is C. P. Radhakrishnan."
+        },
+        {
+          "type": "info",
+          "emoji": "🇮🇳",
+          "title": "Leaders of India",
+          "text": "The Prime Minister leads the government of India. Our Prime Minister is Narendra Modi."
+        },
+        {
+          "type": "info",
+          "emoji": "🛡️",
+          "title": "Leaders of India",
+          "text": "The Home Minister keeps our country safe from inside. Our Home Minister is Amit Shah."
+        },
+        {
+          "type": "info",
+          "emoji": "🪖",
+          "title": "Leaders of India",
+          "text": "The Defence Minister looks after the army, the navy and the air force. Our Defence Minister is Rajnath Singh."
+        },
+        {
+          "type": "info",
+          "emoji": "💰",
+          "title": "Leaders of India",
+          "text": "The Finance Minister looks after the money of our country. Our Finance Minister is Nirmala Sitharaman."
+        },
+        {
+          "type": "info",
+          "emoji": "🌍",
+          "title": "Leaders of India",
+          "text": "The External Affairs Minister talks with other countries for India. Our External Affairs Minister is S. Jaishankar."
+        },
+        {
+          "type": "info",
+          "emoji": "🏫",
+          "title": "Leaders of India",
+          "text": "The Education Minister looks after schools and learning. Our Education Minister is Pralhad Joshi."
+        },
+        {
+          "type": "info",
+          "emoji": "🚆",
+          "title": "Leaders of India",
+          "text": "The Railway Minister looks after trains. Our Railway Minister is Ashwini Vaishnaw."
+        },
+        {
+          "type": "info",
+          "emoji": "🛣️",
+          "title": "Leaders of India",
+          "text": "The Road Transport Minister looks after roads and highways. Our Road Transport Minister is Nitin Gadkari."
+        },
+        {
+          "type": "info",
+          "emoji": "🏥",
+          "title": "Leaders of India",
+          "text": "The Health Minister looks after hospitals and our health. Our Health Minister is J. P. Nadda."
+        },
+        {
+          "type": "info",
+          "emoji": "🌾",
+          "title": "Leaders of India",
+          "text": "The Agriculture Minister looks after farmers and farms. Our Agriculture Minister is Shivraj Singh Chouhan."
+        },
+        {
+          "type": "info",
+          "emoji": "🔔",
+          "title": "Leaders of India",
+          "text": "The Speaker of the Lok Sabha runs the meetings of the Lok Sabha. The Speaker of the Lok Sabha is Om Birla."
+        },
+        {
+          "type": "info",
+          "emoji": "⚖️",
+          "title": "Leaders of India",
+          "text": "The Chief Justice of India is the top judge of India. The Chief Justice of India is Surya Kant."
+        },
+        {
+          "type": "info",
+          "emoji": "🏠",
+          "title": "Leaders of India",
+          "text": "The President lives in Rashtrapati Bhavan in New Delhi."
+        },
+        {
+          "type": "info",
+          "emoji": "🤝",
+          "title": "Leaders of India",
+          "text": "The Prime Minister works with a team of ministers. Each minister looks after one kind of work."
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who is the President of India?",
+              "a": "Our President is Droupadi Murmu."
+            },
+            {
+              "q": "Who is the Vice President of India?",
+              "a": "Our Vice President is C. P. Radhakrishnan."
+            },
+            {
+              "q": "Who is the Prime Minister of India?",
+              "a": "Our Prime Minister is Narendra Modi."
+            },
+            {
+              "q": "Who is the Home Minister of India?",
+              "a": "Our Home Minister is Amit Shah."
+            },
+            {
+              "q": "Who is the Defence Minister of India?",
+              "a": "Our Defence Minister is Rajnath Singh."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who is the Finance Minister of India?",
+              "a": "Our Finance Minister is Nirmala Sitharaman."
+            },
+            {
+              "q": "Who is the External Affairs Minister of India?",
+              "a": "Our External Affairs Minister is S. Jaishankar."
+            },
+            {
+              "q": "Who is the Education Minister of India?",
+              "a": "Our Education Minister is Pralhad Joshi."
+            },
+            {
+              "q": "Who is the Railway Minister of India?",
+              "a": "Our Railway Minister is Ashwini Vaishnaw."
+            },
+            {
+              "q": "Who is the Road Transport Minister of India?",
+              "a": "Our Road Transport Minister is Nitin Gadkari."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who is the Health Minister of India?",
+              "a": "Our Health Minister is J. P. Nadda."
+            },
+            {
+              "q": "Who is the Agriculture Minister of India?",
+              "a": "Our Agriculture Minister is Shivraj Singh Chouhan."
+            },
+            {
+              "q": "Who is the Speaker of the Lok Sabha?",
+              "a": "The Speaker of the Lok Sabha is Om Birla."
+            },
+            {
+              "q": "Who is the Chief Justice of India?",
+              "a": "The Chief Justice of India is Surya Kant."
+            },
+            {
+              "q": "What does the President do?",
+              "a": "The President is the head of our country."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (4)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What does the Vice President do?",
+              "a": "The Vice President helps the President."
+            },
+            {
+              "q": "What does the Prime Minister do?",
+              "a": "The Prime Minister leads the government of India."
+            },
+            {
+              "q": "What does the Home Minister do?",
+              "a": "The Home Minister keeps our country safe from inside."
+            },
+            {
+              "q": "What does the Defence Minister do?",
+              "a": "The Defence Minister looks after the army, the navy and the air force."
+            },
+            {
+              "q": "What does the Finance Minister do?",
+              "a": "The Finance Minister looks after the money of our country."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (5)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What does the External Affairs Minister do?",
+              "a": "The External Affairs Minister talks with other countries for India."
+            },
+            {
+              "q": "What does the Education Minister do?",
+              "a": "The Education Minister looks after schools and learning."
+            },
+            {
+              "q": "Where does the President live?",
+              "a": "The President lives in Rashtrapati Bhavan in New Delhi."
+            }
+          ]
+        }
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🏛️",
+            "text": "Many leaders work together to run our country."
+          },
+          {
+            "emoji": "🏛️",
+            "text": "The President is the head of our country. Our President is Droupadi Murmu."
+          },
+          {
+            "emoji": "🏛️",
+            "text": "The Vice President helps the President. Our Vice President is C. P. Radhakrishnan."
+          },
+          {
+            "emoji": "🇮🇳",
+            "text": "The Prime Minister leads the government of India. Our Prime Minister is Narendra Modi."
+          },
+          {
+            "emoji": "🛡️",
+            "text": "The Home Minister keeps our country safe from inside. Our Home Minister is Amit Shah."
+          },
+          {
+            "emoji": "🪖",
+            "text": "The Defence Minister looks after the army, the navy and the air force. Our Defence Minister is Rajnath Singh."
+          },
+          {
+            "emoji": "💰",
+            "text": "The Finance Minister looks after the money of our country. Our Finance Minister is Nirmala Sitharaman."
+          },
+          {
+            "emoji": "🌍",
+            "text": "The External Affairs Minister talks with other countries for India. Our External Affairs Minister is S. Jaishankar."
+          },
+          {
+            "emoji": "🏫",
+            "text": "The Education Minister looks after schools and learning. Our Education Minister is Pralhad Joshi."
+          },
+          {
+            "emoji": "🚆",
+            "text": "The Railway Minister looks after trains. Our Railway Minister is Ashwini Vaishnaw."
+          },
+          {
+            "emoji": "🛣️",
+            "text": "The Road Transport Minister looks after roads and highways. Our Road Transport Minister is Nitin Gadkari."
+          },
+          {
+            "emoji": "🏥",
+            "text": "The Health Minister looks after hospitals and our health. Our Health Minister is J. P. Nadda."
+          },
+          {
+            "emoji": "🌾",
+            "text": "The Agriculture Minister looks after farmers and farms. Our Agriculture Minister is Shivraj Singh Chouhan."
+          },
+          {
+            "emoji": "🔔",
+            "text": "The Speaker of the Lok Sabha runs the meetings of the Lok Sabha. The Speaker of the Lok Sabha is Om Birla."
+          },
+          {
+            "emoji": "⚖️",
+            "text": "The Chief Justice of India is the top judge of India. The Chief Justice of India is Surya Kant."
+          },
+          {
+            "emoji": "🏠",
+            "text": "The President lives in Rashtrapati Bhavan in New Delhi."
+          },
+          {
+            "emoji": "🤝",
+            "text": "The Prime Minister works with a team of ministers. Each minister looks after one kind of work."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Who is the President of India?",
+            "a": "Our President is Droupadi Murmu."
+          },
+          {
+            "q": "Who is the Vice President of India?",
+            "a": "Our Vice President is C. P. Radhakrishnan."
+          },
+          {
+            "q": "Who is the Prime Minister of India?",
+            "a": "Our Prime Minister is Narendra Modi."
+          },
+          {
+            "q": "Who is the Home Minister of India?",
+            "a": "Our Home Minister is Amit Shah."
+          },
+          {
+            "q": "Who is the Defence Minister of India?",
+            "a": "Our Defence Minister is Rajnath Singh."
+          },
+          {
+            "q": "Who is the Finance Minister of India?",
+            "a": "Our Finance Minister is Nirmala Sitharaman."
+          },
+          {
+            "q": "Who is the External Affairs Minister of India?",
+            "a": "Our External Affairs Minister is S. Jaishankar."
+          },
+          {
+            "q": "Who is the Education Minister of India?",
+            "a": "Our Education Minister is Pralhad Joshi."
+          },
+          {
+            "q": "Who is the Railway Minister of India?",
+            "a": "Our Railway Minister is Ashwini Vaishnaw."
+          },
+          {
+            "q": "Who is the Road Transport Minister of India?",
+            "a": "Our Road Transport Minister is Nitin Gadkari."
+          },
+          {
+            "q": "Who is the Health Minister of India?",
+            "a": "Our Health Minister is J. P. Nadda."
+          },
+          {
+            "q": "Who is the Agriculture Minister of India?",
+            "a": "Our Agriculture Minister is Shivraj Singh Chouhan."
+          },
+          {
+            "q": "Who is the Speaker of the Lok Sabha?",
+            "a": "The Speaker of the Lok Sabha is Om Birla."
+          },
+          {
+            "q": "Who is the Chief Justice of India?",
+            "a": "The Chief Justice of India is Surya Kant."
+          },
+          {
+            "q": "What does the President do?",
+            "a": "The President is the head of our country."
+          },
+          {
+            "q": "What does the Vice President do?",
+            "a": "The Vice President helps the President."
+          },
+          {
+            "q": "What does the Prime Minister do?",
+            "a": "The Prime Minister leads the government of India."
+          },
+          {
+            "q": "What does the Home Minister do?",
+            "a": "The Home Minister keeps our country safe from inside."
+          },
+          {
+            "q": "What does the Defence Minister do?",
+            "a": "The Defence Minister looks after the army, the navy and the air force."
+          },
+          {
+            "q": "What does the Finance Minister do?",
+            "a": "The Finance Minister looks after the money of our country."
+          },
+          {
+            "q": "What does the External Affairs Minister do?",
+            "a": "The External Affairs Minister talks with other countries for India."
+          },
+          {
+            "q": "What does the Education Minister do?",
+            "a": "The Education Minister looks after schools and learning."
+          },
+          {
+            "q": "Where does the President live?",
+            "a": "The President lives in Rashtrapati Bhavan in New Delhi."
+          }
+        ]
+      }
     }
   }
 }

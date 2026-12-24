@@ -3218,6 +3218,199 @@
           ]
         }
       ]
+    },
+    {
+      "id": "leaders-of-india",
+      "number": 20,
+      "title": "Leaders of India",
+      "unit": "Leaders of India",
+      "icon": "🏛️",
+      "questions": [
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the President of India?",
+          "answer": [
+            "Our President is Droupadi Murmu."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Vice President of India?",
+          "answer": [
+            "Our Vice President is C. P. Radhakrishnan."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Prime Minister of India?",
+          "answer": [
+            "Our Prime Minister is Narendra Modi."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Home Minister of India?",
+          "answer": [
+            "Our Home Minister is Amit Shah."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Defence Minister of India?",
+          "answer": [
+            "Our Defence Minister is Rajnath Singh."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Finance Minister of India?",
+          "answer": [
+            "Our Finance Minister is Nirmala Sitharaman."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the External Affairs Minister of India?",
+          "answer": [
+            "Our External Affairs Minister is S. Jaishankar."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Education Minister of India?",
+          "answer": [
+            "Our Education Minister is Pralhad Joshi."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Railway Minister of India?",
+          "answer": [
+            "Our Railway Minister is Ashwini Vaishnaw."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Road Transport Minister of India?",
+          "answer": [
+            "Our Road Transport Minister is Nitin Gadkari."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Health Minister of India?",
+          "answer": [
+            "Our Health Minister is J. P. Nadda."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Agriculture Minister of India?",
+          "answer": [
+            "Our Agriculture Minister is Shivraj Singh Chouhan."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Speaker of the Lok Sabha?",
+          "answer": [
+            "The Speaker of the Lok Sabha is Om Birla."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is the Chief Justice of India?",
+          "answer": [
+            "The Chief Justice of India is Surya Kant."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the President do?",
+          "answer": [
+            "The President is the head of our country."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the Vice President do?",
+          "answer": [
+            "The Vice President helps the President."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the Prime Minister do?",
+          "answer": [
+            "The Prime Minister leads the government of India."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the Home Minister do?",
+          "answer": [
+            "The Home Minister keeps our country safe from inside."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the Defence Minister do?",
+          "answer": [
+            "The Defence Minister looks after the army, the navy and the air force."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the Finance Minister do?",
+          "answer": [
+            "The Finance Minister looks after the money of our country."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the External Affairs Minister do?",
+          "answer": [
+            "The External Affairs Minister talks with other countries for India."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What does the Education Minister do?",
+          "answer": [
+            "The Education Minister looks after schools and learning."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where does the President live?",
+          "answer": [
+            "The President lives in Rashtrapati Bhavan in New Delhi."
+          ]
+        }
+      ]
     }
   ]
 }
