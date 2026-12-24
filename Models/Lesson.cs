@@ -10,6 +10,22 @@ public class LessonFile
 public class Lesson
 {
     public List<LessonCard> Cards { get; set; } = new();
+
+    /// <summary>Optional teacher script for the audio lesson: full sentences only.</summary>
+    public LessonAudio? Audio { get; set; }
+}
+
+/// <summary>What the voice says in an audio lesson: facts to teach and repeat, then questions with full-sentence answers.</summary>
+public class LessonAudio
+{
+    public List<AudioFact> Facts { get; set; } = new();
+    public List<LessonExample> Qa { get; set; } = new();
+}
+
+public class AudioFact
+{
+    public string Emoji { get; set; } = "";
+    public string Text { get; set; } = "";
 }
 
 /// <summary>

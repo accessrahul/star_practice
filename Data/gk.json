@@ -1,7 +1,7 @@
 {
   "id": "gk",
   "name": "General Knowledge",
-  "nativeName": "सामान्य ज्ञान",
+  "nativeName": "",
   "book": "GK for Class 1",
   "icon": "🌍",
   "theme": "gk",
@@ -2045,2238 +2045,1179 @@
       ]
     },
     {
-      "id": "hamara-desh-bharat",
+      "id": "our-country-india-facts",
       "number": 13,
-      "title": "हमारा देश भारत",
-      "unit": "हिंदी में सामान्य ज्ञान",
+      "title": "India: Symbols and Special Days",
+      "unit": "GK Book: More Facts",
       "icon": "🇮🇳",
       "questions": [
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय ध्वज क्या है?",
-          "options": [
-            "तिरंगा",
-            "भगवा ध्वज",
-            "हरा झंडा",
-            "सफ़ेद झंडा"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "In which continent is India?",
           "answer": [
-            "तिरंगा"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय चिह्न क्या है?",
-          "options": [
-            "कुतुब मीनार",
-            "अशोक स्तंभ",
-            "इंडिया गेट",
-            "ताजमहल"
-          ],
-          "answer": [
-            "अशोक स्तंभ"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय गान क्या है?",
-          "options": [
-            "वंदे मातरम्",
-            "सारे जहाँ से अच्छा",
-            "जन-गण-मन",
-            "ऐ मेरे वतन के लोगों"
-          ],
-          "answer": [
-            "जन-गण-मन"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय गीत क्या है?",
-          "options": [
-            "जन-गण-मन",
-            "सारे जहाँ से अच्छा",
-            "रघुपति राघव",
-            "वंदे मातरम्"
-          ],
-          "answer": [
-            "वंदे मातरम्"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय पशु क्या है?",
-          "options": [
-            "बाघ",
-            "शेर",
-            "हाथी",
-            "गाय"
-          ],
-          "answer": [
-            "बाघ"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय पक्षी क्या है?",
-          "options": [
-            "तोता",
-            "मोर",
-            "कौआ",
-            "कबूतर"
-          ],
-          "answer": [
-            "मोर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय पुष्प क्या है?",
-          "options": [
-            "गुलाब",
-            "सूरजमुखी",
-            "कमल",
-            "गेंदा"
-          ],
-          "answer": [
-            "कमल"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय वृक्ष क्या है?",
-          "options": [
-            "पीपल",
-            "नीम",
-            "आम",
-            "बरगद"
-          ],
-          "answer": [
-            "बरगद"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय फल क्या है?",
-          "options": [
-            "आम",
-            "केला",
-            "सेब",
-            "अमरूद"
-          ],
-          "answer": [
-            "आम"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय नदी क्या है?",
-          "options": [
-            "यमुना",
-            "गंगा",
-            "गोदावरी",
-            "नर्मदा"
-          ],
-          "answer": [
-            "गंगा"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का राष्ट्रीय जलीय जीव क्या है?",
-          "options": [
-            "व्हेल",
-            "मगरमच्छ",
-            "गंगा डॉल्फ़िन",
-            "कछुआ"
-          ],
-          "answer": [
-            "गंगा डॉल्फ़िन"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत की राष्ट्रीय मुद्रा क्या है?",
-          "options": [
-            "डॉलर ($)",
-            "पाउंड (£)",
-            "येन (¥)",
-            "भारतीय रुपया (₹)"
-          ],
-          "answer": [
-            "भारतीय रुपया (₹)"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत किस महाद्वीप में स्थित है?",
-          "options": [
-            "एशिया",
-            "यूरोप",
-            "अफ्रीका",
-            "ऑस्ट्रेलिया"
-          ],
-          "answer": [
-            "एशिया"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत की राजधानी क्या है?",
-          "options": [
-            "मुंबई",
-            "नई दिल्ली",
-            "कोलकाता",
-            "चेन्नई"
-          ],
-          "answer": [
-            "नई दिल्ली"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत में कुल कितने राज्य हैं?",
-          "options": [
-            "25",
-            "29",
-            "28",
-            "30"
-          ],
-          "answer": [
-            "28"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत में कितने केंद्र शासित प्रदेश हैं?",
-          "options": [
-            "7",
-            "8",
-            "9",
-            "6"
-          ],
-          "answer": [
-            "8"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "अशोक चक्र में कितनी तीलियाँ होती हैं?",
-          "options": [
-            "20",
-            "22",
-            "24",
-            "26"
-          ],
-          "answer": [
-            "24"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "तिरंगे में कौन-से तीन रंग हैं?",
-          "options": [
-            "केसरिया, सफ़ेद और हरा",
-            "लाल, सफ़ेद और नीला",
-            "पीला, हरा और नीला",
-            "केसरिया, नीला और हरा"
-          ],
-          "answer": [
-            "केसरिया, सफ़ेद और हरा"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "राष्ट्रीय चिह्न अशोक स्तंभ कहाँ से लिया गया है?",
-          "options": [
-            "सारनाथ",
-            "दिल्ली",
-            "आगरा",
-            "पटना"
-          ],
-          "answer": [
-            "सारनाथ"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "राष्ट्रीय चिह्न पर क्या लिखा है?",
-          "options": [
-            "जय हिंद",
-            "सत्यमेव जयते",
-            "वंदे मातरम्",
-            "भारत माता की जय"
-          ],
-          "answer": [
-            "सत्यमेव जयते"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "राष्ट्रीय गान 'जन-गण-मन' किसने लिखा?",
-          "options": [
-            "बंकिम चंद्र चटर्जी",
-            "रवींद्रनाथ टैगोर",
-            "महात्मा गांधी",
-            "सुभाष चंद्र बोस"
-          ],
-          "answer": [
-            "रवींद्रनाथ टैगोर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "राष्ट्रीय गीत 'वंदे मातरम्' किसने लिखा?",
-          "options": [
-            "रवींद्रनाथ टैगोर",
-            "जवाहरलाल नेहरू",
-            "बंकिम चंद्र चटर्जी",
-            "सरोजिनी नायडू"
-          ],
-          "answer": [
-            "बंकिम चंद्र चटर्जी"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "स्वतंत्रता दिवस कब मनाया जाता है?",
-          "options": [
-            "26 जनवरी",
-            "15 अगस्त",
-            "2 अक्टूबर",
-            "14 नवंबर"
-          ],
-          "answer": [
-            "15 अगस्त"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत किस वर्ष आज़ाद हुआ?",
-          "options": [
-            "1947",
-            "1950",
-            "1942",
-            "1857"
-          ],
-          "answer": [
-            "1947"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "गणतंत्र दिवस कब मनाया जाता है?",
-          "options": [
-            "15 अगस्त",
-            "26 जनवरी",
-            "5 सितंबर",
-            "2 अक्टूबर"
-          ],
-          "answer": [
-            "26 जनवरी"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत का संविधान किस वर्ष लागू हुआ?",
-          "options": [
-            "1947",
-            "1950",
-            "1952",
-            "1949"
-          ],
-          "answer": [
-            "1950"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "गांधी जयंती कब मनाई जाती है?",
-          "options": [
-            "2 अक्टूबर",
-            "15 अगस्त",
-            "14 नवंबर",
-            "26 जनवरी"
-          ],
-          "answer": [
-            "2 अक्टूबर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत के प्रथम राष्ट्रपति कौन थे?",
-          "options": [
-            "पं. जवाहरलाल नेहरू",
-            "डॉ. राजेंद्र प्रसाद",
-            "महात्मा गांधी",
-            "सरदार पटेल"
-          ],
-          "answer": [
-            "डॉ. राजेंद्र प्रसाद"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "भारत के प्रथम प्रधानमंत्री कौन थे?",
-          "options": [
-            "डॉ. राजेंद्र प्रसाद",
-            "सरदार पटेल",
-            "पं. जवाहरलाल नेहरू",
-            "इंदिरा गांधी"
-          ],
-          "answer": [
-            "पं. जवाहरलाल नेहरू"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन-सा है?",
-          "options": [
-            "उत्तर प्रदेश",
-            "मध्य प्रदेश",
-            "राजस्थान",
-            "महाराष्ट्र"
-          ],
-          "answer": [
-            "राजस्थान"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "क्षेत्रफल में भारत का सबसे छोटा राज्य कौन-सा है?",
-          "options": [
-            "गोवा",
-            "सिक्किम",
-            "त्रिपुरा",
-            "केरल"
-          ],
-          "answer": [
-            "गोवा"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "जनसंख्या में भारत का सबसे बड़ा राज्य कौन-सा है?",
-          "options": [
-            "बिहार",
-            "महाराष्ट्र",
-            "उत्तर प्रदेश",
-            "राजस्थान"
-          ],
-          "answer": [
-            "उत्तर प्रदेश"
+            "India is in the continent of Asia."
           ]
         },
         {
           "type": "fill",
-          "section": "प्र. रिक्त स्थान भरो",
-          "text": "भारत की राजधानी ____ है।",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of India?",
           "answer": [
-            "नई दिल्ली",
-            "new delhi"
+            "The capital of India is New Delhi."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही या गलत",
-          "text": "भारत का राष्ट्रीय पक्षी मोर है।",
-          "options": [
-            "सही",
-            "गलत"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many states does India have?",
           "answer": [
-            "सही"
+            "India has 28 states."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही या गलत",
-          "text": "गणतंत्र दिवस 15 अगस्त को मनाया जाता है।",
-          "options": [
-            "सही",
-            "गलत"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many union territories does India have?",
           "answer": [
-            "गलत"
+            "India has 8 union territories."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national flag called?",
+          "answer": [
+            "Our national flag is called the Tiranga."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What are the colours of our flag?",
+          "answer": [
+            "Our flag is saffron, white and green."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many spokes does the Ashoka Chakra have?",
+          "answer": [
+            "The Ashoka Chakra has 24 spokes."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national emblem?",
+          "answer": [
+            "Our national emblem is the Ashoka Pillar."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is written on our national emblem?",
+          "answer": [
+            "Satyameva Jayate is written on our national emblem."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national anthem?",
+          "answer": [
+            "Our national anthem is Jana Gana Mana."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who wrote Jana Gana Mana?",
+          "answer": [
+            "Rabindranath Tagore wrote Jana Gana Mana."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national song?",
+          "answer": [
+            "Our national song is Vande Mataram."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who wrote Vande Mataram?",
+          "answer": [
+            "Bankim Chandra Chatterjee wrote Vande Mataram."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national animal?",
+          "answer": [
+            "Our national animal is the tiger."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national bird?",
+          "answer": [
+            "Our national bird is the peacock."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national flower?",
+          "answer": [
+            "Our national flower is the lotus."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national tree?",
+          "answer": [
+            "Our national tree is the banyan tree."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national fruit?",
+          "answer": [
+            "Our national fruit is the mango."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national river?",
+          "answer": [
+            "Our national river is the Ganga."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our national water animal?",
+          "answer": [
+            "Our national water animal is the Ganga river dolphin."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is our money called?",
+          "answer": [
+            "Our money is called the Indian rupee."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "When do we celebrate Independence Day?",
+          "answer": [
+            "We celebrate Independence Day on the 15th of August."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "In which year did India become free?",
+          "answer": [
+            "India became free in 1947."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "When do we celebrate Republic Day?",
+          "answer": [
+            "We celebrate Republic Day on the 26th of January."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "In which year did our Constitution start?",
+          "answer": [
+            "Our Constitution started in 1950."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "When do we celebrate Gandhi Jayanti?",
+          "answer": [
+            "We celebrate Gandhi Jayanti on the 2nd of October."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who was the first President of India?",
+          "answer": [
+            "Doctor Rajendra Prasad was the first President of India."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who was the first Prime Minister of India?",
+          "answer": [
+            "Pandit Jawaharlal Nehru was the first Prime Minister of India."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the biggest state of India by size?",
+          "answer": [
+            "Rajasthan is the biggest state of India by size."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the smallest state of India by size?",
+          "answer": [
+            "Goa is the smallest state of India by size."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which state has the most people?",
+          "answer": [
+            "Uttar Pradesh has the most people."
           ]
         }
-      ],
-      "speechLang": "hi-IN"
+      ]
     },
     {
-      "id": "rajya-aur-rajdhani",
+      "id": "states-and-capitals",
       "number": 14,
-      "title": "राज्य और उनकी राजधानियाँ",
-      "unit": "हिंदी में सामान्य ज्ञान",
+      "title": "States and Their Capitals",
+      "unit": "GK Book: More Facts",
       "icon": "🗺️",
       "questions": [
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "आंध्र प्रदेश की राजधानी क्या है?",
-          "options": [
-            "अमरावती",
-            "अगरतला",
-            "गांधीनगर",
-            "पटना"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Andhra Pradesh?",
           "answer": [
-            "अमरावती"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "अरुणाचल प्रदेश की राजधानी क्या है?",
-          "options": [
-            "कोहिमा",
-            "ईटानगर",
-            "दिसपुर",
-            "मुंबई"
-          ],
-          "answer": [
-            "ईटानगर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "असम की राजधानी क्या है?",
-          "options": [
-            "चेन्नई",
-            "भुवनेश्वर",
-            "दिसपुर",
-            "शिलॉन्ग"
-          ],
-          "answer": [
-            "दिसपुर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "बिहार की राजधानी क्या है?",
-          "options": [
-            "पणजी",
-            "लखनऊ",
-            "इम्फाल",
-            "पटना"
-          ],
-          "answer": [
-            "पटना"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "छत्तीसगढ़ की राजधानी क्या है?",
-          "options": [
-            "रायपुर",
-            "मुंबई",
-            "अमरावती",
-            "गांधीनगर"
-          ],
-          "answer": [
-            "रायपुर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "गोवा की राजधानी क्या है?",
-          "options": [
-            "हैदराबाद",
-            "पणजी",
-            "कोहिमा",
-            "दिसपुर"
-          ],
-          "answer": [
-            "पणजी"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "गुजरात की राजधानी क्या है?",
-          "options": [
-            "ईटानगर",
-            "तिरुवनंतपुरम",
-            "गांधीनगर",
-            "भोपाल"
-          ],
-          "answer": [
-            "गांधीनगर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हरियाणा की राजधानी क्या है?",
-          "options": [
-            "चेन्नई",
-            "बेंगलुरु",
-            "शिमला",
-            "चंडीगढ़"
-          ],
-          "answer": [
-            "चंडीगढ़"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हिमाचल प्रदेश की राजधानी क्या है?",
-          "options": [
-            "शिमला",
-            "देहरादून",
-            "रांची",
-            "आइजोल"
-          ],
-          "answer": [
-            "शिमला"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "झारखंड की राजधानी क्या है?",
-          "options": [
-            "भोपाल",
-            "रांची",
-            "अगरतला",
-            "गंगटोक"
-          ],
-          "answer": [
-            "रांची"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "कर्नाटक की राजधानी क्या है?",
-          "options": [
-            "शिलॉन्ग",
-            "कोलकाता",
-            "बेंगलुरु",
-            "तिरुवनंतपुरम"
-          ],
-          "answer": [
-            "बेंगलुरु"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "केरल की राजधानी क्या है?",
-          "options": [
-            "इम्फाल",
-            "चेन्नई",
-            "भुवनेश्वर",
-            "तिरुवनंतपुरम"
-          ],
-          "answer": [
-            "तिरुवनंतपुरम"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "मध्य प्रदेश की राजधानी क्या है?",
-          "options": [
-            "भोपाल",
-            "गांधीनगर",
-            "पटना",
-            "लखनऊ"
-          ],
-          "answer": [
-            "भोपाल"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "महाराष्ट्र की राजधानी क्या है?",
-          "options": [
-            "दिसपुर",
-            "मुंबई",
-            "रांची",
-            "अमरावती"
-          ],
-          "answer": [
-            "मुंबई"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "मणिपुर की राजधानी क्या है?",
-          "options": [
-            "भोपाल",
-            "हैदराबाद",
-            "इम्फाल",
-            "गंगटोक"
-          ],
-          "answer": [
-            "इम्फाल"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "मेघालय की राजधानी क्या है?",
-          "options": [
-            "लखनऊ",
-            "ईटानगर",
-            "जयपुर",
-            "शिलॉन्ग"
-          ],
-          "answer": [
-            "शिलॉन्ग"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "मिज़ोरम की राजधानी क्या है?",
-          "options": [
-            "आइजोल",
-            "इम्फाल",
-            "चेन्नई",
-            "बेंगलुरु"
-          ],
-          "answer": [
-            "आइजोल"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "नागालैंड की राजधानी क्या है?",
-          "options": [
-            "गांधीनगर",
-            "कोहिमा",
-            "पटना",
-            "रायपुर"
-          ],
-          "answer": [
-            "कोहिमा"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "ओडिशा की राजधानी क्या है?",
-          "options": [
-            "तिरुवनंतपुरम",
-            "मुंबई",
-            "भुवनेश्वर",
-            "अगरतला"
-          ],
-          "answer": [
-            "भुवनेश्वर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पंजाब की राजधानी क्या है?",
-          "options": [
-            "भुवनेश्वर",
-            "शिलॉन्ग",
-            "कोलकाता",
-            "चंडीगढ़"
-          ],
-          "answer": [
-            "चंडीगढ़"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "राजस्थान की राजधानी क्या है?",
-          "options": [
-            "जयपुर",
-            "लखनऊ",
-            "इम्फाल",
-            "चेन्नई"
-          ],
-          "answer": [
-            "जयपुर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "सिक्किम की राजधानी क्या है?",
-          "options": [
-            "अमरावती",
-            "गंगटोक",
-            "चंडीगढ़",
-            "पणजी"
-          ],
-          "answer": [
-            "गंगटोक"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "तमिलनाडु की राजधानी क्या है?",
-          "options": [
-            "कोहिमा",
-            "देहरादून",
-            "चेन्नई",
-            "रांची"
-          ],
-          "answer": [
-            "चेन्नई"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "तेलंगाना की राजधानी क्या है?",
-          "options": [
-            "जयपुर",
-            "भुवनेश्वर",
-            "शिलॉन्ग",
-            "हैदराबाद"
-          ],
-          "answer": [
-            "हैदराबाद"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "त्रिपुरा की राजधानी क्या है?",
-          "options": [
-            "अगरतला",
-            "बेंगलुरु",
-            "शिमला",
-            "कोलकाता"
-          ],
-          "answer": [
-            "अगरतला"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "उत्तर प्रदेश की राजधानी क्या है?",
-          "options": [
-            "रांची",
-            "लखनऊ",
-            "आइजोल",
-            "चंडीगढ़"
-          ],
-          "answer": [
-            "लखनऊ"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "उत्तराखंड की राजधानी क्या है?",
-          "options": [
-            "अगरतला",
-            "गंगटोक",
-            "देहरादून",
-            "पटना"
-          ],
-          "answer": [
-            "देहरादून"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पश्चिम बंगाल की राजधानी क्या है?",
-          "options": [
-            "कोहिमा",
-            "दिसपुर",
-            "मुंबई",
-            "कोलकाता"
-          ],
-          "answer": [
-            "कोलकाता"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "किन दो राज्यों की राजधानी एक ही है — चंडीगढ़?",
-          "options": [
-            "पंजाब और हरियाणा",
-            "बिहार और झारखंड",
-            "असम और मेघालय",
-            "गुजरात और राजस्थान"
-          ],
-          "answer": [
-            "पंजाब और हरियाणा"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "जयपुर किस राज्य की राजधानी है?",
-          "options": [
-            "गुजरात",
-            "राजस्थान",
-            "मध्य प्रदेश",
-            "पंजाब"
-          ],
-          "answer": [
-            "राजस्थान"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "लखनऊ किस राज्य की राजधानी है?",
-          "options": [
-            "बिहार",
-            "उत्तराखंड",
-            "उत्तर प्रदेश",
-            "मध्य प्रदेश"
-          ],
-          "answer": [
-            "उत्तर प्रदेश"
+            "The capital of Andhra Pradesh is Amaravati."
           ]
         },
         {
           "type": "fill",
-          "section": "प्र. रिक्त स्थान भरो",
-          "text": "बिहार की राजधानी ____ है।",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Arunachal Pradesh?",
           "answer": [
-            "पटना"
+            "The capital of Arunachal Pradesh is Itanagar."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Assam?",
+          "answer": [
+            "The capital of Assam is Dispur."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Bihar?",
+          "answer": [
+            "The capital of Bihar is Patna."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Chhattisgarh?",
+          "answer": [
+            "The capital of Chhattisgarh is Raipur."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Goa?",
+          "answer": [
+            "The capital of Goa is Panaji."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Gujarat?",
+          "answer": [
+            "The capital of Gujarat is Gandhinagar."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Haryana?",
+          "answer": [
+            "The capital of Haryana is Chandigarh."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Himachal Pradesh?",
+          "answer": [
+            "The capital of Himachal Pradesh is Shimla."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Jharkhand?",
+          "answer": [
+            "The capital of Jharkhand is Ranchi."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Karnataka?",
+          "answer": [
+            "The capital of Karnataka is Bengaluru."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Kerala?",
+          "answer": [
+            "The capital of Kerala is Thiruvananthapuram."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Madhya Pradesh?",
+          "answer": [
+            "The capital of Madhya Pradesh is Bhopal."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Maharashtra?",
+          "answer": [
+            "The capital of Maharashtra is Mumbai."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Manipur?",
+          "answer": [
+            "The capital of Manipur is Imphal."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Meghalaya?",
+          "answer": [
+            "The capital of Meghalaya is Shillong."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Mizoram?",
+          "answer": [
+            "The capital of Mizoram is Aizawl."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Nagaland?",
+          "answer": [
+            "The capital of Nagaland is Kohima."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Odisha?",
+          "answer": [
+            "The capital of Odisha is Bhubaneswar."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Punjab?",
+          "answer": [
+            "The capital of Punjab is Chandigarh."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Rajasthan?",
+          "answer": [
+            "The capital of Rajasthan is Jaipur."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Sikkim?",
+          "answer": [
+            "The capital of Sikkim is Gangtok."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Tamil Nadu?",
+          "answer": [
+            "The capital of Tamil Nadu is Chennai."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Telangana?",
+          "answer": [
+            "The capital of Telangana is Hyderabad."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Tripura?",
+          "answer": [
+            "The capital of Tripura is Agartala."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Uttar Pradesh?",
+          "answer": [
+            "The capital of Uttar Pradesh is Lucknow."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of Uttarakhand?",
+          "answer": [
+            "The capital of Uttarakhand is Dehradun."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the capital of West Bengal?",
+          "answer": [
+            "The capital of West Bengal is Kolkata."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which two states have Chandigarh as their capital?",
+          "answer": [
+            "Punjab and Haryana have Chandigarh as their capital."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Jaipur is the capital of which state?",
+          "answer": [
+            "Jaipur is the capital of Rajasthan."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Lucknow is the capital of which state?",
+          "answer": [
+            "Lucknow is the capital of Uttar Pradesh."
           ]
         }
-      ],
-      "speechLang": "hi-IN"
+      ]
     },
     {
-      "id": "sharir-aur-jeev-jantu",
+      "id": "body-plants-animals",
       "number": 15,
-      "title": "विज्ञान, मानव शरीर और जीव-जंतु",
-      "unit": "हिंदी में सामान्य ज्ञान",
+      "title": "Our Body, Plants and Animals",
+      "unit": "GK Book: More Facts",
       "icon": "🔬",
       "questions": [
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "एक वयस्क मनुष्य के शरीर में कितनी हड्डियाँ होती हैं?",
-          "options": [
-            "206",
-            "300",
-            "106",
-            "212"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many bones does a grown-up person have?",
           "answer": [
-            "206"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "मनुष्य के मुँह में सामान्यतः कितने दाँत होते हैं?",
-          "options": [
-            "28",
-            "32",
-            "30",
-            "36"
-          ],
-          "answer": [
-            "32"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "मानव शरीर में कितनी ज्ञानेंद्रियाँ होती हैं?",
-          "options": [
-            "4",
-            "5",
-            "6",
-            "7"
-          ],
-          "answer": [
-            "5"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इनमें से कौन ज्ञानेंद्रिय नहीं है?",
-          "options": [
-            "आँख",
-            "कान",
-            "हाथ",
-            "जीभ"
-          ],
-          "answer": [
-            "हाथ"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "मनुष्य का हृदय एक मिनट में लगभग कितनी बार धड़कता है?",
-          "options": [
-            "72",
-            "20",
-            "150",
-            "200"
-          ],
-          "answer": [
-            "72"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "शरीर की सबसे बड़ी हड्डी कौन-सी है?",
-          "options": [
-            "जाँघ की हड्डी (फीमर)",
-            "हाथ की हड्डी",
-            "पसली",
-            "खोपड़ी"
-          ],
-          "answer": [
-            "जाँघ की हड्डी (फीमर)"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "रक्त का रंग किसके कारण लाल होता है?",
-          "options": [
-            "हीमोग्लोबिन",
-            "पानी",
-            "विटामिन C",
-            "कैल्शियम"
-          ],
-          "answer": [
-            "हीमोग्लोबिन"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हरे पौधे सूर्य के प्रकाश में भोजन बनाते हैं। इसे क्या कहते हैं?",
-          "options": [
-            "प्रकाश संश्लेषण",
-            "पाचन",
-            "श्वसन",
-            "वाष्पीकरण"
-          ],
-          "answer": [
-            "प्रकाश संश्लेषण"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पौधे हमें कौन-सी गैस देते हैं?",
-          "options": [
-            "कार्बन डाइऑक्साइड",
-            "ऑक्सीजन",
-            "नाइट्रोजन",
-            "धुआँ"
-          ],
-          "answer": [
-            "ऑक्सीजन"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पौधे कौन-सी गैस ग्रहण करते हैं?",
-          "options": [
-            "ऑक्सीजन",
-            "कार्बन डाइऑक्साइड",
-            "हाइड्रोजन",
-            "हीलियम"
-          ],
-          "answer": [
-            "कार्बन डाइऑक्साइड"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "संसार का सबसे बड़ा जीव (स्तनधारी) कौन-सा है?",
-          "options": [
-            "हाथी",
-            "ब्लू व्हेल",
-            "जिराफ़",
-            "शार्क"
-          ],
-          "answer": [
-            "ब्लू व्हेल"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "ज़मीन पर सबसे तेज़ दौड़ने वाला जानवर कौन-सा है?",
-          "options": [
-            "घोड़ा",
-            "शेर",
-            "चीता",
-            "हिरन"
-          ],
-          "answer": [
-            "चीता"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "विश्व का सबसे बड़ा पक्षी कौन-सा है?",
-          "options": [
-            "शुतुरमुर्ग",
-            "मोर",
-            "बाज़",
-            "हंस"
-          ],
-          "answer": [
-            "शुतुरमुर्ग"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "विश्व का सबसे छोटा पक्षी कौन-सा है?",
-          "options": [
-            "गौरैया",
-            "हमिंगबर्ड",
-            "कबूतर",
-            "तोता"
-          ],
-          "answer": [
-            "हमिंगबर्ड"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'रेगिस्तान का जहाज़' किसे कहा जाता है?",
-          "options": [
-            "घोड़ा",
-            "हाथी",
-            "ऊँट",
-            "गधा"
-          ],
-          "answer": [
-            "ऊँट"
+            "A grown-up person has 206 bones."
           ]
         },
         {
           "type": "fill",
-          "section": "प्र. रिक्त स्थान भरो",
-          "text": "मानव शरीर में ____ ज्ञानेंद्रियाँ होती हैं।",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many teeth does a grown-up person have?",
           "answer": [
-            "5",
-            "पाँच",
-            "पांच"
+            "A grown-up person has 32 teeth."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही या गलत",
-          "text": "पौधे हमें ऑक्सीजन देते हैं।",
-          "options": [
-            "सही",
-            "गलत"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many sense organs do we have?",
           "answer": [
-            "सही"
+            "We have five sense organs."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही या गलत",
-          "text": "हमिंगबर्ड विश्व का सबसे बड़ा पक्षी है।",
-          "options": [
-            "सही",
-            "गलत"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which sense organ do we see with?",
           "answer": [
-            "गलत"
+            "We see with our eyes."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which sense organ do we hear with?",
+          "answer": [
+            "We hear with our ears."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many times does our heart beat in one minute?",
+          "answer": [
+            "Our heart beats about 72 times in one minute."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the biggest bone in our body?",
+          "answer": [
+            "The thigh bone is the biggest bone in our body."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Why is our blood red?",
+          "answer": [
+            "Our blood is red because of haemoglobin."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How do plants make their food?",
+          "answer": [
+            "Plants make their food in sunlight."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which gas do plants give us?",
+          "answer": [
+            "Plants give us oxygen."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which gas do plants take in?",
+          "answer": [
+            "Plants take in carbon dioxide."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the biggest animal in the world?",
+          "answer": [
+            "The blue whale is the biggest animal in the world."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the fastest animal on land?",
+          "answer": [
+            "The cheetah is the fastest animal on land."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the biggest bird in the world?",
+          "answer": [
+            "The ostrich is the biggest bird in the world."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the smallest bird in the world?",
+          "answer": [
+            "The hummingbird is the smallest bird in the world."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which animal is called the ship of the desert?",
+          "answer": [
+            "The camel is called the ship of the desert."
           ]
         }
-      ],
-      "speechLang": "hi-IN"
+      ]
     },
     {
-      "id": "saurmandal-aur-prithvi",
+      "id": "solar-system-earth",
       "number": 16,
-      "title": "सौरमंडल और हमारी पृथ्वी",
-      "unit": "हिंदी में सामान्य ज्ञान",
+      "title": "The Solar System and Our Earth",
+      "unit": "GK Book: More Facts",
       "icon": "🪐",
       "questions": [
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "सूर्य और उसके चारों ओर घूमने वाले ग्रहों के परिवार को क्या कहते हैं?",
-          "options": [
-            "आकाशगंगा",
-            "सौरमंडल",
-            "महाद्वीप",
-            "उपग्रह"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What do we call the Sun and its planets?",
           "answer": [
-            "सौरमंडल"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हमारे सौरमंडल में कितने ग्रह हैं?",
-          "options": [
-            "7",
-            "8",
-            "9",
-            "10"
-          ],
-          "answer": [
-            "8"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "सूर्य के सबसे पास वाला ग्रह कौन-सा है?",
-          "options": [
-            "शुक्र",
-            "पृथ्वी",
-            "बुध",
-            "मंगल"
-          ],
-          "answer": [
-            "बुध"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "सबसे बड़ा ग्रह कौन-सा है?",
-          "options": [
-            "शनि",
-            "बृहस्पति",
-            "पृथ्वी",
-            "वरुण"
-          ],
-          "answer": [
-            "बृहस्पति"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "सबसे छोटा ग्रह कौन-सा है?",
-          "options": [
-            "बुध",
-            "मंगल",
-            "पृथ्वी",
-            "शुक्र"
-          ],
-          "answer": [
-            "बुध"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "सबसे गर्म और चमकीला ग्रह कौन-सा है?",
-          "options": [
-            "मंगल",
-            "शुक्र",
-            "बृहस्पति",
-            "बुध"
-          ],
-          "answer": [
-            "शुक्र"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "किस ग्रह को 'भोर का तारा' कहते हैं?",
-          "options": [
-            "शुक्र",
-            "मंगल",
-            "शनि",
-            "बुध"
-          ],
-          "answer": [
-            "शुक्र"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'लाल ग्रह' किसे कहते हैं?",
-          "options": [
-            "पृथ्वी",
-            "मंगल",
-            "बृहस्पति",
-            "अरुण"
-          ],
-          "answer": [
-            "मंगल"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'नीला ग्रह' किसे कहते हैं?",
-          "options": [
-            "वरुण",
-            "पृथ्वी",
-            "शुक्र",
-            "अरुण"
-          ],
-          "answer": [
-            "पृथ्वी"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पृथ्वी को नीला ग्रह क्यों कहते हैं?",
-          "options": [
-            "जल की अधिकता के कारण",
-            "नीले पेड़ों के कारण",
-            "नीली मिट्टी के कारण",
-            "नीली हवा के कारण"
-          ],
-          "answer": [
-            "जल की अधिकता के कारण"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पृथ्वी का प्राकृतिक उपग्रह कौन-सा है?",
-          "options": [
-            "सूर्य",
-            "चंद्रमा",
-            "मंगल",
-            "तारा"
-          ],
-          "answer": [
-            "चंद्रमा"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पृथ्वी पर कितने महाद्वीप हैं?",
-          "options": [
-            "5",
-            "6",
-            "7",
-            "8"
-          ],
-          "answer": [
-            "7"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पृथ्वी पर कितने महासागर हैं?",
-          "options": [
-            "3",
-            "4",
-            "5",
-            "7"
-          ],
-          "answer": [
-            "5"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इनमें से कौन महाद्वीप है?",
-          "options": [
-            "अफ्रीका",
-            "प्रशांत",
-            "हिंद",
-            "आर्कटिक"
-          ],
-          "answer": [
-            "अफ्रीका"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इनमें से कौन महासागर है?",
-          "options": [
-            "एशिया",
-            "यूरोप",
-            "अटलांटिक",
-            "ऑस्ट्रेलिया"
-          ],
-          "answer": [
-            "अटलांटिक"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हम किस ग्रह पर रहते हैं?",
-          "options": [
-            "मंगल",
-            "पृथ्वी",
-            "शुक्र",
-            "शनि"
-          ],
-          "answer": [
-            "पृथ्वी"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "पृथ्वी के बाद सूर्य से अगला ग्रह कौन-सा है?",
-          "options": [
-            "मंगल",
-            "शुक्र",
-            "बृहस्पति",
-            "बुध"
-          ],
-          "answer": [
-            "मंगल"
+            "The Sun and its planets are called the solar system."
           ]
         },
         {
           "type": "fill",
-          "section": "प्र. रिक्त स्थान भरो",
-          "text": "सौरमंडल में ____ ग्रह हैं।",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many planets are there in our solar system?",
           "answer": [
-            "8",
-            "आठ"
+            "There are eight planets in our solar system."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही या गलत",
-          "text": "चंद्रमा पृथ्वी का उपग्रह है।",
-          "options": [
-            "सही",
-            "गलत"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which planet is closest to the Sun?",
           "answer": [
-            "सही"
+            "Mercury is the closest planet to the Sun."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the biggest planet?",
+          "answer": [
+            "Jupiter is the biggest planet."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the smallest planet?",
+          "answer": [
+            "Mercury is the smallest planet."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the hottest and brightest planet?",
+          "answer": [
+            "Venus is the hottest and brightest planet."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which planet is called the morning star?",
+          "answer": [
+            "Venus is called the morning star."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which planet is called the red planet?",
+          "answer": [
+            "Mars is called the red planet."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which planet is called the blue planet?",
+          "answer": [
+            "Earth is called the blue planet."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Why is Earth called the blue planet?",
+          "answer": [
+            "Earth is called the blue planet because it has lots of water."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is the Earth's satellite?",
+          "answer": [
+            "The Moon is the Earth's satellite."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many continents are there?",
+          "answer": [
+            "There are seven continents."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many oceans are there?",
+          "answer": [
+            "There are five oceans."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which continent do we live in?",
+          "answer": [
+            "We live in the continent of Asia."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which planet do we live on?",
+          "answer": [
+            "We live on the planet Earth."
           ]
         }
-      ],
-      "speechLang": "hi-IN"
+      ]
     },
     {
-      "id": "aitihasik-sthal-mahapurush",
+      "id": "famous-places-and-people",
       "number": 17,
-      "title": "ऐतिहासिक स्थल एवं महापुरुष",
-      "unit": "हिंदी में सामान्य ज्ञान",
+      "title": "Famous Places and Great People",
+      "unit": "GK Book: More Facts",
       "icon": "🕌",
       "questions": [
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "ताजमहल कहाँ है?",
-          "options": [
-            "आगरा",
-            "दिल्ली",
-            "जयपुर",
-            "हैदराबाद"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Taj Mahal?",
           "answer": [
-            "आगरा"
+            "The Taj Mahal is in Agra, in Uttar Pradesh."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "लाल किला कहाँ है?",
-          "options": [
-            "मुंबई",
-            "दिल्ली",
-            "अमृतसर",
-            "पुरी (ओडिशा)"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Red Fort?",
           "answer": [
-            "दिल्ली"
+            "The Red Fort is in Delhi."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "कुतुब मीनार कहाँ है?",
-          "options": [
-            "जयपुर",
-            "हैदराबाद",
-            "दिल्ली",
-            "कोलकाता"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Qutub Minar?",
           "answer": [
-            "दिल्ली"
+            "The Qutub Minar is in Delhi."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इंडिया गेट कहाँ है?",
-          "options": [
-            "अमृतसर",
-            "पुरी (ओडिशा)",
-            "आगरा",
-            "नई दिल्ली"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is India Gate?",
           "answer": [
-            "नई दिल्ली"
+            "India Gate is in New Delhi."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "गेटवे ऑफ इंडिया कहाँ है?",
-          "options": [
-            "मुंबई",
-            "हैदराबाद",
-            "कोलकाता",
-            "दिल्ली"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Gateway of India?",
           "answer": [
-            "मुंबई"
+            "The Gateway of India is in Mumbai, in Maharashtra."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हवा महल कहाँ है?",
-          "options": [
-            "पुरी (ओडिशा)",
-            "जयपुर",
-            "आगरा",
-            "मुंबई"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Hawa Mahal?",
           "answer": [
-            "जयपुर"
+            "The Hawa Mahal is in Jaipur, in Rajasthan."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "स्वर्ण मंदिर कहाँ है?",
-          "options": [
-            "कोलकाता",
-            "दिल्ली",
-            "अमृतसर",
-            "जयपुर"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Golden Temple?",
           "answer": [
-            "अमृतसर"
+            "The Golden Temple is in Amritsar, in Punjab."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "चारमीनार कहाँ है?",
-          "options": [
-            "आगरा",
-            "मुंबई",
-            "अमृतसर",
-            "हैदराबाद"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Charminar?",
           "answer": [
-            "हैदराबाद"
+            "The Charminar is in Hyderabad, in Telangana."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "कोणार्क सूर्य मंदिर कहाँ है?",
-          "options": [
-            "पुरी (ओडिशा)",
-            "दिल्ली",
-            "जयपुर",
-            "हैदराबाद"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Where is the Konark Sun Temple?",
           "answer": [
-            "पुरी (ओडिशा)"
+            "The Konark Sun Temple is in Puri, in Odisha."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'राष्ट्रपिता / बापू' किसे कहा जाता है?",
-          "options": [
-            "महात्मा गांधी",
-            "पं. जवाहरलाल नेहरू",
-            "सुभाष चंद्र बोस",
-            "डॉ. भीमराव आंबेडकर"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called the Father of the Nation, or Bapu?",
           "answer": [
-            "महात्मा गांधी"
+            "Mahatma Gandhi is called the Father of the Nation, or Bapu."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'चाचा नेहरू' किसे कहा जाता है?",
-          "options": [
-            "सरदार वल्लभभाई पटेल",
-            "पं. जवाहरलाल नेहरू",
-            "डॉ. ए.पी.जे. अब्दुल कलाम",
-            "लता मंगेशकर"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called Chacha Nehru?",
           "answer": [
-            "पं. जवाहरलाल नेहरू"
+            "Pandit Jawaharlal Nehru is called Chacha Nehru."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'लौह पुरुष' किसे कहा जाता है?",
-          "options": [
-            "सुभाष चंद्र बोस",
-            "डॉ. भीमराव आंबेडकर",
-            "सरदार वल्लभभाई पटेल",
-            "महात्मा गांधी"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called the Iron Man of India?",
           "answer": [
-            "सरदार वल्लभभाई पटेल"
+            "Sardar Vallabhbhai Patel is called the Iron Man of India."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'नेताजी' किसे कहा जाता है?",
-          "options": [
-            "डॉ. ए.पी.जे. अब्दुल कलाम",
-            "लता मंगेशकर",
-            "पं. जवाहरलाल नेहरू",
-            "सुभाष चंद्र बोस"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called Netaji?",
           "answer": [
-            "सुभाष चंद्र बोस"
+            "Subhas Chandra Bose is called Netaji."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'मिसाइल मैन ऑफ इंडिया' किसे कहा जाता है?",
-          "options": [
-            "डॉ. ए.पी.जे. अब्दुल कलाम",
-            "डॉ. भीमराव आंबेडकर",
-            "महात्मा गांधी",
-            "सरदार वल्लभभाई पटेल"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called the Missile Man of India?",
           "answer": [
-            "डॉ. ए.पी.जे. अब्दुल कलाम"
+            "Doctor A P J Abdul Kalam is called the Missile Man of India."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'संविधान के जनक' किसे कहा जाता है?",
-          "options": [
-            "लता मंगेशकर",
-            "डॉ. भीमराव आंबेडकर",
-            "पं. जवाहरलाल नेहरू",
-            "सुभाष चंद्र बोस"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called the Father of our Constitution?",
           "answer": [
-            "डॉ. भीमराव आंबेडकर"
+            "Doctor B R Ambedkar is called the Father of our Constitution."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "'स्वर कोकिला' किसे कहा जाता है?",
-          "options": [
-            "महात्मा गांधी",
-            "सरदार वल्लभभाई पटेल",
-            "लता मंगेशकर",
-            "डॉ. ए.पी.जे. अब्दुल कलाम"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called the Nightingale of India?",
           "answer": [
-            "लता मंगेशकर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हवा महल किस राज्य में है?",
-          "options": [
-            "पंजाब",
-            "राजस्थान",
-            "गुजरात",
-            "उत्तर प्रदेश"
-          ],
-          "answer": [
-            "राजस्थान"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "स्वर्ण मंदिर किस राज्य में है?",
-          "options": [
-            "हरियाणा",
-            "पंजाब",
-            "दिल्ली",
-            "राजस्थान"
-          ],
-          "answer": [
-            "पंजाब"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "चारमीनार किस राज्य में है?",
-          "options": [
-            "तेलंगाना",
-            "कर्नाटक",
-            "तमिलनाडु",
-            "ओडिशा"
-          ],
-          "answer": [
-            "तेलंगाना"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही या गलत",
-          "text": "ताजमहल आगरा (उत्तर प्रदेश) में है।",
-          "options": [
-            "सही",
-            "गलत"
-          ],
-          "answer": [
-            "सही"
+            "Lata Mangeshkar is called the Nightingale of India."
           ]
         }
-      ],
-      "speechLang": "hi-IN"
+      ]
     },
     {
-      "id": "khel-aur-computer",
+      "id": "sports-and-computers",
       "number": 18,
-      "title": "खेल और कंप्यूटर",
-      "unit": "हिंदी में सामान्य ज्ञान",
+      "title": "Sports and Computers",
+      "unit": "GK Book: More Facts",
       "icon": "🏏",
       "questions": [
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "क्रिकेट की एक टीम में कितने खिलाड़ी होते हैं?",
-          "options": [
-            "11",
-            "5",
-            "6",
-            "7"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players are there in a cricket team?",
           "answer": [
-            "11"
+            "A cricket team has 11 players."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "हॉकी की एक टीम में कितने खिलाड़ी होते हैं?",
-          "options": [
-            "6",
-            "11",
-            "7",
-            "9"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players are there in a hockey team?",
           "answer": [
-            "11"
+            "A hockey team has 11 players."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "फुटबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
-          "options": [
-            "7",
-            "9",
-            "11",
-            "12"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players are there in a football team?",
           "answer": [
-            "11"
+            "A football team has 11 players."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "खो-खो की एक टीम में कितने खिलाड़ी होते हैं?",
-          "options": [
-            "11",
-            "12",
-            "5",
-            "9"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players are there in a kho-kho team?",
           "answer": [
-            "9"
+            "A kho-kho team has 9 players."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "कबड्डी की एक टीम में कितने खिलाड़ी होते हैं?",
-          "options": [
-            "7",
-            "12",
-            "5",
-            "6"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players are there in a kabaddi team?",
           "answer": [
-            "7"
+            "A kabaddi team has 7 players."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "वॉलीबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
-          "options": [
-            "5",
-            "6",
-            "7",
-            "9"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players are there in a volleyball team?",
           "answer": [
-            "6"
+            "A volleyball team has 6 players."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "बास्केटबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
-          "options": [
-            "7",
-            "9",
-            "5",
-            "11"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players are there in a basketball team?",
           "answer": [
-            "5"
+            "A basketball team has 5 players."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "शतरंज में एक तरफ़ से कितने खिलाड़ी खेलते हैं?",
-          "options": [
-            "1",
-            "2",
-            "5",
-            "11"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many players play on each side in chess?",
           "answer": [
-            "1"
+            "In chess, one player plays on each side."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "बैडमिंटन में एक तरफ़ से कितने खिलाड़ी खेलते हैं?",
-          "options": [
-            "1 या 2",
-            "5",
-            "6",
-            "11"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who is called the father of the computer?",
           "answer": [
-            "1 या 2"
+            "Charles Babbage is called the father of the computer."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "कंप्यूटर के जनक कौन हैं?",
-          "options": [
-            "थॉमस एडिसन",
-            "चार्ल्स बैबेज",
-            "न्यूटन",
-            "ग्राहम बेल"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What is called the brain of the computer?",
           "answer": [
-            "चार्ल्स बैबेज"
+            "The CPU is called the brain of the computer."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "कंप्यूटर का मस्तिष्क किसे कहते हैं?",
-          "options": [
-            "मॉनिटर",
-            "माउस",
-            "सी.पी.यू. (CPU)",
-            "प्रिंटर"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Is a keyboard an input device or an output device?",
           "answer": [
-            "सी.पी.यू. (CPU)"
+            "A keyboard is an input device."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इनमें से कौन इनपुट डिवाइस है?",
-          "options": [
-            "मॉनिटर",
-            "प्रिंटर",
-            "कीबोर्ड",
-            "स्पीकर"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Is a printer an input device or an output device?",
           "answer": [
-            "कीबोर्ड"
+            "A printer is an output device."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इनमें से कौन इनपुट डिवाइस है?",
-          "options": [
-            "स्कैनर",
-            "स्पीकर",
-            "मॉनिटर",
-            "प्रिंटर"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Is a monitor an input device or an output device?",
           "answer": [
-            "स्कैनर"
+            "A monitor is an output device."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इनमें से कौन आउटपुट डिवाइस है?",
-          "options": [
-            "माउस",
-            "माइक्रोफ़ोन",
-            "प्रिंटर",
-            "कीबोर्ड"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Is a mouse an input device or an output device?",
           "answer": [
-            "प्रिंटर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "इनमें से कौन आउटपुट डिवाइस है?",
-          "options": [
-            "स्पीकर",
-            "स्कैनर",
-            "माउस",
-            "कीबोर्ड"
-          ],
-          "answer": [
-            "स्पीकर"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही उत्तर चुनो",
-          "text": "CPU का पूरा नाम क्या है?",
-          "options": [
-            "Central Processing Unit",
-            "Computer Power Unit",
-            "Central Print Unit",
-            "Control Picture Unit"
-          ],
-          "answer": [
-            "Central Processing Unit"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "प्र. सही या गलत",
-          "text": "मॉनिटर एक आउटपुट डिवाइस है।",
-          "options": [
-            "सही",
-            "गलत"
-          ],
-          "answer": [
-            "सही"
+            "A mouse is an input device."
           ]
         }
-      ],
-      "speechLang": "hi-IN"
+      ]
     },
     {
-      "id": "abhyas-prashnottari",
+      "id": "quick-quiz",
       "number": 19,
-      "title": "अभ्यास प्रश्नोत्तरी",
-      "unit": "हिंदी में सामान्य ज्ञान",
+      "title": "Quick Quiz",
+      "unit": "GK Book: More Facts",
       "icon": "❓",
       "questions": [
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "एक वर्ष में कितने दिन होते हैं?",
-          "options": [
-            "365",
-            "300",
-            "360",
-            "350"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many days are there in a year?",
           "answer": [
-            "365"
+            "There are 365 days in a year."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "लीप वर्ष में कितने दिन होते हैं?",
-          "options": [
-            "365",
-            "366",
-            "364",
-            "360"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many days are there in a leap year?",
           "answer": [
-            "366"
+            "There are 366 days in a leap year."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "इंद्रधनुष में कुल कितने रंग होते हैं?",
-          "options": [
-            "5",
-            "6",
-            "7",
-            "8"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "How many colours are there in a rainbow?",
           "answer": [
-            "7"
+            "There are seven colours in a rainbow."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "सूर्य किस दिशा से निकलता है?",
-          "options": [
-            "पश्चिम",
-            "पूर्व",
-            "उत्तर",
-            "दक्षिण"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "In which direction does the Sun rise?",
           "answer": [
-            "पूर्व"
+            "The Sun rises in the east."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "भारत की सबसे लंबी नदी कौन-सी है?",
-          "options": [
-            "यमुना",
-            "गोदावरी",
-            "गंगा",
-            "नर्मदा"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the longest river in India?",
           "answer": [
-            "गंगा"
+            "The Ganga is the longest river in India."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "विश्व की सबसे ऊँची पर्वत चोटी कौन-सी है?",
-          "options": [
-            "कंचनजंगा",
-            "माउंट एवरेस्ट",
-            "के2",
-            "नंदा देवी"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which is the highest mountain in the world?",
           "answer": [
-            "माउंट एवरेस्ट"
+            "Mount Everest is the highest mountain in the world."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "किस शहर को 'गुलाबी नगरी' (Pink City) कहा जाता है?",
-          "options": [
-            "जोधपुर",
-            "उदयपुर",
-            "जयपुर",
-            "आगरा"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which city is called the Pink City?",
           "answer": [
-            "जयपुर"
+            "Jaipur is called the Pink City."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "शिक्षक दिवस कब मनाया जाता है?",
-          "options": [
-            "5 सितंबर",
-            "14 नवंबर",
-            "2 अक्टूबर",
-            "5 जून"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "When is Teachers' Day?",
           "answer": [
-            "5 सितंबर"
+            "Teachers' Day is on the 5th of September."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "बाल दिवस कब मनाया जाता है?",
-          "options": [
-            "5 सितंबर",
-            "14 नवंबर",
-            "26 जनवरी",
-            "15 अगस्त"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "When is Children's Day?",
           "answer": [
-            "14 नवंबर"
+            "Children's Day is on the 14th of November."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
-          "options": [
-            "5 जून",
-            "5 सितंबर",
-            "22 अप्रैल",
-            "1 मई"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "When is World Environment Day?",
           "answer": [
-            "5 जून"
+            "World Environment Day is on the 5th of June."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "भारत का राष्ट्रीय खेल किसे माना जाता है?",
-          "options": [
-            "क्रिकेट",
-            "हॉकी",
-            "कबड्डी",
-            "फुटबॉल"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which game is thought of as India's national game?",
           "answer": [
-            "हॉकी"
+            "Hockey is thought of as India's national game."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "पृथ्वी के सबसे निकट कौन-सा तारा है?",
-          "options": [
-            "चंद्रमा",
-            "ध्रुव तारा",
-            "सूर्य",
-            "शुक्र"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which star is closest to the Earth?",
           "answer": [
-            "सूर्य"
+            "The Sun is the star closest to the Earth."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "मानव शरीर में रक्त को शुद्ध करने का काम कौन करता है?",
-          "options": [
-            "हृदय",
-            "फेफड़े",
-            "किडनी (वृक्क)",
-            "पेट"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "What cleans our blood?",
           "answer": [
-            "किडनी (वृक्क)"
+            "Our kidneys clean our blood."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "विटामिन C की कमी से कौन-सा रोग होता है?",
-          "options": [
-            "स्कर्वी",
-            "रतौंधी",
-            "रिकेट्स",
-            "मलेरिया"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Not getting enough vitamin C causes which disease?",
           "answer": [
-            "स्कर्वी"
+            "Not getting enough vitamin C causes scurvy."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "बल्ब का आविष्कार किसने किया था?",
-          "options": [
-            "चार्ल्स बैबेज",
-            "थॉमस अल्वा एडिसन",
-            "ग्राहम बेल",
-            "न्यूटन"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Who invented the light bulb?",
           "answer": [
-            "थॉमस अल्वा एडिसन"
+            "Thomas Alva Edison invented the light bulb."
           ]
         },
         {
-          "type": "mcq",
-          "section": "प्र. प्रश्नोत्तरी",
-          "text": "भारत के किस राज्य को 'मसालों का बगीचा' कहा जाता है?",
-          "options": [
-            "गोवा",
-            "केरल",
-            "असम",
-            "पंजाब"
-          ],
+          "type": "fill",
+          "section": "Q. Answer in a full sentence",
+          "text": "Which state is called the garden of spices?",
           "answer": [
-            "केरल"
+            "Kerala is called the garden of spices."
           ]
         }
-      ],
-      "speechLang": "hi-IN"
+      ]
     }
   ]
 }

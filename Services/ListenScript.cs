@@ -41,6 +41,9 @@ public static partial class ListenScript
     {
         var lang = chapter.SpeechLang ?? subject.SpeechLang;
         var p = lang.StartsWith("hi", StringComparison.OrdinalIgnoreCase) ? Hi : En;
+        var audio = chapter.Lesson?.Audio;
+        if (audio is not null && (audio.Facts.Count > 0 || audio.Qa.Count > 0)) return FromAudio(p, chapter, audio);
+
         var steps = new List<ListenStep>();
         var facts = new List<(string say, string show, string emoji)>();
 
@@ -104,6 +107,40 @@ public static partial class ListenScript
         {
             steps.Add(new("recap", p.Remember, "🔁", "🧠", 500));
             foreach (var (say, show, emoji) in facts) steps.Add(new("recap", say, show, emoji, 400));
+        }
+        steps.Add(new("end", string.Format(p.Bye, chapter.Title), "🌟 🌟 🌟", "🏆", 0));
+        return steps;
+    }
+
+    /// <summary>A hand-written teacher script: every fact and answer is already a full sentence.</summary>
+    private static List<ListenStep> FromAudio(Phrases p, Chapter chapter, LessonAudio audio)
+    {
+        var steps = new List<ListenStep>
+        {
+            new("intro", string.Format(p.Hello, chapter.Title), chapter.Title, chapter.Icon, 600),
+            new("intro", p.Listen, "👂🗣️", "🦉", 500),
+        };
+        foreach (var f in audio.Facts)
+        {
+            var say = Speakable(f.Text);
+            steps.Add(new("teach", say, f.Text, f.Emoji, 700));
+            steps.Add(new("repeat", $"{p.SayWithMe} {say}", f.Text, "🗣️", RepeatPause(say)));
+        }
+        if (audio.Qa.Count > 0)
+        {
+            steps.Add(new("quiz", p.GameTime, "🎤", "🎯", 800));
+            var n = 0;
+            foreach (var qa in audio.Qa)
+            {
+                steps.Add(new("ask", Speakable(qa.Q), qa.Q, "🤔", 5000));
+                steps.Add(new("answer", Speakable(qa.A), "✅ " + qa.A, "✅", 1200));
+                if (++n % 3 == 0) steps.Add(new("praise", p.Praise[(n / 3) % p.Praise.Length], "⭐", "⭐", 300));
+            }
+        }
+        if (audio.Facts.Count > 0)
+        {
+            steps.Add(new("recap", p.Remember, "🔁", "🧠", 500));
+            foreach (var f in audio.Facts) steps.Add(new("recap", Speakable(f.Text), f.Text, f.Emoji, 500));
         }
         steps.Add(new("end", string.Format(p.Bye, chapter.Title), "🌟 🌟 🌟", "🏆", 0));
         return steps;

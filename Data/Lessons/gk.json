@@ -142,7 +142,101 @@
             "eyes."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🙂",
+            "text": "Our body has many parts."
+          },
+          {
+            "emoji": "🙂",
+            "text": "We have a head, two eyes, two ears, one nose and one mouth."
+          },
+          {
+            "emoji": "✋",
+            "text": "We have two hands and two legs."
+          },
+          {
+            "emoji": "👀",
+            "text": "We see with our eyes."
+          },
+          {
+            "emoji": "👂",
+            "text": "We hear with our ears."
+          },
+          {
+            "emoji": "👃",
+            "text": "We smell with our nose."
+          },
+          {
+            "emoji": "👅",
+            "text": "We taste food with our tongue."
+          },
+          {
+            "emoji": "✋",
+            "text": "We feel hot and cold with our skin."
+          },
+          {
+            "emoji": "🦷",
+            "text": "We chew food with our teeth."
+          },
+          {
+            "emoji": "🦵",
+            "text": "We walk and run with our legs."
+          },
+          {
+            "emoji": "🖐️",
+            "text": "There are five fingers on one hand."
+          }
+        ],
+        "qa": [
+          {
+            "q": "What do we see with?",
+            "a": "We see with our eyes."
+          },
+          {
+            "q": "What do we hear with?",
+            "a": "We hear with our ears."
+          },
+          {
+            "q": "What do we smell with?",
+            "a": "We smell with our nose."
+          },
+          {
+            "q": "What do we taste food with?",
+            "a": "We taste food with our tongue."
+          },
+          {
+            "q": "What do we walk with?",
+            "a": "We walk with our legs."
+          },
+          {
+            "q": "What do we chew food with?",
+            "a": "We chew food with our teeth."
+          },
+          {
+            "q": "What do we feel hot and cold with?",
+            "a": "We feel hot and cold with our skin."
+          },
+          {
+            "q": "How many fingers are there on one hand?",
+            "a": "There are five fingers on one hand."
+          },
+          {
+            "q": "How many eyes do we have?",
+            "a": "We have two eyes."
+          },
+          {
+            "q": "How many ears do we have?",
+            "a": "We have two ears."
+          },
+          {
+            "q": "How many noses do we have?",
+            "a": "We have one nose."
+          }
+        ]
+      }
     },
     "my-family": {
       "cards": [
@@ -264,7 +358,93 @@
             "family."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "👨‍👩‍👧",
+            "text": "My family loves me and takes care of me."
+          },
+          {
+            "emoji": "👴",
+            "text": "My father's father is my grandfather. We call him Dada."
+          },
+          {
+            "emoji": "👵",
+            "text": "My father's mother is my grandmother. We call her Dadi."
+          },
+          {
+            "emoji": "👵",
+            "text": "My mother's mother is my Nani."
+          },
+          {
+            "emoji": "👴",
+            "text": "My mother's father is my Nana."
+          },
+          {
+            "emoji": "👨",
+            "text": "My father's brother is my uncle. We call him Chacha."
+          },
+          {
+            "emoji": "👨",
+            "text": "My mother's brother is my uncle. We call him Mama."
+          },
+          {
+            "emoji": "👩",
+            "text": "My father's sister is my aunt. We call her Bua."
+          },
+          {
+            "emoji": "👨‍👩‍👧",
+            "text": "A small family has a father, a mother and their children."
+          },
+          {
+            "emoji": "👴👵👨‍👩‍👧‍👦",
+            "text": "In a joint family, grandparents, uncles, aunts and cousins live together."
+          },
+          {
+            "emoji": "🙏",
+            "text": "We should respect our elders and help our family."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Who is your father's father?",
+            "a": "My father's father is my grandfather, Dada."
+          },
+          {
+            "q": "Who is your father's mother?",
+            "a": "My father's mother is my grandmother, Dadi."
+          },
+          {
+            "q": "Who is your mother's mother?",
+            "a": "My mother's mother is my Nani."
+          },
+          {
+            "q": "Who is your father's brother?",
+            "a": "My father's brother is my Chacha."
+          },
+          {
+            "q": "Who is your mother's brother?",
+            "a": "My mother's brother is my Mama."
+          },
+          {
+            "q": "Who is your father's sister?",
+            "a": "My father's sister is my Bua."
+          },
+          {
+            "q": "Who lives in a small family?",
+            "a": "A father, a mother and their children live in a small family."
+          },
+          {
+            "q": "Who lives in a joint family?",
+            "a": "Grandparents, uncles, aunts and cousins live together in a joint family."
+          },
+          {
+            "q": "How should we treat our elders?",
+            "a": "We should respect our elders."
+          }
+        ]
+      }
     },
     "fruits-and-vegetables": {
       "cards": [
@@ -398,7 +578,97 @@
             "fruits."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🍎",
+            "text": "Fruits and vegetables keep us healthy and strong."
+          },
+          {
+            "emoji": "🥭",
+            "text": "Mango is the king of fruits."
+          },
+          {
+            "emoji": "🍌",
+            "text": "A banana is yellow and long."
+          },
+          {
+            "emoji": "🍎",
+            "text": "An apple is red and round."
+          },
+          {
+            "emoji": "🥥",
+            "text": "A coconut has a hard shell and sweet water inside."
+          },
+          {
+            "emoji": "🥕",
+            "text": "A carrot is an orange vegetable."
+          },
+          {
+            "emoji": "🥔",
+            "text": "A potato grows under the ground."
+          },
+          {
+            "emoji": "🧅",
+            "text": "When we cut an onion, our eyes fill with tears."
+          },
+          {
+            "emoji": "🥬",
+            "text": "Spinach is a green leafy vegetable."
+          },
+          {
+            "emoji": "🍅",
+            "text": "A tomato is red."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Which fruit is the king of fruits?",
+            "a": "Mango is the king of fruits."
+          },
+          {
+            "q": "Which fruit is yellow and long?",
+            "a": "A banana is yellow and long."
+          },
+          {
+            "q": "Which fruit is red and round?",
+            "a": "An apple is red and round."
+          },
+          {
+            "q": "Which fruit has sweet water inside a hard shell?",
+            "a": "A coconut has sweet water inside a hard shell."
+          },
+          {
+            "q": "What colour is a carrot?",
+            "a": "A carrot is orange."
+          },
+          {
+            "q": "Which vegetable grows under the ground?",
+            "a": "A potato grows under the ground."
+          },
+          {
+            "q": "Which vegetable makes our eyes water when we cut it?",
+            "a": "An onion makes our eyes water when we cut it."
+          },
+          {
+            "q": "What colour is spinach?",
+            "a": "Spinach is green."
+          },
+          {
+            "q": "What colour is a tomato?",
+            "a": "A tomato is red."
+          },
+          {
+            "q": "Is a carrot a fruit or a vegetable?",
+            "a": "A carrot is a vegetable."
+          },
+          {
+            "q": "Is grapes a fruit or a vegetable?",
+            "a": "Grapes are a fruit."
+          }
+        ]
+      }
     },
     "animals": {
       "cards": [
@@ -577,7 +847,141 @@
             "milk."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🐶",
+            "text": "Dogs and cats are pet animals. They live with us."
+          },
+          {
+            "emoji": "🐄",
+            "text": "Cows, goats and hens are farm animals."
+          },
+          {
+            "emoji": "🦁",
+            "text": "Lions, tigers, elephants and bears are wild animals. They live in the jungle."
+          },
+          {
+            "emoji": "🐄",
+            "text": "A cow gives us milk."
+          },
+          {
+            "emoji": "🐶",
+            "text": "A dog guards our house."
+          },
+          {
+            "emoji": "🦁",
+            "text": "The lion is the king of the jungle."
+          },
+          {
+            "emoji": "🐘",
+            "text": "The elephant is the biggest animal on land."
+          },
+          {
+            "emoji": "🐪",
+            "text": "The camel is called the ship of the desert."
+          },
+          {
+            "emoji": "🦁",
+            "text": "A lion lives in a den."
+          },
+          {
+            "emoji": "🐶",
+            "text": "A dog lives in a kennel."
+          },
+          {
+            "emoji": "🐴",
+            "text": "A horse lives in a stable."
+          },
+          {
+            "emoji": "🐝",
+            "text": "A bee lives in a hive."
+          },
+          {
+            "emoji": "🐟",
+            "text": "A fish lives in water."
+          },
+          {
+            "emoji": "🐱",
+            "text": "A baby cat is called a kitten."
+          },
+          {
+            "emoji": "🐶",
+            "text": "A baby dog is called a puppy."
+          },
+          {
+            "emoji": "🐄",
+            "text": "A baby cow is called a calf."
+          },
+          {
+            "emoji": "🦁",
+            "text": "A baby lion is called a cub."
+          },
+          {
+            "emoji": "🐄",
+            "text": "A cow says moo. A cat says meow. A dog says bow-wow. A lion roars."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Which animal gives us milk?",
+            "a": "A cow gives us milk."
+          },
+          {
+            "q": "Which animal is the king of the jungle?",
+            "a": "The lion is the king of the jungle."
+          },
+          {
+            "q": "Which is the biggest animal on land?",
+            "a": "The elephant is the biggest animal on land."
+          },
+          {
+            "q": "Which animal guards our house?",
+            "a": "A dog guards our house."
+          },
+          {
+            "q": "Which animal is called the ship of the desert?",
+            "a": "The camel is called the ship of the desert."
+          },
+          {
+            "q": "Where does a lion live?",
+            "a": "A lion lives in a den."
+          },
+          {
+            "q": "Where does a dog live?",
+            "a": "A dog lives in a kennel."
+          },
+          {
+            "q": "Where does a horse live?",
+            "a": "A horse lives in a stable."
+          },
+          {
+            "q": "Where does a fish live?",
+            "a": "A fish lives in water."
+          },
+          {
+            "q": "What is a baby cat called?",
+            "a": "A baby cat is called a kitten."
+          },
+          {
+            "q": "What is a baby dog called?",
+            "a": "A baby dog is called a puppy."
+          },
+          {
+            "q": "What does a cow say?",
+            "a": "A cow says moo."
+          },
+          {
+            "q": "What does a cat say?",
+            "a": "A cat says meow."
+          },
+          {
+            "q": "Is a tiger a pet animal or a wild animal?",
+            "a": "A tiger is a wild animal."
+          }
+        ]
+      }
     },
     "birds": {
       "cards": [
@@ -711,7 +1115,97 @@
             "bird."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🐦",
+            "text": "Birds have feathers, two wings, two legs and a beak."
+          },
+          {
+            "emoji": "🐦",
+            "text": "Birds fly with their wings."
+          },
+          {
+            "emoji": "🪺",
+            "text": "Birds live in nests."
+          },
+          {
+            "emoji": "🦚",
+            "text": "The peacock is our national bird. It dances in the rain."
+          },
+          {
+            "emoji": "🦜",
+            "text": "A parrot is green. It can talk like us."
+          },
+          {
+            "emoji": "🦉",
+            "text": "An owl can see at night."
+          },
+          {
+            "emoji": "🦆",
+            "text": "A duck can swim in water."
+          },
+          {
+            "emoji": "🐦‍⬛",
+            "text": "A crow is black. It says caw caw."
+          },
+          {
+            "emoji": "🐔",
+            "text": "A hen gives us eggs."
+          },
+          {
+            "emoji": "🦤",
+            "text": "An ostrich is a bird, but it cannot fly."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Which bird is our national bird?",
+            "a": "The peacock is our national bird."
+          },
+          {
+            "q": "Which bird can talk like us?",
+            "a": "A parrot can talk like us."
+          },
+          {
+            "q": "Which bird can see at night?",
+            "a": "An owl can see at night."
+          },
+          {
+            "q": "Which bird can swim?",
+            "a": "A duck can swim."
+          },
+          {
+            "q": "Which bird is black and says caw caw?",
+            "a": "A crow is black and says caw caw."
+          },
+          {
+            "q": "Which bird gives us eggs?",
+            "a": "A hen gives us eggs."
+          },
+          {
+            "q": "Where do birds live?",
+            "a": "Birds live in nests."
+          },
+          {
+            "q": "What do birds use to fly?",
+            "a": "Birds fly with their wings."
+          },
+          {
+            "q": "Which bird cannot fly?",
+            "a": "An ostrich cannot fly."
+          },
+          {
+            "q": "What colour is a parrot?",
+            "a": "A parrot is green."
+          },
+          {
+            "q": "How many legs does a bird have?",
+            "a": "A bird has two legs."
+          }
+        ]
+      }
     },
     "colours-and-shapes": {
       "cards": [
@@ -857,7 +1351,113 @@
             "blue."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🟦",
+            "text": "The sky is blue."
+          },
+          {
+            "emoji": "🟩",
+            "text": "The grass is green."
+          },
+          {
+            "emoji": "🟨",
+            "text": "The sun is yellow."
+          },
+          {
+            "emoji": "⬜",
+            "text": "Milk is white."
+          },
+          {
+            "emoji": "⬛",
+            "text": "A crow is black."
+          },
+          {
+            "emoji": "⚪",
+            "text": "A ball is round. A round shape is called a circle."
+          },
+          {
+            "emoji": "⚪",
+            "text": "A circle has no corners."
+          },
+          {
+            "emoji": "🔺",
+            "text": "A triangle has three sides."
+          },
+          {
+            "emoji": "🟥",
+            "text": "A square has four equal sides."
+          },
+          {
+            "emoji": "🚪",
+            "text": "A door has the shape of a rectangle."
+          },
+          {
+            "emoji": "🟧",
+            "text": "Red and yellow mixed together make orange."
+          },
+          {
+            "emoji": "🟩",
+            "text": "Blue and yellow mixed together make green."
+          },
+          {
+            "emoji": "🌈",
+            "text": "A rainbow has seven colours."
+          }
+        ],
+        "qa": [
+          {
+            "q": "What colour is the sky?",
+            "a": "The sky is blue."
+          },
+          {
+            "q": "What colour is the grass?",
+            "a": "The grass is green."
+          },
+          {
+            "q": "What colour is milk?",
+            "a": "Milk is white."
+          },
+          {
+            "q": "What colour is the sun?",
+            "a": "The sun is yellow."
+          },
+          {
+            "q": "What shape is a ball?",
+            "a": "A ball is round like a circle."
+          },
+          {
+            "q": "Which shape has three sides?",
+            "a": "A triangle has three sides."
+          },
+          {
+            "q": "Which shape has four equal sides?",
+            "a": "A square has four equal sides."
+          },
+          {
+            "q": "What shape is a wheel?",
+            "a": "A wheel is a circle."
+          },
+          {
+            "q": "What colour do we get when we mix red and yellow?",
+            "a": "Red and yellow make orange."
+          },
+          {
+            "q": "What colour do we get when we mix blue and yellow?",
+            "a": "Blue and yellow make green."
+          },
+          {
+            "q": "How many colours are there in a rainbow?",
+            "a": "There are seven colours in a rainbow."
+          },
+          {
+            "q": "Does a circle have corners?",
+            "a": "No, a circle has no corners."
+          }
+        ]
+      }
     },
     "our-helpers": {
       "cards": [
@@ -1021,7 +1621,113 @@
             "us."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🤝",
+            "text": "Many people help us every day. They are our helpers."
+          },
+          {
+            "emoji": "👩‍⚕️",
+            "text": "A doctor treats us when we are sick."
+          },
+          {
+            "emoji": "👨‍🌾",
+            "text": "A farmer grows food for us."
+          },
+          {
+            "emoji": "📮",
+            "text": "A postman brings our letters."
+          },
+          {
+            "emoji": "👩‍🏫",
+            "text": "A teacher teaches us in school."
+          },
+          {
+            "emoji": "✂️",
+            "text": "A tailor stitches our clothes."
+          },
+          {
+            "emoji": "👞",
+            "text": "A cobbler mends our shoes."
+          },
+          {
+            "emoji": "🪚",
+            "text": "A carpenter makes tables and chairs from wood."
+          },
+          {
+            "emoji": "🏺",
+            "text": "A potter makes pots from clay."
+          },
+          {
+            "emoji": "👨‍🚒",
+            "text": "A firefighter puts out fires."
+          },
+          {
+            "emoji": "👮",
+            "text": "A police officer keeps us safe."
+          },
+          {
+            "emoji": "💇",
+            "text": "A barber cuts our hair."
+          },
+          {
+            "emoji": "🙏",
+            "text": "We should say thank you to our helpers."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Who treats us when we are sick?",
+            "a": "A doctor treats us when we are sick."
+          },
+          {
+            "q": "Who grows food for us?",
+            "a": "A farmer grows food for us."
+          },
+          {
+            "q": "Who brings our letters?",
+            "a": "A postman brings our letters."
+          },
+          {
+            "q": "Who teaches us in school?",
+            "a": "A teacher teaches us in school."
+          },
+          {
+            "q": "Who stitches our clothes?",
+            "a": "A tailor stitches our clothes."
+          },
+          {
+            "q": "Who mends our shoes?",
+            "a": "A cobbler mends our shoes."
+          },
+          {
+            "q": "Who makes tables and chairs?",
+            "a": "A carpenter makes tables and chairs."
+          },
+          {
+            "q": "Who puts out a fire?",
+            "a": "A firefighter puts out a fire."
+          },
+          {
+            "q": "Who keeps us safe?",
+            "a": "A police officer keeps us safe."
+          },
+          {
+            "q": "Who cuts our hair?",
+            "a": "A barber cuts our hair."
+          },
+          {
+            "q": "Who makes pots from clay?",
+            "a": "A potter makes pots from clay."
+          },
+          {
+            "q": "What should we say to our helpers?",
+            "a": "We should say thank you to our helpers."
+          }
+        ]
+      }
     },
     "transport": {
       "cards": [
@@ -1154,7 +1860,93 @@
             "stop."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🚌",
+            "text": "Buses, cars, trains and bicycles move on land."
+          },
+          {
+            "emoji": "🚢",
+            "text": "Ships and boats move on water."
+          },
+          {
+            "emoji": "✈️",
+            "text": "Aeroplanes and helicopters fly in the sky."
+          },
+          {
+            "emoji": "🚆",
+            "text": "A train runs on rails."
+          },
+          {
+            "emoji": "🚲",
+            "text": "A bicycle has two wheels."
+          },
+          {
+            "emoji": "🛺",
+            "text": "An auto-rickshaw has three wheels."
+          },
+          {
+            "emoji": "🔴",
+            "text": "A red traffic light means stop."
+          },
+          {
+            "emoji": "🟡",
+            "text": "A yellow traffic light means get ready."
+          },
+          {
+            "emoji": "🟢",
+            "text": "A green traffic light means go."
+          },
+          {
+            "emoji": "🦓",
+            "text": "We should cross the road at the zebra crossing."
+          }
+        ],
+        "qa": [
+          {
+            "q": "What flies in the sky?",
+            "a": "An aeroplane flies in the sky."
+          },
+          {
+            "q": "What moves on water?",
+            "a": "A ship moves on water."
+          },
+          {
+            "q": "What runs on rails?",
+            "a": "A train runs on rails."
+          },
+          {
+            "q": "How many wheels does a bicycle have?",
+            "a": "A bicycle has two wheels."
+          },
+          {
+            "q": "How many wheels does an auto-rickshaw have?",
+            "a": "An auto-rickshaw has three wheels."
+          },
+          {
+            "q": "What does a red light mean?",
+            "a": "A red light means stop."
+          },
+          {
+            "q": "What does a yellow light mean?",
+            "a": "A yellow light means get ready."
+          },
+          {
+            "q": "What does a green light mean?",
+            "a": "A green light means go."
+          },
+          {
+            "q": "Where should we cross the road?",
+            "a": "We should cross the road at the zebra crossing."
+          },
+          {
+            "q": "Does a boat move on land or on water?",
+            "a": "A boat moves on water."
+          }
+        ]
+      }
     },
     "days-months-seasons": {
       "cards": [
@@ -1299,7 +2091,101 @@
             "week."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "📅",
+            "text": "There are seven days in a week."
+          },
+          {
+            "emoji": "📅",
+            "text": "The days are Sunday, Monday, Tuesday, Wednesday, Thursday, Friday and Saturday."
+          },
+          {
+            "emoji": "☀️",
+            "text": "Sunday is a holiday."
+          },
+          {
+            "emoji": "🗓️",
+            "text": "There are twelve months in a year."
+          },
+          {
+            "emoji": "🗓️",
+            "text": "January is the first month of the year."
+          },
+          {
+            "emoji": "🗓️",
+            "text": "December is the last month of the year."
+          },
+          {
+            "emoji": "☀️",
+            "text": "In summer, it is very hot."
+          },
+          {
+            "emoji": "🌧️",
+            "text": "In the rainy season, we use an umbrella and a raincoat."
+          },
+          {
+            "emoji": "❄️",
+            "text": "In winter, it is cold. We wear sweaters."
+          },
+          {
+            "emoji": "🌸",
+            "text": "In spring, flowers bloom."
+          },
+          {
+            "emoji": "🌙",
+            "text": "The sun shines in the day. We see the moon and stars at night."
+          }
+        ],
+        "qa": [
+          {
+            "q": "How many days are there in a week?",
+            "a": "There are seven days in a week."
+          },
+          {
+            "q": "How many months are there in a year?",
+            "a": "There are twelve months in a year."
+          },
+          {
+            "q": "Which day comes after Monday?",
+            "a": "Tuesday comes after Monday."
+          },
+          {
+            "q": "Which day comes before Saturday?",
+            "a": "Friday comes before Saturday."
+          },
+          {
+            "q": "Which day is a holiday?",
+            "a": "Sunday is a holiday."
+          },
+          {
+            "q": "Which is the first month of the year?",
+            "a": "January is the first month of the year."
+          },
+          {
+            "q": "Which month comes after January?",
+            "a": "February comes after January."
+          },
+          {
+            "q": "Which is the last month of the year?",
+            "a": "December is the last month of the year."
+          },
+          {
+            "q": "In which season do we wear sweaters?",
+            "a": "We wear sweaters in winter."
+          },
+          {
+            "q": "In which season do we use an umbrella?",
+            "a": "We use an umbrella in the rainy season."
+          },
+          {
+            "q": "In which season is it very hot?",
+            "a": "It is very hot in summer."
+          }
+        ]
+      }
     },
     "festivals": {
       "cards": [
@@ -1446,7 +2332,93 @@
             "lights."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🎉",
+            "text": "Festivals make us happy. We meet family and friends and eat sweets."
+          },
+          {
+            "emoji": "🪔",
+            "text": "Diwali is the festival of lights. We light diyas on Diwali."
+          },
+          {
+            "emoji": "🎨",
+            "text": "Holi is the festival of colours."
+          },
+          {
+            "emoji": "🎄",
+            "text": "On Christmas, we decorate a Christmas tree. Christmas is on the twenty-fifth of December."
+          },
+          {
+            "emoji": "🧵",
+            "text": "On Raksha Bandhan, sisters tie rakhi on their brothers' wrists."
+          },
+          {
+            "emoji": "🌙",
+            "text": "On Eid, we eat sweet sewaiyan and hug our friends."
+          },
+          {
+            "emoji": "🙏",
+            "text": "Gurupurab is a festival of the Sikhs."
+          },
+          {
+            "emoji": "🇮🇳",
+            "text": "Independence Day is on the fifteenth of August."
+          },
+          {
+            "emoji": "🇮🇳",
+            "text": "Republic Day is on the twenty-sixth of January."
+          },
+          {
+            "emoji": "👦",
+            "text": "Children's Day is on the fourteenth of November."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Which festival is the festival of lights?",
+            "a": "Diwali is the festival of lights."
+          },
+          {
+            "q": "Which festival is the festival of colours?",
+            "a": "Holi is the festival of colours."
+          },
+          {
+            "q": "On which festival do we decorate a Christmas tree?",
+            "a": "We decorate a Christmas tree on Christmas."
+          },
+          {
+            "q": "On which festival do sisters tie rakhi?",
+            "a": "Sisters tie rakhi on Raksha Bandhan."
+          },
+          {
+            "q": "On which festival do we eat sewaiyan?",
+            "a": "We eat sewaiyan on Eid."
+          },
+          {
+            "q": "What do we light on Diwali?",
+            "a": "We light diyas on Diwali."
+          },
+          {
+            "q": "When is Christmas?",
+            "a": "Christmas is on the twenty-fifth of December."
+          },
+          {
+            "q": "When is Independence Day?",
+            "a": "Independence Day is on the fifteenth of August."
+          },
+          {
+            "q": "When is Republic Day?",
+            "a": "Republic Day is on the twenty-sixth of January."
+          },
+          {
+            "q": "When is Children's Day?",
+            "a": "Children's Day is on the fourteenth of November."
+          }
+        ]
+      }
     },
     "our-country": {
       "cards": [
@@ -1603,7 +2575,105 @@
             "India."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🇮🇳",
+            "text": "Our country is India. We are Indians."
+          },
+          {
+            "emoji": "🏛️",
+            "text": "The capital of India is New Delhi."
+          },
+          {
+            "emoji": "🇮🇳",
+            "text": "Our national flag has three colours: saffron on top, white in the middle and green at the bottom."
+          },
+          {
+            "emoji": "☸️",
+            "text": "The blue wheel in the middle of our flag is called the Ashoka Chakra."
+          },
+          {
+            "emoji": "🐯",
+            "text": "The tiger is our national animal."
+          },
+          {
+            "emoji": "🦚",
+            "text": "The peacock is our national bird."
+          },
+          {
+            "emoji": "🪷",
+            "text": "The lotus is our national flower."
+          },
+          {
+            "emoji": "🥭",
+            "text": "The mango is our national fruit."
+          },
+          {
+            "emoji": "🎵",
+            "text": "Jana Gana Mana is our national anthem."
+          },
+          {
+            "emoji": "🎵",
+            "text": "Vande Mataram is our national song."
+          },
+          {
+            "emoji": "🙏",
+            "text": "Mahatma Gandhi is called the Father of the Nation."
+          }
+        ],
+        "qa": [
+          {
+            "q": "What is the name of our country?",
+            "a": "The name of our country is India."
+          },
+          {
+            "q": "What is the capital of India?",
+            "a": "The capital of India is New Delhi."
+          },
+          {
+            "q": "Which animal is our national animal?",
+            "a": "The tiger is our national animal."
+          },
+          {
+            "q": "Which bird is our national bird?",
+            "a": "The peacock is our national bird."
+          },
+          {
+            "q": "Which flower is our national flower?",
+            "a": "The lotus is our national flower."
+          },
+          {
+            "q": "Which fruit is our national fruit?",
+            "a": "The mango is our national fruit."
+          },
+          {
+            "q": "How many colours are there in our national flag?",
+            "a": "There are three colours in our national flag."
+          },
+          {
+            "q": "Which colour is at the top of our flag?",
+            "a": "Saffron is at the top of our flag."
+          },
+          {
+            "q": "What is the wheel in our flag called?",
+            "a": "The wheel in our flag is called the Ashoka Chakra."
+          },
+          {
+            "q": "What is our national anthem?",
+            "a": "Jana Gana Mana is our national anthem."
+          },
+          {
+            "q": "What is our national song?",
+            "a": "Vande Mataram is our national song."
+          },
+          {
+            "q": "Who is called the Father of the Nation?",
+            "a": "Mahatma Gandhi is called the Father of the Nation."
+          }
+        ]
+      }
     },
     "good-habits-and-safety": {
       "cards": [
@@ -1738,1911 +2808,2819 @@
             "eating."
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🪥",
+            "text": "We should brush our teeth twice a day."
+          },
+          {
+            "emoji": "🛁",
+            "text": "We should take a bath every day."
+          },
+          {
+            "emoji": "🧼",
+            "text": "We should wash our hands before eating."
+          },
+          {
+            "emoji": "✂️",
+            "text": "We should cut our nails every week."
+          },
+          {
+            "emoji": "🗑️",
+            "text": "We should throw litter in the dustbin."
+          },
+          {
+            "emoji": "🤧",
+            "text": "We should cover our mouth when we sneeze."
+          },
+          {
+            "emoji": "🙏",
+            "text": "We say thank you when someone helps us."
+          },
+          {
+            "emoji": "😔",
+            "text": "We say sorry when we make a mistake."
+          },
+          {
+            "emoji": "🔥",
+            "text": "We should not play with fire or matchsticks."
+          },
+          {
+            "emoji": "⚡",
+            "text": "We should not touch switches with wet hands."
+          },
+          {
+            "emoji": "🚫",
+            "text": "We should not take sweets from strangers."
+          }
+        ],
+        "qa": [
+          {
+            "q": "How many times a day should we brush our teeth?",
+            "a": "We should brush our teeth twice a day."
+          },
+          {
+            "q": "When should we wash our hands?",
+            "a": "We should wash our hands before eating."
+          },
+          {
+            "q": "How often should we take a bath?",
+            "a": "We should take a bath every day."
+          },
+          {
+            "q": "Where should we throw litter?",
+            "a": "We should throw litter in the dustbin."
+          },
+          {
+            "q": "Is biting nails a good habit or a bad habit?",
+            "a": "Biting nails is a bad habit."
+          },
+          {
+            "q": "Should we play with fire?",
+            "a": "No, we should not play with fire."
+          },
+          {
+            "q": "Should we touch switches with wet hands?",
+            "a": "No, we should not touch switches with wet hands."
+          },
+          {
+            "q": "Should we take sweets from strangers?",
+            "a": "No, we should not take sweets from strangers."
+          },
+          {
+            "q": "What do we say when someone helps us?",
+            "a": "We say thank you when someone helps us."
+          },
+          {
+            "q": "What do we say when we make a mistake?",
+            "a": "We say sorry when we make a mistake."
+          },
+          {
+            "q": "What should we do when we sneeze?",
+            "a": "We should cover our mouth when we sneeze."
+          }
+        ]
+      }
     },
-    "hamara-desh-bharat": {
+    "our-country-india-facts": {
       "cards": [
         {
           "type": "info",
-          "emoji": "🇮🇳",
-          "title": "हमारा देश भारत",
-          "text": "भारत एशिया महाद्वीप में है।\nराजधानी: नई दिल्ली\n28 राज्य और 8 केंद्र शासित प्रदेश",
-          "pictures": "🇮🇳"
-        },
-        {
-          "type": "info",
-          "emoji": "🏳️",
-          "title": "राष्ट्रीय ध्वज — तिरंगा",
-          "text": "केसरिया, सफ़ेद और हरा रंग।\nबीच में 24 तीलियों वाला अशोक चक्र।",
-          "pictures": "🟧⬜🟩"
-        },
-        {
-          "type": "info",
-          "emoji": "🎵",
-          "title": "गान और गीत",
-          "text": "राष्ट्रीय गान: जन-गण-मन (रवींद्रनाथ टैगोर)\nराष्ट्रीय गीत: वंदे मातरम् (बंकिम चंद्र चटर्जी)\nराष्ट्रीय चिह्न: अशोक स्तंभ (सारनाथ) — सत्यमेव जयते"
-        },
-        {
-          "type": "info",
-          "emoji": "🐯",
-          "title": "राष्ट्रीय प्रतीक",
-          "pictures": "🐯 🦚 🪷 🌳 🥭 🐬",
-          "examples": [
-            {
-              "q": "राष्ट्रीय पशु",
-              "a": "बाघ"
-            },
-            {
-              "q": "राष्ट्रीय पक्षी",
-              "a": "मोर"
-            },
-            {
-              "q": "राष्ट्रीय पुष्प",
-              "a": "कमल"
-            },
-            {
-              "q": "राष्ट्रीय वृक्ष",
-              "a": "बरगद"
-            },
-            {
-              "q": "राष्ट्रीय फल",
-              "a": "आम"
-            },
-            {
-              "q": "राष्ट्रीय नदी",
-              "a": "गंगा"
-            },
-            {
-              "q": "राष्ट्रीय जलीय जीव",
-              "a": "गंगा डॉल्फ़िन"
-            },
-            {
-              "q": "राष्ट्रीय मुद्रा",
-              "a": "भारतीय रुपया ₹"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "📅",
-          "title": "महत्वपूर्ण दिन",
-          "text": "स्वतंत्रता दिवस: 15 अगस्त (1947)\nगणतंत्र दिवस: 26 जनवरी (1950)\nगांधी जयंती: 2 अक्टूबर"
+          "emoji": "🌏",
+          "title": "India: Symbols and Special Days",
+          "text": "India is in the continent of Asia."
         },
         {
           "type": "info",
           "emoji": "🏛️",
-          "title": "भारत के प्रमुख तथ्य",
-          "examples": [
-            {
-              "q": "प्रथम राष्ट्रपति",
-              "a": "डॉ. राजेंद्र प्रसाद"
-            },
-            {
-              "q": "प्रथम प्रधानमंत्री",
-              "a": "पं. जवाहरलाल नेहरू"
-            },
-            {
-              "q": "सबसे बड़ा राज्य (क्षेत्रफल)",
-              "a": "राजस्थान"
-            },
-            {
-              "q": "सबसे छोटा राज्य",
-              "a": "गोवा"
-            },
-            {
-              "q": "सबसे बड़ा राज्य (जनसंख्या)",
-              "a": "उत्तर प्रदेश"
-            }
-          ]
+          "title": "India: Symbols and Special Days",
+          "text": "The capital of India is New Delhi."
         },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (1)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "भारत का राष्ट्रीय ध्वज क्या है?",
-              "a": "तिरंगा"
-            },
-            {
-              "q": "भारत का राष्ट्रीय चिह्न क्या है?",
-              "a": "अशोक स्तंभ"
-            },
-            {
-              "q": "भारत का राष्ट्रीय गान क्या है?",
-              "a": "जन-गण-मन"
-            },
-            {
-              "q": "भारत का राष्ट्रीय गीत क्या है?",
-              "a": "वंदे मातरम्"
-            },
-            {
-              "q": "भारत का राष्ट्रीय पशु क्या है?",
-              "a": "बाघ"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (2)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "भारत का राष्ट्रीय पक्षी क्या है?",
-              "a": "मोर"
-            },
-            {
-              "q": "भारत का राष्ट्रीय पुष्प क्या है?",
-              "a": "कमल"
-            },
-            {
-              "q": "भारत का राष्ट्रीय वृक्ष क्या है?",
-              "a": "बरगद"
-            },
-            {
-              "q": "भारत का राष्ट्रीय फल क्या है?",
-              "a": "आम"
-            },
-            {
-              "q": "भारत का राष्ट्रीय नदी क्या है?",
-              "a": "गंगा"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (3)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "भारत का राष्ट्रीय जलीय जीव क्या है?",
-              "a": "गंगा डॉल्फ़िन"
-            },
-            {
-              "q": "भारत की राष्ट्रीय मुद्रा क्या है?",
-              "a": "भारतीय रुपया (₹)"
-            },
-            {
-              "q": "भारत किस महाद्वीप में स्थित है?",
-              "a": "एशिया"
-            },
-            {
-              "q": "भारत की राजधानी क्या है?",
-              "a": "नई दिल्ली"
-            },
-            {
-              "q": "भारत में कुल कितने राज्य हैं?",
-              "a": "28"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (4)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "भारत में कितने केंद्र शासित प्रदेश हैं?",
-              "a": "8"
-            },
-            {
-              "q": "अशोक चक्र में कितनी तीलियाँ होती हैं?",
-              "a": "24"
-            },
-            {
-              "q": "तिरंगे में कौन-से तीन रंग हैं?",
-              "a": "केसरिया, सफ़ेद और हरा"
-            },
-            {
-              "q": "राष्ट्रीय चिह्न अशोक स्तंभ कहाँ से लिया गया है?",
-              "a": "सारनाथ"
-            },
-            {
-              "q": "राष्ट्रीय चिह्न पर क्या लिखा है?",
-              "a": "सत्यमेव जयते"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (5)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "राष्ट्रीय गान 'जन-गण-मन' किसने लिखा?",
-              "a": "रवींद्रनाथ टैगोर"
-            },
-            {
-              "q": "राष्ट्रीय गीत 'वंदे मातरम्' किसने लिखा?",
-              "a": "बंकिम चंद्र चटर्जी"
-            },
-            {
-              "q": "स्वतंत्रता दिवस कब मनाया जाता है?",
-              "a": "15 अगस्त"
-            },
-            {
-              "q": "भारत किस वर्ष आज़ाद हुआ?",
-              "a": "1947"
-            },
-            {
-              "q": "गणतंत्र दिवस कब मनाया जाता है?",
-              "a": "26 जनवरी"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (6)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "भारत का संविधान किस वर्ष लागू हुआ?",
-              "a": "1950"
-            },
-            {
-              "q": "गांधी जयंती कब मनाई जाती है?",
-              "a": "2 अक्टूबर"
-            },
-            {
-              "q": "भारत के प्रथम राष्ट्रपति कौन थे?",
-              "a": "डॉ. राजेंद्र प्रसाद"
-            },
-            {
-              "q": "भारत के प्रथम प्रधानमंत्री कौन थे?",
-              "a": "पं. जवाहरलाल नेहरू"
-            },
-            {
-              "q": "क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन-सा है?",
-              "a": "राजस्थान"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (7)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "क्षेत्रफल में भारत का सबसे छोटा राज्य कौन-सा है?",
-              "a": "गोवा"
-            },
-            {
-              "q": "जनसंख्या में भारत का सबसे बड़ा राज्य कौन-सा है?",
-              "a": "उत्तर प्रदेश"
-            },
-            {
-              "q": "भारत की राजधानी ____ है।",
-              "a": "नई दिल्ली"
-            },
-            {
-              "q": "भारत का राष्ट्रीय पक्षी मोर है।",
-              "a": "सही"
-            },
-            {
-              "q": "गणतंत्र दिवस 15 अगस्त को मनाया जाता है।",
-              "a": "गलत"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "प्रतीक मिलाओ",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "राष्ट्रीय पशु",
-              "a": "🐯 बाघ"
-            },
-            {
-              "q": "राष्ट्रीय पक्षी",
-              "a": "🦚 मोर"
-            },
-            {
-              "q": "राष्ट्रीय पुष्प",
-              "a": "🪷 कमल"
-            },
-            {
-              "q": "राष्ट्रीय वृक्ष",
-              "a": "🌳 बरगद"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "दिन मिलाओ",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "स्वतंत्रता दिवस",
-              "a": "15 अगस्त"
-            },
-            {
-              "q": "गणतंत्र दिवस",
-              "a": "26 जनवरी"
-            },
-            {
-              "q": "गांधी जयंती",
-              "a": "2 अक्टूबर"
-            },
-            {
-              "q": "बाल दिवस",
-              "a": "14 नवंबर"
-            }
-          ]
-        },
-        {
-          "type": "build",
-          "emoji": "🧱",
-          "title": "वाक्य बनाओ",
-          "text": "शब्दों को सही क्रम में टैप करो।",
-          "words": [
-            "भारत",
-            "की",
-            "राजधानी",
-            "नई",
-            "दिल्ली",
-            "है।"
-          ]
-        }
-      ]
-    },
-    "rajya-aur-rajdhani": {
-      "cards": [
         {
           "type": "info",
           "emoji": "🗺️",
-          "title": "28 राज्य",
-          "text": "भारत में 28 राज्य हैं। हर राज्य की अपनी राजधानी है।\nपंजाब और हरियाणा दोनों की राजधानी चंडीगढ़ है।",
-          "pictures": "🗺️🇮🇳"
+          "title": "India: Symbols and Special Days",
+          "text": "India has 28 states and 8 union territories."
         },
         {
           "type": "info",
-          "emoji": "📍",
-          "title": "राज्य और राजधानी (1–7)",
-          "examples": [
-            {
-              "q": "आंध्र प्रदेश",
-              "a": "अमरावती"
-            },
-            {
-              "q": "अरुणाचल प्रदेश",
-              "a": "ईटानगर"
-            },
-            {
-              "q": "असम",
-              "a": "दिसपुर"
-            },
-            {
-              "q": "बिहार",
-              "a": "पटना"
-            },
-            {
-              "q": "छत्तीसगढ़",
-              "a": "रायपुर"
-            },
-            {
-              "q": "गोवा",
-              "a": "पणजी"
-            },
-            {
-              "q": "गुजरात",
-              "a": "गांधीनगर"
-            }
-          ]
+          "emoji": "🇮🇳",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national flag is called the Tiranga."
         },
         {
           "type": "info",
-          "emoji": "📍",
-          "title": "राज्य और राजधानी (8–14)",
-          "examples": [
-            {
-              "q": "हरियाणा",
-              "a": "चंडीगढ़"
-            },
-            {
-              "q": "हिमाचल प्रदेश",
-              "a": "शिमला"
-            },
-            {
-              "q": "झारखंड",
-              "a": "रांची"
-            },
-            {
-              "q": "कर्नाटक",
-              "a": "बेंगलुरु"
-            },
-            {
-              "q": "केरल",
-              "a": "तिरुवनंतपुरम"
-            },
-            {
-              "q": "मध्य प्रदेश",
-              "a": "भोपाल"
-            },
-            {
-              "q": "महाराष्ट्र",
-              "a": "मुंबई"
-            }
-          ]
+          "emoji": "🟧⬜🟩",
+          "title": "India: Symbols and Special Days",
+          "text": "The Tiranga has three colours: saffron on top, white in the middle and green at the bottom."
         },
         {
           "type": "info",
-          "emoji": "📍",
-          "title": "राज्य और राजधानी (15–21)",
-          "examples": [
-            {
-              "q": "मणिपुर",
-              "a": "इम्फाल"
-            },
-            {
-              "q": "मेघालय",
-              "a": "शिलॉन्ग"
-            },
-            {
-              "q": "मिज़ोरम",
-              "a": "आइजोल"
-            },
-            {
-              "q": "नागालैंड",
-              "a": "कोहिमा"
-            },
-            {
-              "q": "ओडिशा",
-              "a": "भुवनेश्वर"
-            },
-            {
-              "q": "पंजाब",
-              "a": "चंडीगढ़"
-            },
-            {
-              "q": "राजस्थान",
-              "a": "जयपुर"
-            }
-          ]
+          "emoji": "☸️",
+          "title": "India: Symbols and Special Days",
+          "text": "The Ashoka Chakra is in the middle of our flag. It has 24 spokes."
         },
         {
           "type": "info",
-          "emoji": "📍",
-          "title": "राज्य और राजधानी (22–28)",
-          "examples": [
-            {
-              "q": "सिक्किम",
-              "a": "गंगटोक"
-            },
-            {
-              "q": "तमिलनाडु",
-              "a": "चेन्नई"
-            },
-            {
-              "q": "तेलंगाना",
-              "a": "हैदराबाद"
-            },
-            {
-              "q": "त्रिपुरा",
-              "a": "अगरतला"
-            },
-            {
-              "q": "उत्तर प्रदेश",
-              "a": "लखनऊ"
-            },
-            {
-              "q": "उत्तराखंड",
-              "a": "देहरादून"
-            },
-            {
-              "q": "पश्चिम बंगाल",
-              "a": "कोलकाता"
-            }
-          ]
+          "emoji": "🦁",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national emblem is the Ashoka Pillar. It comes from Sarnath."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (1)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "आंध्र प्रदेश की राजधानी क्या है?",
-              "a": "अमरावती"
-            },
-            {
-              "q": "अरुणाचल प्रदेश की राजधानी क्या है?",
-              "a": "ईटानगर"
-            },
-            {
-              "q": "असम की राजधानी क्या है?",
-              "a": "दिसपुर"
-            },
-            {
-              "q": "बिहार की राजधानी क्या है?",
-              "a": "पटना"
-            },
-            {
-              "q": "छत्तीसगढ़ की राजधानी क्या है?",
-              "a": "रायपुर"
-            }
-          ]
+          "emoji": "📜",
+          "title": "India: Symbols and Special Days",
+          "text": "The words Satyameva Jayate are written on our national emblem."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (2)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "गोवा की राजधानी क्या है?",
-              "a": "पणजी"
-            },
-            {
-              "q": "गुजरात की राजधानी क्या है?",
-              "a": "गांधीनगर"
-            },
-            {
-              "q": "हरियाणा की राजधानी क्या है?",
-              "a": "चंडीगढ़"
-            },
-            {
-              "q": "हिमाचल प्रदेश की राजधानी क्या है?",
-              "a": "शिमला"
-            },
-            {
-              "q": "झारखंड की राजधानी क्या है?",
-              "a": "रांची"
-            }
-          ]
+          "emoji": "🎵",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national anthem is Jana Gana Mana. Rabindranath Tagore wrote it."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (3)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "कर्नाटक की राजधानी क्या है?",
-              "a": "बेंगलुरु"
-            },
-            {
-              "q": "केरल की राजधानी क्या है?",
-              "a": "तिरुवनंतपुरम"
-            },
-            {
-              "q": "मध्य प्रदेश की राजधानी क्या है?",
-              "a": "भोपाल"
-            },
-            {
-              "q": "महाराष्ट्र की राजधानी क्या है?",
-              "a": "मुंबई"
-            },
-            {
-              "q": "मणिपुर की राजधानी क्या है?",
-              "a": "इम्फाल"
-            }
-          ]
+          "emoji": "🎵",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national song is Vande Mataram. Bankim Chandra Chatterjee wrote it."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (4)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "मेघालय की राजधानी क्या है?",
-              "a": "शिलॉन्ग"
-            },
-            {
-              "q": "मिज़ोरम की राजधानी क्या है?",
-              "a": "आइजोल"
-            },
-            {
-              "q": "नागालैंड की राजधानी क्या है?",
-              "a": "कोहिमा"
-            },
-            {
-              "q": "ओडिशा की राजधानी क्या है?",
-              "a": "भुवनेश्वर"
-            },
-            {
-              "q": "पंजाब की राजधानी क्या है?",
-              "a": "चंडीगढ़"
-            }
-          ]
+          "emoji": "🐯",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national animal is the tiger."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (5)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "राजस्थान की राजधानी क्या है?",
-              "a": "जयपुर"
-            },
-            {
-              "q": "सिक्किम की राजधानी क्या है?",
-              "a": "गंगटोक"
-            },
-            {
-              "q": "तमिलनाडु की राजधानी क्या है?",
-              "a": "चेन्नई"
-            },
-            {
-              "q": "तेलंगाना की राजधानी क्या है?",
-              "a": "हैदराबाद"
-            },
-            {
-              "q": "त्रिपुरा की राजधानी क्या है?",
-              "a": "अगरतला"
-            }
-          ]
+          "emoji": "🦚",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national bird is the peacock."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (6)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "उत्तर प्रदेश की राजधानी क्या है?",
-              "a": "लखनऊ"
-            },
-            {
-              "q": "उत्तराखंड की राजधानी क्या है?",
-              "a": "देहरादून"
-            },
-            {
-              "q": "पश्चिम बंगाल की राजधानी क्या है?",
-              "a": "कोलकाता"
-            },
-            {
-              "q": "किन दो राज्यों की राजधानी एक ही है — चंडीगढ़?",
-              "a": "पंजाब और हरियाणा"
-            },
-            {
-              "q": "जयपुर किस राज्य की राजधानी है?",
-              "a": "राजस्थान"
-            }
-          ]
+          "emoji": "🪷",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national flower is the lotus."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (7)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "लखनऊ किस राज्य की राजधानी है?",
-              "a": "उत्तर प्रदेश"
-            },
-            {
-              "q": "बिहार की राजधानी ____ है।",
-              "a": "पटना"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "राजधानी मिलाओ",
-          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
-          "pairs": [
-            {
-              "q": "आंध्र प्रदेश",
-              "a": "अमरावती"
-            },
-            {
-              "q": "अरुणाचल प्रदेश",
-              "a": "ईटानगर"
-            },
-            {
-              "q": "असम",
-              "a": "दिसपुर"
-            },
-            {
-              "q": "बिहार",
-              "a": "पटना"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "राजधानी मिलाओ",
-          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
-          "pairs": [
-            {
-              "q": "हिमाचल प्रदेश",
-              "a": "शिमला"
-            },
-            {
-              "q": "झारखंड",
-              "a": "रांची"
-            },
-            {
-              "q": "कर्नाटक",
-              "a": "बेंगलुरु"
-            },
-            {
-              "q": "केरल",
-              "a": "तिरुवनंतपुरम"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "राजधानी मिलाओ",
-          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
-          "pairs": [
-            {
-              "q": "मिज़ोरम",
-              "a": "आइजोल"
-            },
-            {
-              "q": "नागालैंड",
-              "a": "कोहिमा"
-            },
-            {
-              "q": "ओडिशा",
-              "a": "भुवनेश्वर"
-            },
-            {
-              "q": "पंजाब",
-              "a": "चंडीगढ़"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "राजधानी मिलाओ",
-          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
-          "pairs": [
-            {
-              "q": "त्रिपुरा",
-              "a": "अगरतला"
-            },
-            {
-              "q": "उत्तर प्रदेश",
-              "a": "लखनऊ"
-            },
-            {
-              "q": "उत्तराखंड",
-              "a": "देहरादून"
-            },
-            {
-              "q": "पश्चिम बंगाल",
-              "a": "कोलकाता"
-            }
-          ]
-        }
-      ]
-    },
-    "sharir-aur-jeev-jantu": {
-      "cards": [
-        {
-          "type": "info",
-          "emoji": "🦴",
-          "title": "हमारा शरीर",
-          "text": "206 हड्डियाँ, 32 दाँत\nसबसे बड़ी हड्डी: जाँघ की हड्डी (फीमर)\nहृदय एक मिनट में लगभग 72 बार धड़कता है।\nरक्त हीमोग्लोबिन के कारण लाल होता है।",
-          "pictures": "🦴🦷❤️🩸"
+          "emoji": "🌳",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national tree is the banyan tree."
         },
         {
           "type": "info",
-          "emoji": "🖐️",
-          "title": "5 ज्ञानेंद्रियाँ",
-          "text": "आँख, कान, नाक, जीभ और त्वचा।",
-          "pictures": "👀👂👃👅✋"
-        },
-        {
-          "type": "info",
-          "emoji": "🌱",
-          "title": "पौधे",
-          "text": "हरे पौधे सूर्य के प्रकाश में अपना भोजन बनाते हैं — प्रकाश संश्लेषण।\nपौधे ऑक्सीजन देते हैं और कार्बन डाइऑक्साइड लेते हैं।",
-          "pictures": "🌱☀️💨"
-        },
-        {
-          "type": "info",
-          "emoji": "🐋",
-          "title": "जीव-जंतु के रिकॉर्ड",
-          "pictures": "🐋🐆🦤🐦🐪",
-          "examples": [
-            {
-              "q": "सबसे बड़ा जीव",
-              "a": "ब्लू व्हेल"
-            },
-            {
-              "q": "सबसे तेज़ जानवर",
-              "a": "चीता"
-            },
-            {
-              "q": "सबसे बड़ा पक्षी",
-              "a": "शुतुरमुर्ग"
-            },
-            {
-              "q": "सबसे छोटा पक्षी",
-              "a": "हमिंगबर्ड"
-            },
-            {
-              "q": "रेगिस्तान का जहाज़",
-              "a": "ऊँट"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (1)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "एक वयस्क मनुष्य के शरीर में कितनी हड्डियाँ होती हैं?",
-              "a": "206"
-            },
-            {
-              "q": "मनुष्य के मुँह में सामान्यतः कितने दाँत होते हैं?",
-              "a": "32"
-            },
-            {
-              "q": "मानव शरीर में कितनी ज्ञानेंद्रियाँ होती हैं?",
-              "a": "5"
-            },
-            {
-              "q": "इनमें से कौन ज्ञानेंद्रिय नहीं है?",
-              "a": "हाथ"
-            },
-            {
-              "q": "मनुष्य का हृदय एक मिनट में लगभग कितनी बार धड़कता है?",
-              "a": "72"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (2)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "शरीर की सबसे बड़ी हड्डी कौन-सी है?",
-              "a": "जाँघ की हड्डी (फीमर)"
-            },
-            {
-              "q": "रक्त का रंग किसके कारण लाल होता है?",
-              "a": "हीमोग्लोबिन"
-            },
-            {
-              "q": "हरे पौधे सूर्य के प्रकाश में भोजन बनाते हैं। इसे क्या कहते हैं?",
-              "a": "प्रकाश संश्लेषण"
-            },
-            {
-              "q": "पौधे हमें कौन-सी गैस देते हैं?",
-              "a": "ऑक्सीजन"
-            },
-            {
-              "q": "पौधे कौन-सी गैस ग्रहण करते हैं?",
-              "a": "कार्बन डाइऑक्साइड"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (3)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "संसार का सबसे बड़ा जीव (स्तनधारी) कौन-सा है?",
-              "a": "ब्लू व्हेल"
-            },
-            {
-              "q": "ज़मीन पर सबसे तेज़ दौड़ने वाला जानवर कौन-सा है?",
-              "a": "चीता"
-            },
-            {
-              "q": "विश्व का सबसे बड़ा पक्षी कौन-सा है?",
-              "a": "शुतुरमुर्ग"
-            },
-            {
-              "q": "विश्व का सबसे छोटा पक्षी कौन-सा है?",
-              "a": "हमिंगबर्ड"
-            },
-            {
-              "q": "'रेगिस्तान का जहाज़' किसे कहा जाता है?",
-              "a": "ऊँट"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (4)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "मानव शरीर में ____ ज्ञानेंद्रियाँ होती हैं।",
-              "a": "5"
-            },
-            {
-              "q": "पौधे हमें ऑक्सीजन देते हैं।",
-              "a": "सही"
-            },
-            {
-              "q": "हमिंगबर्ड विश्व का सबसे बड़ा पक्षी है।",
-              "a": "गलत"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "संख्या मिलाओ",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "हड्डियाँ",
-              "a": "206"
-            },
-            {
-              "q": "दाँत",
-              "a": "32"
-            },
-            {
-              "q": "ज्ञानेंद्रियाँ",
-              "a": "5"
-            },
-            {
-              "q": "दिल की धड़कन (1 मिनट)",
-              "a": "72"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "कौन है?",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "सबसे बड़ा जीव",
-              "a": "🐋 ब्लू व्हेल"
-            },
-            {
-              "q": "सबसे तेज़",
-              "a": "🐆 चीता"
-            },
-            {
-              "q": "सबसे बड़ा पक्षी",
-              "a": "शुतुरमुर्ग"
-            },
-            {
-              "q": "रेगिस्तान का जहाज़",
-              "a": "🐪 ऊँट"
-            }
-          ]
-        },
-        {
-          "type": "count",
-          "emoji": "🔢",
-          "title": "कितनी ज्ञानेंद्रियाँ?",
-          "pictures": "👀👂👃👅✋"
-        },
-        {
-          "type": "build",
-          "emoji": "🧱",
-          "title": "वाक्य बनाओ",
-          "text": "शब्दों को सही क्रम में टैप करो।",
-          "words": [
-            "पौधे",
-            "हमें",
-            "ऑक्सीजन",
-            "देते",
-            "हैं।"
-          ]
-        }
-      ]
-    },
-    "saurmandal-aur-prithvi": {
-      "cards": [
-        {
-          "type": "info",
-          "emoji": "☀️",
-          "title": "सौरमंडल",
-          "text": "सूर्य और उसके चारों ओर चक्कर लगाने वाले ग्रहों का परिवार सौरमंडल है।\nइसमें 8 ग्रह हैं।",
-          "pictures": "☀️🪐🌍🌕"
-        },
-        {
-          "type": "info",
-          "emoji": "🪐",
-          "title": "8 ग्रह (क्रम से)",
-          "text": "बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण (यूरेनस), वरुण (नेपच्यून)",
-          "pictures": "☀️ ⚫🟡🌍🔴🟠🪐🔵🔵"
-        },
-        {
-          "type": "info",
-          "emoji": "🔭",
-          "title": "ग्रहों के नाम और पहचान",
-          "examples": [
-            {
-              "q": "सबसे बड़ा ग्रह",
-              "a": "बृहस्पति"
-            },
-            {
-              "q": "सबसे छोटा ग्रह",
-              "a": "बुध"
-            },
-            {
-              "q": "सबसे गर्म, चमकीला — भोर का तारा",
-              "a": "शुक्र"
-            },
-            {
-              "q": "लाल ग्रह",
-              "a": "मंगल"
-            },
-            {
-              "q": "नीला ग्रह",
-              "a": "पृथ्वी"
-            },
-            {
-              "q": "पृथ्वी का उपग्रह",
-              "a": "चंद्रमा"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "🌍",
-          "title": "7 महाद्वीप",
-          "text": "एशिया, अफ्रीका, उत्तरी अमेरिका, दक्षिणी अमेरिका, अंटार्कटिका, यूरोप, ऑस्ट्रेलिया",
-          "pictures": "🌏🌍🌎"
+          "emoji": "🥭",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national fruit is the mango."
         },
         {
           "type": "info",
           "emoji": "🌊",
-          "title": "5 महासागर",
-          "text": "प्रशांत, अटलांटिक, हिंद, दक्षिणी (अंटार्कटिक), आर्कटिक",
-          "pictures": "🌊🌊🌊🌊🌊"
+          "title": "India: Symbols and Special Days",
+          "text": "Our national river is the Ganga."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (1)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "सूर्य और उसके चारों ओर घूमने वाले ग्रहों के परिवार को क्या कहते हैं?",
-              "a": "सौरमंडल"
-            },
-            {
-              "q": "हमारे सौरमंडल में कितने ग्रह हैं?",
-              "a": "8"
-            },
-            {
-              "q": "सूर्य के सबसे पास वाला ग्रह कौन-सा है?",
-              "a": "बुध"
-            },
-            {
-              "q": "सबसे बड़ा ग्रह कौन-सा है?",
-              "a": "बृहस्पति"
-            },
-            {
-              "q": "सबसे छोटा ग्रह कौन-सा है?",
-              "a": "बुध"
-            }
-          ]
+          "emoji": "🐬",
+          "title": "India: Symbols and Special Days",
+          "text": "Our national water animal is the Ganga river dolphin."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (2)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "सबसे गर्म और चमकीला ग्रह कौन-सा है?",
-              "a": "शुक्र"
-            },
-            {
-              "q": "किस ग्रह को 'भोर का तारा' कहते हैं?",
-              "a": "शुक्र"
-            },
-            {
-              "q": "'लाल ग्रह' किसे कहते हैं?",
-              "a": "मंगल"
-            },
-            {
-              "q": "'नीला ग्रह' किसे कहते हैं?",
-              "a": "पृथ्वी"
-            },
-            {
-              "q": "पृथ्वी को नीला ग्रह क्यों कहते हैं?",
-              "a": "जल की अधिकता के कारण"
-            }
-          ]
+          "emoji": "💰",
+          "title": "India: Symbols and Special Days",
+          "text": "Our money is called the Indian rupee."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (3)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "पृथ्वी का प्राकृतिक उपग्रह कौन-सा है?",
-              "a": "चंद्रमा"
-            },
-            {
-              "q": "पृथ्वी पर कितने महाद्वीप हैं?",
-              "a": "7"
-            },
-            {
-              "q": "पृथ्वी पर कितने महासागर हैं?",
-              "a": "5"
-            },
-            {
-              "q": "इनमें से कौन महाद्वीप है?",
-              "a": "अफ्रीका"
-            },
-            {
-              "q": "इनमें से कौन महासागर है?",
-              "a": "अटलांटिक"
-            }
-          ]
+          "emoji": "🇮🇳",
+          "title": "India: Symbols and Special Days",
+          "text": "We celebrate Independence Day on the 15th of August. India became free in 1947."
         },
         {
           "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (4)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "हम किस ग्रह पर रहते हैं?",
-              "a": "पृथ्वी"
-            },
-            {
-              "q": "पृथ्वी के बाद सूर्य से अगला ग्रह कौन-सा है?",
-              "a": "मंगल"
-            },
-            {
-              "q": "सौरमंडल में ____ ग्रह हैं।",
-              "a": "8"
-            },
-            {
-              "q": "चंद्रमा पृथ्वी का उपग्रह है।",
-              "a": "सही"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "ग्रह पहचानो",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "सबसे बड़ा",
-              "a": "बृहस्पति"
-            },
-            {
-              "q": "लाल ग्रह",
-              "a": "मंगल"
-            },
-            {
-              "q": "नीला ग्रह",
-              "a": "पृथ्वी"
-            },
-            {
-              "q": "भोर का तारा",
-              "a": "शुक्र"
-            }
-          ]
-        },
-        {
-          "type": "count",
-          "emoji": "🔢",
-          "title": "कितने महासागर?",
-          "pictures": "🌊🌊🌊🌊🌊"
-        },
-        {
-          "type": "build",
-          "emoji": "🧱",
-          "title": "वाक्य बनाओ",
-          "text": "शब्दों को सही क्रम में टैप करो।",
-          "words": [
-            "पृथ्वी",
-            "को",
-            "नीला",
-            "ग्रह",
-            "कहते",
-            "हैं।"
-          ]
-        }
-      ]
-    },
-    "aitihasik-sthal-mahapurush": {
-      "cards": [
-        {
-          "type": "info",
-          "emoji": "🕌",
-          "title": "प्रसिद्ध ऐतिहासिक स्थल",
-          "pictures": "🕌🏰🗼⛩️",
-          "examples": [
-            {
-              "q": "ताजमहल",
-              "a": "आगरा"
-            },
-            {
-              "q": "लाल किला",
-              "a": "दिल्ली"
-            },
-            {
-              "q": "कुतुब मीनार",
-              "a": "दिल्ली"
-            },
-            {
-              "q": "इंडिया गेट",
-              "a": "नई दिल्ली"
-            },
-            {
-              "q": "गेटवे ऑफ इंडिया",
-              "a": "मुंबई"
-            },
-            {
-              "q": "हवा महल",
-              "a": "जयपुर"
-            },
-            {
-              "q": "स्वर्ण मंदिर",
-              "a": "अमृतसर"
-            },
-            {
-              "q": "चारमीनार",
-              "a": "हैदराबाद"
-            },
-            {
-              "q": "कोणार्क सूर्य मंदिर",
-              "a": "पुरी (ओडिशा)"
-            }
-          ]
+          "emoji": "🇮🇳",
+          "title": "India: Symbols and Special Days",
+          "text": "We celebrate Republic Day on the 26th of January. Our Constitution started on this day in 1950."
         },
         {
           "type": "info",
           "emoji": "🙏",
-          "title": "महापुरुषों के उपनाम",
+          "title": "India: Symbols and Special Days",
+          "text": "We celebrate Gandhi Jayanti on the 2nd of October. It is Mahatma Gandhi's birthday."
+        },
+        {
+          "type": "info",
+          "emoji": "👨",
+          "title": "India: Symbols and Special Days",
+          "text": "Doctor Rajendra Prasad was the first President of India."
+        },
+        {
+          "type": "info",
+          "emoji": "👨",
+          "title": "India: Symbols and Special Days",
+          "text": "Pandit Jawaharlal Nehru was the first Prime Minister of India."
+        },
+        {
+          "type": "info",
+          "emoji": "🏜️",
+          "title": "India: Symbols and Special Days",
+          "text": "Rajasthan is the biggest state of India by size."
+        },
+        {
+          "type": "info",
+          "emoji": "🏖️",
+          "title": "India: Symbols and Special Days",
+          "text": "Goa is the smallest state of India by size."
+        },
+        {
+          "type": "info",
+          "emoji": "👨‍👩‍👧‍👦",
+          "title": "India: Symbols and Special Days",
+          "text": "Uttar Pradesh has the most people of all the states."
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "राष्ट्रपिता / बापू",
-              "a": "महात्मा गांधी"
+              "q": "In which continent is India?",
+              "a": "India is in the continent of Asia."
             },
             {
-              "q": "चाचा नेहरू",
-              "a": "पं. जवाहरलाल नेहरू"
+              "q": "What is the capital of India?",
+              "a": "The capital of India is New Delhi."
             },
             {
-              "q": "लौह पुरुष",
-              "a": "सरदार वल्लभभाई पटेल"
+              "q": "How many states does India have?",
+              "a": "India has 28 states."
             },
             {
-              "q": "नेताजी",
-              "a": "सुभाष चंद्र बोस"
+              "q": "How many union territories does India have?",
+              "a": "India has 8 union territories."
             },
             {
-              "q": "मिसाइल मैन ऑफ इंडिया",
-              "a": "डॉ. ए.पी.जे. अब्दुल कलाम"
-            },
-            {
-              "q": "संविधान के जनक",
-              "a": "डॉ. भीमराव आंबेडकर"
-            },
-            {
-              "q": "स्वर कोकिला",
-              "a": "लता मंगेशकर"
+              "q": "What is our national flag called?",
+              "a": "Our national flag is called the Tiranga."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (1)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "ताजमहल कहाँ है?",
-              "a": "आगरा"
+              "q": "What are the colours of our flag?",
+              "a": "Our flag is saffron, white and green."
             },
             {
-              "q": "लाल किला कहाँ है?",
-              "a": "दिल्ली"
+              "q": "How many spokes does the Ashoka Chakra have?",
+              "a": "The Ashoka Chakra has 24 spokes."
             },
             {
-              "q": "कुतुब मीनार कहाँ है?",
-              "a": "दिल्ली"
+              "q": "What is our national emblem?",
+              "a": "Our national emblem is the Ashoka Pillar."
             },
             {
-              "q": "इंडिया गेट कहाँ है?",
-              "a": "नई दिल्ली"
+              "q": "What is written on our national emblem?",
+              "a": "Satyameva Jayate is written on our national emblem."
             },
             {
-              "q": "गेटवे ऑफ इंडिया कहाँ है?",
-              "a": "मुंबई"
+              "q": "What is our national anthem?",
+              "a": "Our national anthem is Jana Gana Mana."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (2)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "हवा महल कहाँ है?",
-              "a": "जयपुर"
+              "q": "Who wrote Jana Gana Mana?",
+              "a": "Rabindranath Tagore wrote Jana Gana Mana."
             },
             {
-              "q": "स्वर्ण मंदिर कहाँ है?",
-              "a": "अमृतसर"
+              "q": "What is our national song?",
+              "a": "Our national song is Vande Mataram."
             },
             {
-              "q": "चारमीनार कहाँ है?",
-              "a": "हैदराबाद"
+              "q": "Who wrote Vande Mataram?",
+              "a": "Bankim Chandra Chatterjee wrote Vande Mataram."
             },
             {
-              "q": "कोणार्क सूर्य मंदिर कहाँ है?",
-              "a": "पुरी (ओडिशा)"
+              "q": "What is our national animal?",
+              "a": "Our national animal is the tiger."
             },
             {
-              "q": "'राष्ट्रपिता / बापू' किसे कहा जाता है?",
-              "a": "महात्मा गांधी"
+              "q": "What is our national bird?",
+              "a": "Our national bird is the peacock."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (3)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (4)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "'चाचा नेहरू' किसे कहा जाता है?",
-              "a": "पं. जवाहरलाल नेहरू"
+              "q": "What is our national flower?",
+              "a": "Our national flower is the lotus."
             },
             {
-              "q": "'लौह पुरुष' किसे कहा जाता है?",
-              "a": "सरदार वल्लभभाई पटेल"
+              "q": "What is our national tree?",
+              "a": "Our national tree is the banyan tree."
             },
             {
-              "q": "'नेताजी' किसे कहा जाता है?",
-              "a": "सुभाष चंद्र बोस"
+              "q": "What is our national fruit?",
+              "a": "Our national fruit is the mango."
             },
             {
-              "q": "'मिसाइल मैन ऑफ इंडिया' किसे कहा जाता है?",
-              "a": "डॉ. ए.पी.जे. अब्दुल कलाम"
+              "q": "What is our national river?",
+              "a": "Our national river is the Ganga."
             },
             {
-              "q": "'संविधान के जनक' किसे कहा जाता है?",
-              "a": "डॉ. भीमराव आंबेडकर"
+              "q": "What is our national water animal?",
+              "a": "Our national water animal is the Ganga river dolphin."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (4)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (5)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "'स्वर कोकिला' किसे कहा जाता है?",
-              "a": "लता मंगेशकर"
+              "q": "What is our money called?",
+              "a": "Our money is called the Indian rupee."
             },
             {
-              "q": "हवा महल किस राज्य में है?",
-              "a": "राजस्थान"
+              "q": "When do we celebrate Independence Day?",
+              "a": "We celebrate Independence Day on the 15th of August."
             },
             {
-              "q": "स्वर्ण मंदिर किस राज्य में है?",
-              "a": "पंजाब"
+              "q": "In which year did India become free?",
+              "a": "India became free in 1947."
             },
             {
-              "q": "चारमीनार किस राज्य में है?",
-              "a": "तेलंगाना"
+              "q": "When do we celebrate Republic Day?",
+              "a": "We celebrate Republic Day on the 26th of January."
             },
             {
-              "q": "ताजमहल आगरा (उत्तर प्रदेश) में है।",
-              "a": "सही"
+              "q": "In which year did our Constitution start?",
+              "a": "Our Constitution started in 1950."
             }
           ]
         },
         {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "स्थल और शहर",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (6)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
             {
-              "q": "ताजमहल",
-              "a": "आगरा"
+              "q": "When do we celebrate Gandhi Jayanti?",
+              "a": "We celebrate Gandhi Jayanti on the 2nd of October."
             },
             {
-              "q": "हवा महल",
-              "a": "जयपुर"
+              "q": "Who was the first President of India?",
+              "a": "Doctor Rajendra Prasad was the first President of India."
             },
             {
-              "q": "स्वर्ण मंदिर",
-              "a": "अमृतसर"
+              "q": "Who was the first Prime Minister of India?",
+              "a": "Pandit Jawaharlal Nehru was the first Prime Minister of India."
             },
             {
-              "q": "चारमीनार",
-              "a": "हैदराबाद"
+              "q": "Which is the biggest state of India by size?",
+              "a": "Rajasthan is the biggest state of India by size."
+            },
+            {
+              "q": "Which is the smallest state of India by size?",
+              "a": "Goa is the smallest state of India by size."
             }
           ]
         },
         {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "उपनाम मिलाओ",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (7)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
             {
-              "q": "बापू",
-              "a": "महात्मा गांधी"
-            },
-            {
-              "q": "चाचा नेहरू",
-              "a": "जवाहरलाल नेहरू"
-            },
-            {
-              "q": "लौह पुरुष",
-              "a": "सरदार पटेल"
-            },
-            {
-              "q": "नेताजी",
-              "a": "सुभाष चंद्र बोस"
+              "q": "Which state has the most people?",
+              "a": "Uttar Pradesh has the most people."
             }
-          ]
-        },
-        {
-          "type": "build",
-          "emoji": "🧱",
-          "title": "वाक्य बनाओ",
-          "text": "शब्दों को सही क्रम में टैप करो।",
-          "words": [
-            "ताजमहल",
-            "आगरा",
-            "में",
-            "है।"
           ]
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🌏",
+            "text": "India is in the continent of Asia."
+          },
+          {
+            "emoji": "🏛️",
+            "text": "The capital of India is New Delhi."
+          },
+          {
+            "emoji": "🗺️",
+            "text": "India has 28 states and 8 union territories."
+          },
+          {
+            "emoji": "🇮🇳",
+            "text": "Our national flag is called the Tiranga."
+          },
+          {
+            "emoji": "🟧⬜🟩",
+            "text": "The Tiranga has three colours: saffron on top, white in the middle and green at the bottom."
+          },
+          {
+            "emoji": "☸️",
+            "text": "The Ashoka Chakra is in the middle of our flag. It has 24 spokes."
+          },
+          {
+            "emoji": "🦁",
+            "text": "Our national emblem is the Ashoka Pillar. It comes from Sarnath."
+          },
+          {
+            "emoji": "📜",
+            "text": "The words Satyameva Jayate are written on our national emblem."
+          },
+          {
+            "emoji": "🎵",
+            "text": "Our national anthem is Jana Gana Mana. Rabindranath Tagore wrote it."
+          },
+          {
+            "emoji": "🎵",
+            "text": "Our national song is Vande Mataram. Bankim Chandra Chatterjee wrote it."
+          },
+          {
+            "emoji": "🐯",
+            "text": "Our national animal is the tiger."
+          },
+          {
+            "emoji": "🦚",
+            "text": "Our national bird is the peacock."
+          },
+          {
+            "emoji": "🪷",
+            "text": "Our national flower is the lotus."
+          },
+          {
+            "emoji": "🌳",
+            "text": "Our national tree is the banyan tree."
+          },
+          {
+            "emoji": "🥭",
+            "text": "Our national fruit is the mango."
+          },
+          {
+            "emoji": "🌊",
+            "text": "Our national river is the Ganga."
+          },
+          {
+            "emoji": "🐬",
+            "text": "Our national water animal is the Ganga river dolphin."
+          },
+          {
+            "emoji": "💰",
+            "text": "Our money is called the Indian rupee."
+          },
+          {
+            "emoji": "🇮🇳",
+            "text": "We celebrate Independence Day on the 15th of August. India became free in 1947."
+          },
+          {
+            "emoji": "🇮🇳",
+            "text": "We celebrate Republic Day on the 26th of January. Our Constitution started on this day in 1950."
+          },
+          {
+            "emoji": "🙏",
+            "text": "We celebrate Gandhi Jayanti on the 2nd of October. It is Mahatma Gandhi's birthday."
+          },
+          {
+            "emoji": "👨",
+            "text": "Doctor Rajendra Prasad was the first President of India."
+          },
+          {
+            "emoji": "👨",
+            "text": "Pandit Jawaharlal Nehru was the first Prime Minister of India."
+          },
+          {
+            "emoji": "🏜️",
+            "text": "Rajasthan is the biggest state of India by size."
+          },
+          {
+            "emoji": "🏖️",
+            "text": "Goa is the smallest state of India by size."
+          },
+          {
+            "emoji": "👨‍👩‍👧‍👦",
+            "text": "Uttar Pradesh has the most people of all the states."
+          }
+        ],
+        "qa": [
+          {
+            "q": "In which continent is India?",
+            "a": "India is in the continent of Asia."
+          },
+          {
+            "q": "What is the capital of India?",
+            "a": "The capital of India is New Delhi."
+          },
+          {
+            "q": "How many states does India have?",
+            "a": "India has 28 states."
+          },
+          {
+            "q": "How many union territories does India have?",
+            "a": "India has 8 union territories."
+          },
+          {
+            "q": "What is our national flag called?",
+            "a": "Our national flag is called the Tiranga."
+          },
+          {
+            "q": "What are the colours of our flag?",
+            "a": "Our flag is saffron, white and green."
+          },
+          {
+            "q": "How many spokes does the Ashoka Chakra have?",
+            "a": "The Ashoka Chakra has 24 spokes."
+          },
+          {
+            "q": "What is our national emblem?",
+            "a": "Our national emblem is the Ashoka Pillar."
+          },
+          {
+            "q": "What is written on our national emblem?",
+            "a": "Satyameva Jayate is written on our national emblem."
+          },
+          {
+            "q": "What is our national anthem?",
+            "a": "Our national anthem is Jana Gana Mana."
+          },
+          {
+            "q": "Who wrote Jana Gana Mana?",
+            "a": "Rabindranath Tagore wrote Jana Gana Mana."
+          },
+          {
+            "q": "What is our national song?",
+            "a": "Our national song is Vande Mataram."
+          },
+          {
+            "q": "Who wrote Vande Mataram?",
+            "a": "Bankim Chandra Chatterjee wrote Vande Mataram."
+          },
+          {
+            "q": "What is our national animal?",
+            "a": "Our national animal is the tiger."
+          },
+          {
+            "q": "What is our national bird?",
+            "a": "Our national bird is the peacock."
+          },
+          {
+            "q": "What is our national flower?",
+            "a": "Our national flower is the lotus."
+          },
+          {
+            "q": "What is our national tree?",
+            "a": "Our national tree is the banyan tree."
+          },
+          {
+            "q": "What is our national fruit?",
+            "a": "Our national fruit is the mango."
+          },
+          {
+            "q": "What is our national river?",
+            "a": "Our national river is the Ganga."
+          },
+          {
+            "q": "What is our national water animal?",
+            "a": "Our national water animal is the Ganga river dolphin."
+          },
+          {
+            "q": "What is our money called?",
+            "a": "Our money is called the Indian rupee."
+          },
+          {
+            "q": "When do we celebrate Independence Day?",
+            "a": "We celebrate Independence Day on the 15th of August."
+          },
+          {
+            "q": "In which year did India become free?",
+            "a": "India became free in 1947."
+          },
+          {
+            "q": "When do we celebrate Republic Day?",
+            "a": "We celebrate Republic Day on the 26th of January."
+          },
+          {
+            "q": "In which year did our Constitution start?",
+            "a": "Our Constitution started in 1950."
+          },
+          {
+            "q": "When do we celebrate Gandhi Jayanti?",
+            "a": "We celebrate Gandhi Jayanti on the 2nd of October."
+          },
+          {
+            "q": "Who was the first President of India?",
+            "a": "Doctor Rajendra Prasad was the first President of India."
+          },
+          {
+            "q": "Who was the first Prime Minister of India?",
+            "a": "Pandit Jawaharlal Nehru was the first Prime Minister of India."
+          },
+          {
+            "q": "Which is the biggest state of India by size?",
+            "a": "Rajasthan is the biggest state of India by size."
+          },
+          {
+            "q": "Which is the smallest state of India by size?",
+            "a": "Goa is the smallest state of India by size."
+          },
+          {
+            "q": "Which state has the most people?",
+            "a": "Uttar Pradesh has the most people."
+          }
+        ]
+      }
     },
-    "khel-aur-computer": {
+    "states-and-capitals": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🗺️",
+          "title": "States and Their Capitals",
+          "text": "India has 28 states. Every state has a capital city."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Andhra Pradesh is Amaravati."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Arunachal Pradesh is Itanagar."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Assam is Dispur."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Bihar is Patna."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Chhattisgarh is Raipur."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Goa is Panaji."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Gujarat is Gandhinagar."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Haryana is Chandigarh."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Himachal Pradesh is Shimla."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Jharkhand is Ranchi."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Karnataka is Bengaluru."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Kerala is Thiruvananthapuram."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Madhya Pradesh is Bhopal."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Maharashtra is Mumbai."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Manipur is Imphal."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Meghalaya is Shillong."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Mizoram is Aizawl."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Nagaland is Kohima."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Odisha is Bhubaneswar."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Punjab is Chandigarh."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Rajasthan is Jaipur."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Sikkim is Gangtok."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Tamil Nadu is Chennai."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Telangana is Hyderabad."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Tripura is Agartala."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Uttar Pradesh is Lucknow."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of Uttarakhand is Dehradun."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "States and Their Capitals",
+          "text": "The capital of West Bengal is Kolkata."
+        },
+        {
+          "type": "info",
+          "emoji": "🤝",
+          "title": "States and Their Capitals",
+          "text": "Punjab and Haryana both have the same capital, Chandigarh."
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What is the capital of Andhra Pradesh?",
+              "a": "The capital of Andhra Pradesh is Amaravati."
+            },
+            {
+              "q": "What is the capital of Arunachal Pradesh?",
+              "a": "The capital of Arunachal Pradesh is Itanagar."
+            },
+            {
+              "q": "What is the capital of Assam?",
+              "a": "The capital of Assam is Dispur."
+            },
+            {
+              "q": "What is the capital of Bihar?",
+              "a": "The capital of Bihar is Patna."
+            },
+            {
+              "q": "What is the capital of Chhattisgarh?",
+              "a": "The capital of Chhattisgarh is Raipur."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What is the capital of Goa?",
+              "a": "The capital of Goa is Panaji."
+            },
+            {
+              "q": "What is the capital of Gujarat?",
+              "a": "The capital of Gujarat is Gandhinagar."
+            },
+            {
+              "q": "What is the capital of Haryana?",
+              "a": "The capital of Haryana is Chandigarh."
+            },
+            {
+              "q": "What is the capital of Himachal Pradesh?",
+              "a": "The capital of Himachal Pradesh is Shimla."
+            },
+            {
+              "q": "What is the capital of Jharkhand?",
+              "a": "The capital of Jharkhand is Ranchi."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What is the capital of Karnataka?",
+              "a": "The capital of Karnataka is Bengaluru."
+            },
+            {
+              "q": "What is the capital of Kerala?",
+              "a": "The capital of Kerala is Thiruvananthapuram."
+            },
+            {
+              "q": "What is the capital of Madhya Pradesh?",
+              "a": "The capital of Madhya Pradesh is Bhopal."
+            },
+            {
+              "q": "What is the capital of Maharashtra?",
+              "a": "The capital of Maharashtra is Mumbai."
+            },
+            {
+              "q": "What is the capital of Manipur?",
+              "a": "The capital of Manipur is Imphal."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (4)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What is the capital of Meghalaya?",
+              "a": "The capital of Meghalaya is Shillong."
+            },
+            {
+              "q": "What is the capital of Mizoram?",
+              "a": "The capital of Mizoram is Aizawl."
+            },
+            {
+              "q": "What is the capital of Nagaland?",
+              "a": "The capital of Nagaland is Kohima."
+            },
+            {
+              "q": "What is the capital of Odisha?",
+              "a": "The capital of Odisha is Bhubaneswar."
+            },
+            {
+              "q": "What is the capital of Punjab?",
+              "a": "The capital of Punjab is Chandigarh."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (5)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What is the capital of Rajasthan?",
+              "a": "The capital of Rajasthan is Jaipur."
+            },
+            {
+              "q": "What is the capital of Sikkim?",
+              "a": "The capital of Sikkim is Gangtok."
+            },
+            {
+              "q": "What is the capital of Tamil Nadu?",
+              "a": "The capital of Tamil Nadu is Chennai."
+            },
+            {
+              "q": "What is the capital of Telangana?",
+              "a": "The capital of Telangana is Hyderabad."
+            },
+            {
+              "q": "What is the capital of Tripura?",
+              "a": "The capital of Tripura is Agartala."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (6)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What is the capital of Uttar Pradesh?",
+              "a": "The capital of Uttar Pradesh is Lucknow."
+            },
+            {
+              "q": "What is the capital of Uttarakhand?",
+              "a": "The capital of Uttarakhand is Dehradun."
+            },
+            {
+              "q": "What is the capital of West Bengal?",
+              "a": "The capital of West Bengal is Kolkata."
+            },
+            {
+              "q": "Which two states have Chandigarh as their capital?",
+              "a": "Punjab and Haryana have Chandigarh as their capital."
+            },
+            {
+              "q": "Jaipur is the capital of which state?",
+              "a": "Jaipur is the capital of Rajasthan."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (7)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Lucknow is the capital of which state?",
+              "a": "Lucknow is the capital of Uttar Pradesh."
+            }
+          ]
+        }
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🗺️",
+            "text": "India has 28 states. Every state has a capital city."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Andhra Pradesh is Amaravati."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Arunachal Pradesh is Itanagar."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Assam is Dispur."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Bihar is Patna."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Chhattisgarh is Raipur."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Goa is Panaji."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Gujarat is Gandhinagar."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Haryana is Chandigarh."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Himachal Pradesh is Shimla."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Jharkhand is Ranchi."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Karnataka is Bengaluru."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Kerala is Thiruvananthapuram."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Madhya Pradesh is Bhopal."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Maharashtra is Mumbai."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Manipur is Imphal."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Meghalaya is Shillong."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Mizoram is Aizawl."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Nagaland is Kohima."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Odisha is Bhubaneswar."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Punjab is Chandigarh."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Rajasthan is Jaipur."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Sikkim is Gangtok."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Tamil Nadu is Chennai."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Telangana is Hyderabad."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Tripura is Agartala."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Uttar Pradesh is Lucknow."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of Uttarakhand is Dehradun."
+          },
+          {
+            "emoji": "📍",
+            "text": "The capital of West Bengal is Kolkata."
+          },
+          {
+            "emoji": "🤝",
+            "text": "Punjab and Haryana both have the same capital, Chandigarh."
+          }
+        ],
+        "qa": [
+          {
+            "q": "What is the capital of Andhra Pradesh?",
+            "a": "The capital of Andhra Pradesh is Amaravati."
+          },
+          {
+            "q": "What is the capital of Arunachal Pradesh?",
+            "a": "The capital of Arunachal Pradesh is Itanagar."
+          },
+          {
+            "q": "What is the capital of Assam?",
+            "a": "The capital of Assam is Dispur."
+          },
+          {
+            "q": "What is the capital of Bihar?",
+            "a": "The capital of Bihar is Patna."
+          },
+          {
+            "q": "What is the capital of Chhattisgarh?",
+            "a": "The capital of Chhattisgarh is Raipur."
+          },
+          {
+            "q": "What is the capital of Goa?",
+            "a": "The capital of Goa is Panaji."
+          },
+          {
+            "q": "What is the capital of Gujarat?",
+            "a": "The capital of Gujarat is Gandhinagar."
+          },
+          {
+            "q": "What is the capital of Haryana?",
+            "a": "The capital of Haryana is Chandigarh."
+          },
+          {
+            "q": "What is the capital of Himachal Pradesh?",
+            "a": "The capital of Himachal Pradesh is Shimla."
+          },
+          {
+            "q": "What is the capital of Jharkhand?",
+            "a": "The capital of Jharkhand is Ranchi."
+          },
+          {
+            "q": "What is the capital of Karnataka?",
+            "a": "The capital of Karnataka is Bengaluru."
+          },
+          {
+            "q": "What is the capital of Kerala?",
+            "a": "The capital of Kerala is Thiruvananthapuram."
+          },
+          {
+            "q": "What is the capital of Madhya Pradesh?",
+            "a": "The capital of Madhya Pradesh is Bhopal."
+          },
+          {
+            "q": "What is the capital of Maharashtra?",
+            "a": "The capital of Maharashtra is Mumbai."
+          },
+          {
+            "q": "What is the capital of Manipur?",
+            "a": "The capital of Manipur is Imphal."
+          },
+          {
+            "q": "What is the capital of Meghalaya?",
+            "a": "The capital of Meghalaya is Shillong."
+          },
+          {
+            "q": "What is the capital of Mizoram?",
+            "a": "The capital of Mizoram is Aizawl."
+          },
+          {
+            "q": "What is the capital of Nagaland?",
+            "a": "The capital of Nagaland is Kohima."
+          },
+          {
+            "q": "What is the capital of Odisha?",
+            "a": "The capital of Odisha is Bhubaneswar."
+          },
+          {
+            "q": "What is the capital of Punjab?",
+            "a": "The capital of Punjab is Chandigarh."
+          },
+          {
+            "q": "What is the capital of Rajasthan?",
+            "a": "The capital of Rajasthan is Jaipur."
+          },
+          {
+            "q": "What is the capital of Sikkim?",
+            "a": "The capital of Sikkim is Gangtok."
+          },
+          {
+            "q": "What is the capital of Tamil Nadu?",
+            "a": "The capital of Tamil Nadu is Chennai."
+          },
+          {
+            "q": "What is the capital of Telangana?",
+            "a": "The capital of Telangana is Hyderabad."
+          },
+          {
+            "q": "What is the capital of Tripura?",
+            "a": "The capital of Tripura is Agartala."
+          },
+          {
+            "q": "What is the capital of Uttar Pradesh?",
+            "a": "The capital of Uttar Pradesh is Lucknow."
+          },
+          {
+            "q": "What is the capital of Uttarakhand?",
+            "a": "The capital of Uttarakhand is Dehradun."
+          },
+          {
+            "q": "What is the capital of West Bengal?",
+            "a": "The capital of West Bengal is Kolkata."
+          },
+          {
+            "q": "Which two states have Chandigarh as their capital?",
+            "a": "Punjab and Haryana have Chandigarh as their capital."
+          },
+          {
+            "q": "Jaipur is the capital of which state?",
+            "a": "Jaipur is the capital of Rajasthan."
+          },
+          {
+            "q": "Lucknow is the capital of which state?",
+            "a": "Lucknow is the capital of Uttar Pradesh."
+          }
+        ]
+      }
+    },
+    "body-plants-animals": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🦴",
+          "title": "Our Body, Plants and Animals",
+          "text": "A grown-up person has 206 bones."
+        },
+        {
+          "type": "info",
+          "emoji": "🦷",
+          "title": "Our Body, Plants and Animals",
+          "text": "A grown-up person has 32 teeth."
+        },
+        {
+          "type": "info",
+          "emoji": "🖐️",
+          "title": "Our Body, Plants and Animals",
+          "text": "We have five sense organs: eyes, ears, nose, tongue and skin."
+        },
+        {
+          "type": "info",
+          "emoji": "👀",
+          "title": "Our Body, Plants and Animals",
+          "text": "We see with our eyes, hear with our ears, smell with our nose, taste with our tongue and feel with our skin."
+        },
+        {
+          "type": "info",
+          "emoji": "❤️",
+          "title": "Our Body, Plants and Animals",
+          "text": "Our heart beats about 72 times in one minute."
+        },
+        {
+          "type": "info",
+          "emoji": "🦵",
+          "title": "Our Body, Plants and Animals",
+          "text": "The thigh bone is the biggest bone in our body. It is called the femur."
+        },
+        {
+          "type": "info",
+          "emoji": "🩸",
+          "title": "Our Body, Plants and Animals",
+          "text": "Our blood is red because of haemoglobin."
+        },
+        {
+          "type": "info",
+          "emoji": "🌱",
+          "title": "Our Body, Plants and Animals",
+          "text": "Green plants make their own food in sunlight. This is called photosynthesis."
+        },
+        {
+          "type": "info",
+          "emoji": "💨",
+          "title": "Our Body, Plants and Animals",
+          "text": "Plants give us oxygen and take in carbon dioxide."
+        },
+        {
+          "type": "info",
+          "emoji": "🐋",
+          "title": "Our Body, Plants and Animals",
+          "text": "The blue whale is the biggest animal in the world."
+        },
+        {
+          "type": "info",
+          "emoji": "🐆",
+          "title": "Our Body, Plants and Animals",
+          "text": "The cheetah is the fastest animal on land."
+        },
+        {
+          "type": "info",
+          "emoji": "🦤",
+          "title": "Our Body, Plants and Animals",
+          "text": "The ostrich is the biggest bird in the world."
+        },
+        {
+          "type": "info",
+          "emoji": "🐦",
+          "title": "Our Body, Plants and Animals",
+          "text": "The hummingbird is the smallest bird in the world."
+        },
+        {
+          "type": "info",
+          "emoji": "🐪",
+          "title": "Our Body, Plants and Animals",
+          "text": "The camel is called the ship of the desert."
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "How many bones does a grown-up person have?",
+              "a": "A grown-up person has 206 bones."
+            },
+            {
+              "q": "How many teeth does a grown-up person have?",
+              "a": "A grown-up person has 32 teeth."
+            },
+            {
+              "q": "How many sense organs do we have?",
+              "a": "We have five sense organs."
+            },
+            {
+              "q": "Which sense organ do we see with?",
+              "a": "We see with our eyes."
+            },
+            {
+              "q": "Which sense organ do we hear with?",
+              "a": "We hear with our ears."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "How many times does our heart beat in one minute?",
+              "a": "Our heart beats about 72 times in one minute."
+            },
+            {
+              "q": "Which is the biggest bone in our body?",
+              "a": "The thigh bone is the biggest bone in our body."
+            },
+            {
+              "q": "Why is our blood red?",
+              "a": "Our blood is red because of haemoglobin."
+            },
+            {
+              "q": "How do plants make their food?",
+              "a": "Plants make their food in sunlight."
+            },
+            {
+              "q": "Which gas do plants give us?",
+              "a": "Plants give us oxygen."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which gas do plants take in?",
+              "a": "Plants take in carbon dioxide."
+            },
+            {
+              "q": "Which is the biggest animal in the world?",
+              "a": "The blue whale is the biggest animal in the world."
+            },
+            {
+              "q": "Which is the fastest animal on land?",
+              "a": "The cheetah is the fastest animal on land."
+            },
+            {
+              "q": "Which is the biggest bird in the world?",
+              "a": "The ostrich is the biggest bird in the world."
+            },
+            {
+              "q": "Which is the smallest bird in the world?",
+              "a": "The hummingbird is the smallest bird in the world."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (4)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which animal is called the ship of the desert?",
+              "a": "The camel is called the ship of the desert."
+            }
+          ]
+        }
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🦴",
+            "text": "A grown-up person has 206 bones."
+          },
+          {
+            "emoji": "🦷",
+            "text": "A grown-up person has 32 teeth."
+          },
+          {
+            "emoji": "🖐️",
+            "text": "We have five sense organs: eyes, ears, nose, tongue and skin."
+          },
+          {
+            "emoji": "👀",
+            "text": "We see with our eyes, hear with our ears, smell with our nose, taste with our tongue and feel with our skin."
+          },
+          {
+            "emoji": "❤️",
+            "text": "Our heart beats about 72 times in one minute."
+          },
+          {
+            "emoji": "🦵",
+            "text": "The thigh bone is the biggest bone in our body. It is called the femur."
+          },
+          {
+            "emoji": "🩸",
+            "text": "Our blood is red because of haemoglobin."
+          },
+          {
+            "emoji": "🌱",
+            "text": "Green plants make their own food in sunlight. This is called photosynthesis."
+          },
+          {
+            "emoji": "💨",
+            "text": "Plants give us oxygen and take in carbon dioxide."
+          },
+          {
+            "emoji": "🐋",
+            "text": "The blue whale is the biggest animal in the world."
+          },
+          {
+            "emoji": "🐆",
+            "text": "The cheetah is the fastest animal on land."
+          },
+          {
+            "emoji": "🦤",
+            "text": "The ostrich is the biggest bird in the world."
+          },
+          {
+            "emoji": "🐦",
+            "text": "The hummingbird is the smallest bird in the world."
+          },
+          {
+            "emoji": "🐪",
+            "text": "The camel is called the ship of the desert."
+          }
+        ],
+        "qa": [
+          {
+            "q": "How many bones does a grown-up person have?",
+            "a": "A grown-up person has 206 bones."
+          },
+          {
+            "q": "How many teeth does a grown-up person have?",
+            "a": "A grown-up person has 32 teeth."
+          },
+          {
+            "q": "How many sense organs do we have?",
+            "a": "We have five sense organs."
+          },
+          {
+            "q": "Which sense organ do we see with?",
+            "a": "We see with our eyes."
+          },
+          {
+            "q": "Which sense organ do we hear with?",
+            "a": "We hear with our ears."
+          },
+          {
+            "q": "How many times does our heart beat in one minute?",
+            "a": "Our heart beats about 72 times in one minute."
+          },
+          {
+            "q": "Which is the biggest bone in our body?",
+            "a": "The thigh bone is the biggest bone in our body."
+          },
+          {
+            "q": "Why is our blood red?",
+            "a": "Our blood is red because of haemoglobin."
+          },
+          {
+            "q": "How do plants make their food?",
+            "a": "Plants make their food in sunlight."
+          },
+          {
+            "q": "Which gas do plants give us?",
+            "a": "Plants give us oxygen."
+          },
+          {
+            "q": "Which gas do plants take in?",
+            "a": "Plants take in carbon dioxide."
+          },
+          {
+            "q": "Which is the biggest animal in the world?",
+            "a": "The blue whale is the biggest animal in the world."
+          },
+          {
+            "q": "Which is the fastest animal on land?",
+            "a": "The cheetah is the fastest animal on land."
+          },
+          {
+            "q": "Which is the biggest bird in the world?",
+            "a": "The ostrich is the biggest bird in the world."
+          },
+          {
+            "q": "Which is the smallest bird in the world?",
+            "a": "The hummingbird is the smallest bird in the world."
+          },
+          {
+            "q": "Which animal is called the ship of the desert?",
+            "a": "The camel is called the ship of the desert."
+          }
+        ]
+      }
+    },
+    "solar-system-earth": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "☀️",
+          "title": "The Solar System and Our Earth",
+          "text": "The Sun and the planets that go around it are called the solar system."
+        },
+        {
+          "type": "info",
+          "emoji": "🪐",
+          "title": "The Solar System and Our Earth",
+          "text": "There are eight planets in our solar system."
+        },
+        {
+          "type": "info",
+          "emoji": "🪐",
+          "title": "The Solar System and Our Earth",
+          "text": "The eight planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+        },
+        {
+          "type": "info",
+          "emoji": "⚫",
+          "title": "The Solar System and Our Earth",
+          "text": "Mercury is the closest planet to the Sun. Mercury is also the smallest planet."
+        },
+        {
+          "type": "info",
+          "emoji": "🟠",
+          "title": "The Solar System and Our Earth",
+          "text": "Jupiter is the biggest planet."
+        },
+        {
+          "type": "info",
+          "emoji": "🟡",
+          "title": "The Solar System and Our Earth",
+          "text": "Venus is the hottest and brightest planet. It is also called the morning star."
+        },
+        {
+          "type": "info",
+          "emoji": "🔴",
+          "title": "The Solar System and Our Earth",
+          "text": "Mars is called the red planet."
+        },
+        {
+          "type": "info",
+          "emoji": "🌍",
+          "title": "The Solar System and Our Earth",
+          "text": "Earth is called the blue planet, because it has lots of water."
+        },
+        {
+          "type": "info",
+          "emoji": "🌍",
+          "title": "The Solar System and Our Earth",
+          "text": "We live on the planet Earth."
+        },
+        {
+          "type": "info",
+          "emoji": "🌕",
+          "title": "The Solar System and Our Earth",
+          "text": "The Moon goes around the Earth. The Moon is the Earth's satellite."
+        },
+        {
+          "type": "info",
+          "emoji": "🌏",
+          "title": "The Solar System and Our Earth",
+          "text": "There are seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+        },
+        {
+          "type": "info",
+          "emoji": "🌊",
+          "title": "The Solar System and Our Earth",
+          "text": "There are five oceans: the Pacific, the Atlantic, the Indian, the Southern and the Arctic Ocean."
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What do we call the Sun and its planets?",
+              "a": "The Sun and its planets are called the solar system."
+            },
+            {
+              "q": "How many planets are there in our solar system?",
+              "a": "There are eight planets in our solar system."
+            },
+            {
+              "q": "Which planet is closest to the Sun?",
+              "a": "Mercury is the closest planet to the Sun."
+            },
+            {
+              "q": "Which is the biggest planet?",
+              "a": "Jupiter is the biggest planet."
+            },
+            {
+              "q": "Which is the smallest planet?",
+              "a": "Mercury is the smallest planet."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which is the hottest and brightest planet?",
+              "a": "Venus is the hottest and brightest planet."
+            },
+            {
+              "q": "Which planet is called the morning star?",
+              "a": "Venus is called the morning star."
+            },
+            {
+              "q": "Which planet is called the red planet?",
+              "a": "Mars is called the red planet."
+            },
+            {
+              "q": "Which planet is called the blue planet?",
+              "a": "Earth is called the blue planet."
+            },
+            {
+              "q": "Why is Earth called the blue planet?",
+              "a": "Earth is called the blue planet because it has lots of water."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "What is the Earth's satellite?",
+              "a": "The Moon is the Earth's satellite."
+            },
+            {
+              "q": "How many continents are there?",
+              "a": "There are seven continents."
+            },
+            {
+              "q": "How many oceans are there?",
+              "a": "There are five oceans."
+            },
+            {
+              "q": "Which continent do we live in?",
+              "a": "We live in the continent of Asia."
+            },
+            {
+              "q": "Which planet do we live on?",
+              "a": "We live on the planet Earth."
+            }
+          ]
+        }
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "☀️",
+            "text": "The Sun and the planets that go around it are called the solar system."
+          },
+          {
+            "emoji": "🪐",
+            "text": "There are eight planets in our solar system."
+          },
+          {
+            "emoji": "🪐",
+            "text": "The eight planets are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+          },
+          {
+            "emoji": "⚫",
+            "text": "Mercury is the closest planet to the Sun. Mercury is also the smallest planet."
+          },
+          {
+            "emoji": "🟠",
+            "text": "Jupiter is the biggest planet."
+          },
+          {
+            "emoji": "🟡",
+            "text": "Venus is the hottest and brightest planet. It is also called the morning star."
+          },
+          {
+            "emoji": "🔴",
+            "text": "Mars is called the red planet."
+          },
+          {
+            "emoji": "🌍",
+            "text": "Earth is called the blue planet, because it has lots of water."
+          },
+          {
+            "emoji": "🌍",
+            "text": "We live on the planet Earth."
+          },
+          {
+            "emoji": "🌕",
+            "text": "The Moon goes around the Earth. The Moon is the Earth's satellite."
+          },
+          {
+            "emoji": "🌏",
+            "text": "There are seven continents: Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+          },
+          {
+            "emoji": "🌊",
+            "text": "There are five oceans: the Pacific, the Atlantic, the Indian, the Southern and the Arctic Ocean."
+          }
+        ],
+        "qa": [
+          {
+            "q": "What do we call the Sun and its planets?",
+            "a": "The Sun and its planets are called the solar system."
+          },
+          {
+            "q": "How many planets are there in our solar system?",
+            "a": "There are eight planets in our solar system."
+          },
+          {
+            "q": "Which planet is closest to the Sun?",
+            "a": "Mercury is the closest planet to the Sun."
+          },
+          {
+            "q": "Which is the biggest planet?",
+            "a": "Jupiter is the biggest planet."
+          },
+          {
+            "q": "Which is the smallest planet?",
+            "a": "Mercury is the smallest planet."
+          },
+          {
+            "q": "Which is the hottest and brightest planet?",
+            "a": "Venus is the hottest and brightest planet."
+          },
+          {
+            "q": "Which planet is called the morning star?",
+            "a": "Venus is called the morning star."
+          },
+          {
+            "q": "Which planet is called the red planet?",
+            "a": "Mars is called the red planet."
+          },
+          {
+            "q": "Which planet is called the blue planet?",
+            "a": "Earth is called the blue planet."
+          },
+          {
+            "q": "Why is Earth called the blue planet?",
+            "a": "Earth is called the blue planet because it has lots of water."
+          },
+          {
+            "q": "What is the Earth's satellite?",
+            "a": "The Moon is the Earth's satellite."
+          },
+          {
+            "q": "How many continents are there?",
+            "a": "There are seven continents."
+          },
+          {
+            "q": "How many oceans are there?",
+            "a": "There are five oceans."
+          },
+          {
+            "q": "Which continent do we live in?",
+            "a": "We live in the continent of Asia."
+          },
+          {
+            "q": "Which planet do we live on?",
+            "a": "We live on the planet Earth."
+          }
+        ]
+      }
+    },
+    "famous-places-and-people": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🕌",
+          "title": "Famous Places and Great People",
+          "text": "India has many famous old buildings and places."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Taj Mahal is in Agra, in Uttar Pradesh."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Red Fort is in Delhi."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Qutub Minar is in Delhi."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "India Gate is in New Delhi."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Gateway of India is in Mumbai, in Maharashtra."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Hawa Mahal is in Jaipur, in Rajasthan."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Golden Temple is in Amritsar, in Punjab."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Charminar is in Hyderabad, in Telangana."
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "Famous Places and Great People",
+          "text": "The Konark Sun Temple is in Puri, in Odisha."
+        },
+        {
+          "type": "info",
+          "emoji": "🙏",
+          "title": "Famous Places and Great People",
+          "text": "We call our great leaders by special names."
+        },
+        {
+          "type": "info",
+          "emoji": "⭐",
+          "title": "Famous Places and Great People",
+          "text": "Mahatma Gandhi is called the Father of the Nation, or Bapu."
+        },
+        {
+          "type": "info",
+          "emoji": "⭐",
+          "title": "Famous Places and Great People",
+          "text": "Pandit Jawaharlal Nehru is called Chacha Nehru."
+        },
+        {
+          "type": "info",
+          "emoji": "⭐",
+          "title": "Famous Places and Great People",
+          "text": "Sardar Vallabhbhai Patel is called the Iron Man of India."
+        },
+        {
+          "type": "info",
+          "emoji": "⭐",
+          "title": "Famous Places and Great People",
+          "text": "Subhas Chandra Bose is called Netaji."
+        },
+        {
+          "type": "info",
+          "emoji": "⭐",
+          "title": "Famous Places and Great People",
+          "text": "Doctor A P J Abdul Kalam is called the Missile Man of India."
+        },
+        {
+          "type": "info",
+          "emoji": "⭐",
+          "title": "Famous Places and Great People",
+          "text": "Doctor B R Ambedkar is called the Father of our Constitution."
+        },
+        {
+          "type": "info",
+          "emoji": "⭐",
+          "title": "Famous Places and Great People",
+          "text": "Lata Mangeshkar is called the Nightingale of India."
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Where is the Taj Mahal?",
+              "a": "The Taj Mahal is in Agra, in Uttar Pradesh."
+            },
+            {
+              "q": "Where is the Red Fort?",
+              "a": "The Red Fort is in Delhi."
+            },
+            {
+              "q": "Where is the Qutub Minar?",
+              "a": "The Qutub Minar is in Delhi."
+            },
+            {
+              "q": "Where is India Gate?",
+              "a": "India Gate is in New Delhi."
+            },
+            {
+              "q": "Where is the Gateway of India?",
+              "a": "The Gateway of India is in Mumbai, in Maharashtra."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Where is the Hawa Mahal?",
+              "a": "The Hawa Mahal is in Jaipur, in Rajasthan."
+            },
+            {
+              "q": "Where is the Golden Temple?",
+              "a": "The Golden Temple is in Amritsar, in Punjab."
+            },
+            {
+              "q": "Where is the Charminar?",
+              "a": "The Charminar is in Hyderabad, in Telangana."
+            },
+            {
+              "q": "Where is the Konark Sun Temple?",
+              "a": "The Konark Sun Temple is in Puri, in Odisha."
+            },
+            {
+              "q": "Who is called the Father of the Nation, or Bapu?",
+              "a": "Mahatma Gandhi is called the Father of the Nation, or Bapu."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who is called Chacha Nehru?",
+              "a": "Pandit Jawaharlal Nehru is called Chacha Nehru."
+            },
+            {
+              "q": "Who is called the Iron Man of India?",
+              "a": "Sardar Vallabhbhai Patel is called the Iron Man of India."
+            },
+            {
+              "q": "Who is called Netaji?",
+              "a": "Subhas Chandra Bose is called Netaji."
+            },
+            {
+              "q": "Who is called the Missile Man of India?",
+              "a": "Doctor A P J Abdul Kalam is called the Missile Man of India."
+            },
+            {
+              "q": "Who is called the Father of our Constitution?",
+              "a": "Doctor B R Ambedkar is called the Father of our Constitution."
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (4)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who is called the Nightingale of India?",
+              "a": "Lata Mangeshkar is called the Nightingale of India."
+            }
+          ]
+        }
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🕌",
+            "text": "India has many famous old buildings and places."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Taj Mahal is in Agra, in Uttar Pradesh."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Red Fort is in Delhi."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Qutub Minar is in Delhi."
+          },
+          {
+            "emoji": "📍",
+            "text": "India Gate is in New Delhi."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Gateway of India is in Mumbai, in Maharashtra."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Hawa Mahal is in Jaipur, in Rajasthan."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Golden Temple is in Amritsar, in Punjab."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Charminar is in Hyderabad, in Telangana."
+          },
+          {
+            "emoji": "📍",
+            "text": "The Konark Sun Temple is in Puri, in Odisha."
+          },
+          {
+            "emoji": "🙏",
+            "text": "We call our great leaders by special names."
+          },
+          {
+            "emoji": "⭐",
+            "text": "Mahatma Gandhi is called the Father of the Nation, or Bapu."
+          },
+          {
+            "emoji": "⭐",
+            "text": "Pandit Jawaharlal Nehru is called Chacha Nehru."
+          },
+          {
+            "emoji": "⭐",
+            "text": "Sardar Vallabhbhai Patel is called the Iron Man of India."
+          },
+          {
+            "emoji": "⭐",
+            "text": "Subhas Chandra Bose is called Netaji."
+          },
+          {
+            "emoji": "⭐",
+            "text": "Doctor A P J Abdul Kalam is called the Missile Man of India."
+          },
+          {
+            "emoji": "⭐",
+            "text": "Doctor B R Ambedkar is called the Father of our Constitution."
+          },
+          {
+            "emoji": "⭐",
+            "text": "Lata Mangeshkar is called the Nightingale of India."
+          }
+        ],
+        "qa": [
+          {
+            "q": "Where is the Taj Mahal?",
+            "a": "The Taj Mahal is in Agra, in Uttar Pradesh."
+          },
+          {
+            "q": "Where is the Red Fort?",
+            "a": "The Red Fort is in Delhi."
+          },
+          {
+            "q": "Where is the Qutub Minar?",
+            "a": "The Qutub Minar is in Delhi."
+          },
+          {
+            "q": "Where is India Gate?",
+            "a": "India Gate is in New Delhi."
+          },
+          {
+            "q": "Where is the Gateway of India?",
+            "a": "The Gateway of India is in Mumbai, in Maharashtra."
+          },
+          {
+            "q": "Where is the Hawa Mahal?",
+            "a": "The Hawa Mahal is in Jaipur, in Rajasthan."
+          },
+          {
+            "q": "Where is the Golden Temple?",
+            "a": "The Golden Temple is in Amritsar, in Punjab."
+          },
+          {
+            "q": "Where is the Charminar?",
+            "a": "The Charminar is in Hyderabad, in Telangana."
+          },
+          {
+            "q": "Where is the Konark Sun Temple?",
+            "a": "The Konark Sun Temple is in Puri, in Odisha."
+          },
+          {
+            "q": "Who is called the Father of the Nation, or Bapu?",
+            "a": "Mahatma Gandhi is called the Father of the Nation, or Bapu."
+          },
+          {
+            "q": "Who is called Chacha Nehru?",
+            "a": "Pandit Jawaharlal Nehru is called Chacha Nehru."
+          },
+          {
+            "q": "Who is called the Iron Man of India?",
+            "a": "Sardar Vallabhbhai Patel is called the Iron Man of India."
+          },
+          {
+            "q": "Who is called Netaji?",
+            "a": "Subhas Chandra Bose is called Netaji."
+          },
+          {
+            "q": "Who is called the Missile Man of India?",
+            "a": "Doctor A P J Abdul Kalam is called the Missile Man of India."
+          },
+          {
+            "q": "Who is called the Father of our Constitution?",
+            "a": "Doctor B R Ambedkar is called the Father of our Constitution."
+          },
+          {
+            "q": "Who is called the Nightingale of India?",
+            "a": "Lata Mangeshkar is called the Nightingale of India."
+          }
+        ]
+      }
+    },
+    "sports-and-computers": {
       "cards": [
         {
           "type": "info",
           "emoji": "🏏",
-          "title": "टीम में खिलाड़ी",
-          "pictures": "🏏🏑⚽🏐🏀",
-          "examples": [
-            {
-              "q": "क्रिकेट",
-              "a": "11"
-            },
-            {
-              "q": "हॉकी",
-              "a": "11"
-            },
-            {
-              "q": "फुटबॉल",
-              "a": "11"
-            },
-            {
-              "q": "खो-खो",
-              "a": "9"
-            },
-            {
-              "q": "कबड्डी",
-              "a": "7"
-            },
-            {
-              "q": "वॉलीबॉल",
-              "a": "6"
-            },
-            {
-              "q": "बास्केटबॉल",
-              "a": "5"
-            },
-            {
-              "q": "शतरंज / बैडमिंटन",
-              "a": "1 या 2"
-            }
-          ]
+          "title": "Sports and Computers",
+          "text": "A cricket team has 11 players."
+        },
+        {
+          "type": "info",
+          "emoji": "🏏",
+          "title": "Sports and Computers",
+          "text": "A hockey team has 11 players."
+        },
+        {
+          "type": "info",
+          "emoji": "🏏",
+          "title": "Sports and Computers",
+          "text": "A football team has 11 players."
+        },
+        {
+          "type": "info",
+          "emoji": "🏏",
+          "title": "Sports and Computers",
+          "text": "A kho-kho team has 9 players."
+        },
+        {
+          "type": "info",
+          "emoji": "🏏",
+          "title": "Sports and Computers",
+          "text": "A kabaddi team has 7 players."
+        },
+        {
+          "type": "info",
+          "emoji": "🏏",
+          "title": "Sports and Computers",
+          "text": "A volleyball team has 6 players."
+        },
+        {
+          "type": "info",
+          "emoji": "🏏",
+          "title": "Sports and Computers",
+          "text": "A basketball team has 5 players."
+        },
+        {
+          "type": "info",
+          "emoji": "♟️",
+          "title": "Sports and Computers",
+          "text": "In chess, one player plays on each side."
+        },
+        {
+          "type": "info",
+          "emoji": "🏸",
+          "title": "Sports and Computers",
+          "text": "In badminton, one or two players play on each side."
         },
         {
           "type": "info",
           "emoji": "💻",
-          "title": "कंप्यूटर की मूल बातें",
-          "text": "कंप्यूटर के जनक: चार्ल्स बैबेज\nकंप्यूटर का मस्तिष्क: सी.पी.यू. (Central Processing Unit)",
-          "pictures": "💻🧠"
+          "title": "Sports and Computers",
+          "text": "Charles Babbage is called the father of the computer."
+        },
+        {
+          "type": "info",
+          "emoji": "🧠",
+          "title": "Sports and Computers",
+          "text": "The CPU is called the brain of the computer."
         },
         {
           "type": "info",
           "emoji": "⌨️",
-          "title": "इनपुट और आउटपुट",
-          "text": "इनपुट डिवाइस: कीबोर्ड, माउस, माइक्रोफ़ोन, स्कैनर\nआउटपुट डिवाइस: मॉनिटर, प्रिंटर, स्पीकर",
-          "pictures": "⌨️🖱️🎤 ➡️ 🖥️🖨️🔊"
+          "title": "Sports and Computers",
+          "text": "A keyboard, a mouse, a microphone and a scanner are input devices. We use them to give information to the computer."
+        },
+        {
+          "type": "info",
+          "emoji": "🖥️",
+          "title": "Sports and Computers",
+          "text": "A monitor, a printer and a speaker are output devices. The computer uses them to show or tell us the answer."
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (1)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "क्रिकेट की एक टीम में कितने खिलाड़ी होते हैं?",
-              "a": "11"
+              "q": "How many players are there in a cricket team?",
+              "a": "A cricket team has 11 players."
             },
             {
-              "q": "हॉकी की एक टीम में कितने खिलाड़ी होते हैं?",
-              "a": "11"
+              "q": "How many players are there in a hockey team?",
+              "a": "A hockey team has 11 players."
             },
             {
-              "q": "फुटबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
-              "a": "11"
+              "q": "How many players are there in a football team?",
+              "a": "A football team has 11 players."
             },
             {
-              "q": "खो-खो की एक टीम में कितने खिलाड़ी होते हैं?",
-              "a": "9"
+              "q": "How many players are there in a kho-kho team?",
+              "a": "A kho-kho team has 9 players."
             },
             {
-              "q": "कबड्डी की एक टीम में कितने खिलाड़ी होते हैं?",
-              "a": "7"
-            }
-          ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (2)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "वॉलीबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
-              "a": "6"
-            },
-            {
-              "q": "बास्केटबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
-              "a": "5"
-            },
-            {
-              "q": "शतरंज में एक तरफ़ से कितने खिलाड़ी खेलते हैं?",
-              "a": "1"
-            },
-            {
-              "q": "बैडमिंटन में एक तरफ़ से कितने खिलाड़ी खेलते हैं?",
-              "a": "1 या 2"
-            },
-            {
-              "q": "कंप्यूटर के जनक कौन हैं?",
-              "a": "चार्ल्स बैबेज"
+              "q": "How many players are there in a kabaddi team?",
+              "a": "A kabaddi team has 7 players."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (3)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "कंप्यूटर का मस्तिष्क किसे कहते हैं?",
-              "a": "सी.पी.यू. (CPU)"
+              "q": "How many players are there in a volleyball team?",
+              "a": "A volleyball team has 6 players."
             },
             {
-              "q": "इनमें से कौन इनपुट डिवाइस है?",
-              "a": "कीबोर्ड"
+              "q": "How many players are there in a basketball team?",
+              "a": "A basketball team has 5 players."
             },
             {
-              "q": "इनमें से कौन इनपुट डिवाइस है?",
-              "a": "स्कैनर"
+              "q": "How many players play on each side in chess?",
+              "a": "In chess, one player plays on each side."
             },
             {
-              "q": "इनमें से कौन आउटपुट डिवाइस है?",
-              "a": "प्रिंटर"
+              "q": "Who is called the father of the computer?",
+              "a": "Charles Babbage is called the father of the computer."
             },
             {
-              "q": "इनमें से कौन आउटपुट डिवाइस है?",
-              "a": "स्पीकर"
+              "q": "What is called the brain of the computer?",
+              "a": "The CPU is called the brain of the computer."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (4)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "CPU का पूरा नाम क्या है?",
-              "a": "Central Processing Unit"
+              "q": "Is a keyboard an input device or an output device?",
+              "a": "A keyboard is an input device."
             },
             {
-              "q": "मॉनिटर एक आउटपुट डिवाइस है।",
-              "a": "सही"
+              "q": "Is a printer an input device or an output device?",
+              "a": "A printer is an output device."
+            },
+            {
+              "q": "Is a monitor an input device or an output device?",
+              "a": "A monitor is an output device."
+            },
+            {
+              "q": "Is a mouse an input device or an output device?",
+              "a": "A mouse is an input device."
             }
           ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "खेल और खिलाड़ी",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "कबड्डी",
-              "a": "7"
-            },
-            {
-              "q": "वॉलीबॉल",
-              "a": "6"
-            },
-            {
-              "q": "बास्केटबॉल",
-              "a": "5"
-            },
-            {
-              "q": "खो-खो",
-              "a": "9"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "इनपुट या आउटपुट?",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "⌨️ कीबोर्ड",
-              "a": "इनपुट"
-            },
-            {
-              "q": "🖥️ मॉनिटर",
-              "a": "आउटपुट"
-            },
-            {
-              "q": "🖱️ माउस",
-              "a": "इनपुट डिवाइस"
-            },
-            {
-              "q": "🖨️ प्रिंटर",
-              "a": "आउटपुट डिवाइस"
-            }
-          ]
-        },
-        {
-          "type": "count",
-          "emoji": "🔢",
-          "title": "क्रिकेट टीम में कितने खिलाड़ी?",
-          "pictures": "🏏🏏🏏🏏🏏🏏🏏🏏🏏🏏🏏"
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "🏏",
+            "text": "A cricket team has 11 players."
+          },
+          {
+            "emoji": "🏏",
+            "text": "A hockey team has 11 players."
+          },
+          {
+            "emoji": "🏏",
+            "text": "A football team has 11 players."
+          },
+          {
+            "emoji": "🏏",
+            "text": "A kho-kho team has 9 players."
+          },
+          {
+            "emoji": "🏏",
+            "text": "A kabaddi team has 7 players."
+          },
+          {
+            "emoji": "🏏",
+            "text": "A volleyball team has 6 players."
+          },
+          {
+            "emoji": "🏏",
+            "text": "A basketball team has 5 players."
+          },
+          {
+            "emoji": "♟️",
+            "text": "In chess, one player plays on each side."
+          },
+          {
+            "emoji": "🏸",
+            "text": "In badminton, one or two players play on each side."
+          },
+          {
+            "emoji": "💻",
+            "text": "Charles Babbage is called the father of the computer."
+          },
+          {
+            "emoji": "🧠",
+            "text": "The CPU is called the brain of the computer."
+          },
+          {
+            "emoji": "⌨️",
+            "text": "A keyboard, a mouse, a microphone and a scanner are input devices. We use them to give information to the computer."
+          },
+          {
+            "emoji": "🖥️",
+            "text": "A monitor, a printer and a speaker are output devices. The computer uses them to show or tell us the answer."
+          }
+        ],
+        "qa": [
+          {
+            "q": "How many players are there in a cricket team?",
+            "a": "A cricket team has 11 players."
+          },
+          {
+            "q": "How many players are there in a hockey team?",
+            "a": "A hockey team has 11 players."
+          },
+          {
+            "q": "How many players are there in a football team?",
+            "a": "A football team has 11 players."
+          },
+          {
+            "q": "How many players are there in a kho-kho team?",
+            "a": "A kho-kho team has 9 players."
+          },
+          {
+            "q": "How many players are there in a kabaddi team?",
+            "a": "A kabaddi team has 7 players."
+          },
+          {
+            "q": "How many players are there in a volleyball team?",
+            "a": "A volleyball team has 6 players."
+          },
+          {
+            "q": "How many players are there in a basketball team?",
+            "a": "A basketball team has 5 players."
+          },
+          {
+            "q": "How many players play on each side in chess?",
+            "a": "In chess, one player plays on each side."
+          },
+          {
+            "q": "Who is called the father of the computer?",
+            "a": "Charles Babbage is called the father of the computer."
+          },
+          {
+            "q": "What is called the brain of the computer?",
+            "a": "The CPU is called the brain of the computer."
+          },
+          {
+            "q": "Is a keyboard an input device or an output device?",
+            "a": "A keyboard is an input device."
+          },
+          {
+            "q": "Is a printer an input device or an output device?",
+            "a": "A printer is an output device."
+          },
+          {
+            "q": "Is a monitor an input device or an output device?",
+            "a": "A monitor is an output device."
+          },
+          {
+            "q": "Is a mouse an input device or an output device?",
+            "a": "A mouse is an input device."
+          }
+        ]
+      }
     },
-    "abhyas-prashnottari": {
+    "quick-quiz": {
       "cards": [
         {
           "type": "info",
           "emoji": "📆",
-          "title": "दिन और तारीखें",
-          "examples": [
-            {
-              "q": "एक वर्ष",
-              "a": "365 दिन (लीप वर्ष में 366)"
-            },
-            {
-              "q": "शिक्षक दिवस",
-              "a": "5 सितंबर"
-            },
-            {
-              "q": "बाल दिवस",
-              "a": "14 नवंबर"
-            },
-            {
-              "q": "विश्व पर्यावरण दिवस",
-              "a": "5 जून"
-            }
-          ]
+          "title": "Quick Quiz",
+          "text": "There are 365 days in a year. A leap year has 366 days."
         },
         {
           "type": "info",
           "emoji": "🌈",
-          "title": "प्रकृति",
-          "pictures": "🌈🌅🏔️",
-          "examples": [
-            {
-              "q": "इंद्रधनुष के रंग",
-              "a": "7"
-            },
-            {
-              "q": "सूर्य निकलता है",
-              "a": "पूर्व दिशा से"
-            },
-            {
-              "q": "भारत की सबसे लंबी नदी",
-              "a": "गंगा"
-            },
-            {
-              "q": "सबसे ऊँची चोटी",
-              "a": "माउंट एवरेस्ट"
-            },
-            {
-              "q": "पृथ्वी के सबसे निकट तारा",
-              "a": "सूर्य"
-            }
-          ]
+          "title": "Quick Quiz",
+          "text": "A rainbow has seven colours."
+        },
+        {
+          "type": "info",
+          "emoji": "🌅",
+          "title": "Quick Quiz",
+          "text": "The Sun rises in the east."
+        },
+        {
+          "type": "info",
+          "emoji": "🌊",
+          "title": "Quick Quiz",
+          "text": "The Ganga is the longest river in India."
+        },
+        {
+          "type": "info",
+          "emoji": "🏔️",
+          "title": "Quick Quiz",
+          "text": "Mount Everest is the highest mountain in the world."
+        },
+        {
+          "type": "info",
+          "emoji": "🏰",
+          "title": "Quick Quiz",
+          "text": "Jaipur is called the Pink City."
+        },
+        {
+          "type": "info",
+          "emoji": "👩‍🏫",
+          "title": "Quick Quiz",
+          "text": "Teachers' Day is on the 5th of September."
+        },
+        {
+          "type": "info",
+          "emoji": "👦",
+          "title": "Quick Quiz",
+          "text": "Children's Day is on the 14th of November."
+        },
+        {
+          "type": "info",
+          "emoji": "🌳",
+          "title": "Quick Quiz",
+          "text": "World Environment Day is on the 5th of June."
+        },
+        {
+          "type": "info",
+          "emoji": "🏑",
+          "title": "Quick Quiz",
+          "text": "Hockey is thought of as India's national game."
+        },
+        {
+          "type": "info",
+          "emoji": "☀️",
+          "title": "Quick Quiz",
+          "text": "The Sun is the star closest to the Earth."
+        },
+        {
+          "type": "info",
+          "emoji": "🫘",
+          "title": "Quick Quiz",
+          "text": "Our kidneys clean our blood."
+        },
+        {
+          "type": "info",
+          "emoji": "🍊",
+          "title": "Quick Quiz",
+          "text": "Not getting enough vitamin C causes a disease called scurvy."
         },
         {
           "type": "info",
           "emoji": "💡",
-          "title": "और भी तथ्य",
+          "title": "Quick Quiz",
+          "text": "Thomas Alva Edison invented the light bulb."
+        },
+        {
+          "type": "info",
+          "emoji": "🌶️",
+          "title": "Quick Quiz",
+          "text": "Kerala is called the garden of spices."
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "गुलाबी नगरी",
-              "a": "जयपुर"
+              "q": "How many days are there in a year?",
+              "a": "There are 365 days in a year."
             },
             {
-              "q": "मसालों का बगीचा",
-              "a": "केरल"
+              "q": "How many days are there in a leap year?",
+              "a": "There are 366 days in a leap year."
             },
             {
-              "q": "राष्ट्रीय खेल (माना जाता है)",
-              "a": "हॉकी"
+              "q": "How many colours are there in a rainbow?",
+              "a": "There are seven colours in a rainbow."
             },
             {
-              "q": "रक्त शुद्ध करती है",
-              "a": "किडनी"
+              "q": "In which direction does the Sun rise?",
+              "a": "The Sun rises in the east."
             },
             {
-              "q": "विटामिन C की कमी",
-              "a": "स्कर्वी"
-            },
-            {
-              "q": "बल्ब का आविष्कार",
-              "a": "थॉमस अल्वा एडिसन"
+              "q": "Which is the longest river in India?",
+              "a": "The Ganga is the longest river in India."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (1)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "एक वर्ष में कितने दिन होते हैं?",
-              "a": "365"
+              "q": "Which is the highest mountain in the world?",
+              "a": "Mount Everest is the highest mountain in the world."
             },
             {
-              "q": "लीप वर्ष में कितने दिन होते हैं?",
-              "a": "366"
+              "q": "Which city is called the Pink City?",
+              "a": "Jaipur is called the Pink City."
             },
             {
-              "q": "इंद्रधनुष में कुल कितने रंग होते हैं?",
-              "a": "7"
+              "q": "When is Teachers' Day?",
+              "a": "Teachers' Day is on the 5th of September."
             },
             {
-              "q": "सूर्य किस दिशा से निकलता है?",
-              "a": "पूर्व"
+              "q": "When is Children's Day?",
+              "a": "Children's Day is on the 14th of November."
             },
             {
-              "q": "भारत की सबसे लंबी नदी कौन-सी है?",
-              "a": "गंगा"
+              "q": "When is World Environment Day?",
+              "a": "World Environment Day is on the 5th of June."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (2)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "विश्व की सबसे ऊँची पर्वत चोटी कौन-सी है?",
-              "a": "माउंट एवरेस्ट"
+              "q": "Which game is thought of as India's national game?",
+              "a": "Hockey is thought of as India's national game."
             },
             {
-              "q": "किस शहर को 'गुलाबी नगरी' (Pink City) कहा जाता है?",
-              "a": "जयपुर"
+              "q": "Which star is closest to the Earth?",
+              "a": "The Sun is the star closest to the Earth."
             },
             {
-              "q": "शिक्षक दिवस कब मनाया जाता है?",
-              "a": "5 सितंबर"
+              "q": "What cleans our blood?",
+              "a": "Our kidneys clean our blood."
             },
             {
-              "q": "बाल दिवस कब मनाया जाता है?",
-              "a": "14 नवंबर"
+              "q": "Not getting enough vitamin C causes which disease?",
+              "a": "Not getting enough vitamin C causes scurvy."
             },
             {
-              "q": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
-              "a": "5 जून"
+              "q": "Who invented the light bulb?",
+              "a": "Thomas Alva Edison invented the light bulb."
             }
           ]
         },
         {
           "type": "info",
           "emoji": "❓",
-          "title": "प्रश्न-उत्तर (3)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "title": "Questions and answers (4)",
+          "text": "Read the question, think, then tap to see the answer.",
           "examples": [
             {
-              "q": "भारत का राष्ट्रीय खेल किसे माना जाता है?",
-              "a": "हॉकी"
-            },
-            {
-              "q": "पृथ्वी के सबसे निकट कौन-सा तारा है?",
-              "a": "सूर्य"
-            },
-            {
-              "q": "मानव शरीर में रक्त को शुद्ध करने का काम कौन करता है?",
-              "a": "किडनी (वृक्क)"
-            },
-            {
-              "q": "विटामिन C की कमी से कौन-सा रोग होता है?",
-              "a": "स्कर्वी"
-            },
-            {
-              "q": "बल्ब का आविष्कार किसने किया था?",
-              "a": "थॉमस अल्वा एडिसन"
+              "q": "Which state is called the garden of spices?",
+              "a": "Kerala is called the garden of spices."
             }
           ]
-        },
-        {
-          "type": "info",
-          "emoji": "❓",
-          "title": "प्रश्न-उत्तर (4)",
-          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
-          "examples": [
-            {
-              "q": "भारत के किस राज्य को 'मसालों का बगीचा' कहा जाता है?",
-              "a": "केरल"
-            }
-          ]
-        },
-        {
-          "type": "match",
-          "emoji": "🧩",
-          "title": "दिवस मिलाओ",
-          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
-          "pairs": [
-            {
-              "q": "शिक्षक दिवस",
-              "a": "5 सितंबर"
-            },
-            {
-              "q": "बाल दिवस",
-              "a": "14 नवंबर"
-            },
-            {
-              "q": "पर्यावरण दिवस",
-              "a": "5 जून"
-            },
-            {
-              "q": "गांधी जयंती",
-              "a": "2 अक्टूबर"
-            }
-          ]
-        },
-        {
-          "type": "count",
-          "emoji": "🔢",
-          "title": "इंद्रधनुष के कितने रंग?",
-          "pictures": "🔴🟠🟡🟢🔵🟣💜"
         }
-      ]
+      ],
+      "audio": {
+        "facts": [
+          {
+            "emoji": "📆",
+            "text": "There are 365 days in a year. A leap year has 366 days."
+          },
+          {
+            "emoji": "🌈",
+            "text": "A rainbow has seven colours."
+          },
+          {
+            "emoji": "🌅",
+            "text": "The Sun rises in the east."
+          },
+          {
+            "emoji": "🌊",
+            "text": "The Ganga is the longest river in India."
+          },
+          {
+            "emoji": "🏔️",
+            "text": "Mount Everest is the highest mountain in the world."
+          },
+          {
+            "emoji": "🏰",
+            "text": "Jaipur is called the Pink City."
+          },
+          {
+            "emoji": "👩‍🏫",
+            "text": "Teachers' Day is on the 5th of September."
+          },
+          {
+            "emoji": "👦",
+            "text": "Children's Day is on the 14th of November."
+          },
+          {
+            "emoji": "🌳",
+            "text": "World Environment Day is on the 5th of June."
+          },
+          {
+            "emoji": "🏑",
+            "text": "Hockey is thought of as India's national game."
+          },
+          {
+            "emoji": "☀️",
+            "text": "The Sun is the star closest to the Earth."
+          },
+          {
+            "emoji": "🫘",
+            "text": "Our kidneys clean our blood."
+          },
+          {
+            "emoji": "🍊",
+            "text": "Not getting enough vitamin C causes a disease called scurvy."
+          },
+          {
+            "emoji": "💡",
+            "text": "Thomas Alva Edison invented the light bulb."
+          },
+          {
+            "emoji": "🌶️",
+            "text": "Kerala is called the garden of spices."
+          }
+        ],
+        "qa": [
+          {
+            "q": "How many days are there in a year?",
+            "a": "There are 365 days in a year."
+          },
+          {
+            "q": "How many days are there in a leap year?",
+            "a": "There are 366 days in a leap year."
+          },
+          {
+            "q": "How many colours are there in a rainbow?",
+            "a": "There are seven colours in a rainbow."
+          },
+          {
+            "q": "In which direction does the Sun rise?",
+            "a": "The Sun rises in the east."
+          },
+          {
+            "q": "Which is the longest river in India?",
+            "a": "The Ganga is the longest river in India."
+          },
+          {
+            "q": "Which is the highest mountain in the world?",
+            "a": "Mount Everest is the highest mountain in the world."
+          },
+          {
+            "q": "Which city is called the Pink City?",
+            "a": "Jaipur is called the Pink City."
+          },
+          {
+            "q": "When is Teachers' Day?",
+            "a": "Teachers' Day is on the 5th of September."
+          },
+          {
+            "q": "When is Children's Day?",
+            "a": "Children's Day is on the 14th of November."
+          },
+          {
+            "q": "When is World Environment Day?",
+            "a": "World Environment Day is on the 5th of June."
+          },
+          {
+            "q": "Which game is thought of as India's national game?",
+            "a": "Hockey is thought of as India's national game."
+          },
+          {
+            "q": "Which star is closest to the Earth?",
+            "a": "The Sun is the star closest to the Earth."
+          },
+          {
+            "q": "What cleans our blood?",
+            "a": "Our kidneys clean our blood."
+          },
+          {
+            "q": "Not getting enough vitamin C causes which disease?",
+            "a": "Not getting enough vitamin C causes scurvy."
+          },
+          {
+            "q": "Who invented the light bulb?",
+            "a": "Thomas Alva Edison invented the light bulb."
+          },
+          {
+            "q": "Which state is called the garden of spices?",
+            "a": "Kerala is called the garden of spices."
+          }
+        ]
+      }
     }
   }
 }
