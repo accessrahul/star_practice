@@ -1,4 +1,4 @@
-# StarPractice (starpractice.in)
+# StarPractice (httpsstarpractice.in)
 
 Online practice tests for CBSE Class 1 — Maths (Joyful Mathematics), English (Mridang), Hindi (Sarangi), English Grammar and Computer.
 Built with ASP.NET Core 8 MVC. No database and no login: questions live in JSON files.
@@ -68,13 +68,13 @@ Lessons live in `Data/Lessons/{subject}.json`, one entry per chapter id:
 - A chapter with no lesson simply shows only the Practice button.
 - Restart the app after editing any file in `Data/`.
 
-## Free hosting on Render (starpractice.in)
+## Free hosting on Render (httpsstarpractice.in)
 
 1. Push this folder to GitHub (repo root = this folder, with the `Dockerfile` at the top).
 2. On https://render.com sign in with GitHub → **New → Blueprint** → pick the repo. Render reads `render.yaml` and creates a free Docker web service called `starpractice`.
    (Or **New → Web Service** → pick the repo → Runtime: Docker → Instance type: Free.)
 3. Wait for the first deploy, then open the `https://starpractice.onrender.com` address Render shows.
-4. Custom domain: in the service → **Settings → Custom Domains** add `starpractice.in` and `www.starpractice.in`. Render shows the DNS records to add at your domain registrar (an `A` record for `starpractice.in` and a `CNAME` for `www`). HTTPS is added automatically once DNS works.
+4. Custom domain: in the service → **Settings → Custom Domains** add `httpsstarpractice.in` and `www.httpsstarpractice.in`. Render shows the DNS records to add at your domain registrar (an `A` record for `@` (httpsstarpractice.in) and a `CNAME` for `www`). HTTPS is added automatically once DNS works.
 
 Notes: the free plan sleeps after 15 minutes without visitors, so the first visit after a break takes about 30 seconds. Every push to GitHub redeploys the site.
 

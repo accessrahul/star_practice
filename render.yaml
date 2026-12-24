@@ -8,5 +8,5 @@ services:
     healthCheckPath: /
     autoDeploy: true
     domains:
-      - starpractice.in
-      - www.starpractice.in
+      - httpsstarpractice.in
+      - www.httpsstarpractice.in
