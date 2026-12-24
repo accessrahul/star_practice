@@ -1,0 +1,872 @@
+{
+  "subject": "gk",
+  "lessons": {
+    "my-body": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🧍",
+          "title": "Parts of my body",
+          "text": "Head, eyes, ears, nose, mouth, hands and legs are parts of my body.",
+          "pictures": "🙂👀👂👃👄✋🦵"
+        },
+        {
+          "type": "info",
+          "emoji": "🖐️",
+          "title": "Five sense organs",
+          "text": "Eyes → see\nEars → hear\nNose → smell\nTongue → taste\nSkin → feel",
+          "examples": [
+            {
+              "q": "We taste with…",
+              "a": "tongue 👅"
+            },
+            {
+              "q": "We hear with…",
+              "a": "ears 👂"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Body part and its job",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "👀 eyes",
+              "a": "see"
+            },
+            {
+              "q": "👂 ears",
+              "a": "hear"
+            },
+            {
+              "q": "👃 nose",
+              "a": "smell"
+            },
+            {
+              "q": "👅 tongue",
+              "a": "taste"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the fingers",
+          "text": "Now count the fingers on your own hand!",
+          "pictures": "👆👆👆👆👆"
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "I",
+            "see",
+            "with",
+            "my",
+            "eyes."
+          ]
+        }
+      ]
+    },
+    "my-family": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🏠",
+          "title": "My family",
+          "text": "Father, mother, brother, sister, grandfather and grandmother make a family.\nWe love and help each other.",
+          "pictures": "👴👵👨👩👦👧"
+        },
+        {
+          "type": "info",
+          "emoji": "👪",
+          "title": "Small and joint family",
+          "text": "Small family → father, mother and children.\nJoint family → grandparents, uncles, aunts and cousins live together.",
+          "pictures": "👨👩👧   👴👵👨👩👦👧👨👩"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Who is who?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "father's father",
+              "a": "dada"
+            },
+            {
+              "q": "mother's mother",
+              "a": "nani"
+            },
+            {
+              "q": "father's brother",
+              "a": "chacha"
+            },
+            {
+              "q": "mother's brother",
+              "a": "mama"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "I",
+            "love",
+            "my",
+            "family."
+          ]
+        }
+      ]
+    },
+    "fruits-and-vegetables": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🍎",
+          "title": "Fruits",
+          "text": "Fruits are sweet and juicy.\nMango is the king of fruits.",
+          "pictures": "🥭🍎🍌🍇🍊🍉"
+        },
+        {
+          "type": "info",
+          "emoji": "🥕",
+          "title": "Vegetables",
+          "text": "Vegetables make us strong.\nSome grow under the ground, like potato and carrot.\nSome are green leaves, like spinach.",
+          "pictures": "🥕🥔🍅🧅🥦🥬"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Colour of the food",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🍌 banana",
+              "a": "yellow"
+            },
+            {
+              "q": "🥕 carrot",
+              "a": "orange"
+            },
+            {
+              "q": "🍎 apple",
+              "a": "red"
+            },
+            {
+              "q": "🥬 spinach",
+              "a": "green"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the apples",
+          "pictures": "🍎🍎🍎🍎🍎🍎"
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Mango",
+            "is",
+            "the",
+            "king",
+            "of",
+            "fruits."
+          ]
+        }
+      ]
+    },
+    "animals": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🐄",
+          "title": "Pet and farm animals",
+          "text": "Dog and cat are pet animals.\nCow, goat and hen are farm animals. They give us milk and eggs.",
+          "pictures": "🐶🐱🐄🐐🐔"
+        },
+        {
+          "type": "info",
+          "emoji": "🦁",
+          "title": "Wild animals",
+          "text": "Lion, tiger, elephant and bear live in the jungle.\nThey are wild animals.",
+          "pictures": "🦁🐯🐘🐻🦒"
+        },
+        {
+          "type": "info",
+          "emoji": "🏡",
+          "title": "Animal homes",
+          "pictures": "🦁 den   🐶 kennel   🐴 stable   🐝 hive",
+          "examples": [
+            {
+              "q": "Lion lives in a…",
+              "a": "den"
+            },
+            {
+              "q": "Bee lives in a…",
+              "a": "hive"
+            },
+            {
+              "q": "Spider lives in a…",
+              "a": "web"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Mother and baby",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🐱 cat",
+              "a": "kitten"
+            },
+            {
+              "q": "🐶 dog",
+              "a": "puppy"
+            },
+            {
+              "q": "🐄 cow",
+              "a": "calf"
+            },
+            {
+              "q": "🦁 lion",
+              "a": "cub"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Animal sounds",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🐄 cow",
+              "a": "moo"
+            },
+            {
+              "q": "🐶 dog",
+              "a": "bow-wow"
+            },
+            {
+              "q": "🦁 lion",
+              "a": "roar"
+            },
+            {
+              "q": "🐱 cat",
+              "a": "meow"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "cow",
+            "gives",
+            "us",
+            "milk."
+          ]
+        }
+      ]
+    },
+    "birds": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🐦",
+          "title": "Birds",
+          "text": "Birds have feathers, two wings, two legs and a beak.\nMost birds can fly. They live in nests.",
+          "pictures": "🐦🦜🦆🦉🦚🐓"
+        },
+        {
+          "type": "info",
+          "emoji": "🦚",
+          "title": "Our national bird",
+          "text": "The peacock is the national bird of India.\nIt dances in the rain with its colourful feathers.",
+          "pictures": "🦚🌧️"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Which bird?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "talks",
+              "a": "🦜 parrot"
+            },
+            {
+              "q": "sees at night",
+              "a": "🦉 owl"
+            },
+            {
+              "q": "swims",
+              "a": "🦆 duck"
+            },
+            {
+              "q": "gives eggs",
+              "a": "🐔 hen"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "Count the birds",
+          "pictures": "🐦🐦🐦🐦🐦"
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "peacock",
+            "is",
+            "our",
+            "national",
+            "bird."
+          ]
+        }
+      ]
+    },
+    "colours-and-shapes": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🎨",
+          "title": "Colours around us",
+          "text": "Sky → blue\nGrass → green\nSun → yellow\nMilk → white\nCrow → black",
+          "pictures": "🟦🟩🟨⬜⬛🟥"
+        },
+        {
+          "type": "info",
+          "emoji": "🔺",
+          "title": "Shapes",
+          "text": "Circle has no corners.\nTriangle has 3 sides.\nSquare has 4 equal sides.\nRectangle has 4 sides, 2 long and 2 short.",
+          "pictures": "⚪🔺🟥▭⭐"
+        },
+        {
+          "type": "info",
+          "emoji": "🧪",
+          "title": "Mix the colours",
+          "pictures": "🟥➕🟨🟰🟧",
+          "examples": [
+            {
+              "q": "red + yellow",
+              "a": "orange"
+            },
+            {
+              "q": "blue + yellow",
+              "a": "green"
+            },
+            {
+              "q": "red + blue",
+              "a": "purple"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Shape of things",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "⚽ ball",
+              "a": "circle"
+            },
+            {
+              "q": "🍕 pizza slice",
+              "a": "triangle"
+            },
+            {
+              "q": "🎲 dice face",
+              "a": "square"
+            },
+            {
+              "q": "🚪 door",
+              "a": "rectangle"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "sky",
+            "is",
+            "blue."
+          ]
+        }
+      ]
+    },
+    "our-helpers": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🤝",
+          "title": "Community helpers",
+          "text": "Many people help us every day.\nWe should respect them and say thank you.",
+          "pictures": "👩‍⚕️👨‍🌾👮‍♀️👨‍🚒📮👩‍🏫"
+        },
+        {
+          "type": "info",
+          "emoji": "🛠️",
+          "title": "What do they do?",
+          "examples": [
+            {
+              "q": "Doctor 👩‍⚕️",
+              "a": "treats the sick"
+            },
+            {
+              "q": "Farmer 👨‍🌾",
+              "a": "grows food"
+            },
+            {
+              "q": "Firefighter 👨‍🚒",
+              "a": "puts out fire"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Helper and work",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "👨‍🌾 farmer",
+              "a": "grows food"
+            },
+            {
+              "q": "👩‍⚕️ doctor",
+              "a": "treats us"
+            },
+            {
+              "q": "📮 postman",
+              "a": "brings letters"
+            },
+            {
+              "q": "✂️ tailor",
+              "a": "stitches clothes"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Helper and tool",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "doctor",
+              "a": "🩺 stethoscope"
+            },
+            {
+              "q": "barber",
+              "a": "✂️ scissors"
+            },
+            {
+              "q": "carpenter",
+              "a": "🪚 saw"
+            },
+            {
+              "q": "farmer",
+              "a": "🚜 tractor"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "The",
+            "farmer",
+            "grows",
+            "food",
+            "for",
+            "us."
+          ]
+        }
+      ]
+    },
+    "transport": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🚗",
+          "title": "On land",
+          "text": "Bus, car, train, bicycle and auto-rickshaw move on land.",
+          "pictures": "🚌🚗🚆🚲🛺"
+        },
+        {
+          "type": "info",
+          "emoji": "🚢",
+          "title": "On water and in the air",
+          "text": "Ship and boat move on water.\nAeroplane and helicopter fly in the air.",
+          "pictures": "🚢⛵   ✈️🚁"
+        },
+        {
+          "type": "info",
+          "emoji": "🚦",
+          "title": "Traffic lights",
+          "text": "Red → STOP\nYellow → GET READY\nGreen → GO\nCross the road at the zebra crossing.",
+          "pictures": "🔴🟡🟢"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Where does it move?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "🚢 ship",
+              "a": "water"
+            },
+            {
+              "q": "✈️ aeroplane",
+              "a": "air"
+            },
+            {
+              "q": "🚆 train",
+              "a": "rails"
+            },
+            {
+              "q": "🚲 bicycle",
+              "a": "road"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Red",
+            "light",
+            "means",
+            "stop."
+          ]
+        }
+      ]
+    },
+    "days-months-seasons": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "📅",
+          "title": "Days of the week",
+          "text": "Sunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday.\nThere are 7 days in a week.",
+          "pictures": "☀️🌙🔥💧🌳🌟🪐"
+        },
+        {
+          "type": "info",
+          "emoji": "🗓️",
+          "title": "Months of the year",
+          "text": "There are 12 months in a year.\nJanuary is the first month. December is the last.",
+          "examples": [
+            {
+              "q": "First month",
+              "a": "January"
+            },
+            {
+              "q": "Last month",
+              "a": "December"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🌦️",
+          "title": "Seasons",
+          "text": "Summer → hot ☀️\nRainy → rain 🌧️\nWinter → cold ❄️\nSpring → flowers 🌸",
+          "pictures": "☀️🌧️❄️🌸"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Season and things",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "❄️ winter",
+              "a": "sweater"
+            },
+            {
+              "q": "🌧️ rainy",
+              "a": "umbrella"
+            },
+            {
+              "q": "☀️ summer",
+              "a": "fan"
+            },
+            {
+              "q": "🌸 spring",
+              "a": "flowers"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "There",
+            "are",
+            "seven",
+            "days",
+            "in",
+            "a",
+            "week."
+          ]
+        }
+      ]
+    },
+    "festivals": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🪔",
+          "title": "Festivals",
+          "text": "Festivals make us happy. We meet family and friends, wear new clothes and eat sweets.",
+          "pictures": "🪔🎨🎄🌙🎆"
+        },
+        {
+          "type": "info",
+          "emoji": "🎉",
+          "title": "Some festivals",
+          "examples": [
+            {
+              "q": "Festival of lights",
+              "a": "Diwali 🪔"
+            },
+            {
+              "q": "Festival of colours",
+              "a": "Holi 🎨"
+            },
+            {
+              "q": "25 December",
+              "a": "Christmas 🎄"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🇮🇳",
+          "title": "National festivals",
+          "text": "Independence Day → 15 August\nRepublic Day → 26 January\nGandhi Jayanti → 2 October",
+          "pictures": "🇮🇳"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Festival and its sign",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "Diwali",
+              "a": "🪔 diyas"
+            },
+            {
+              "q": "Holi",
+              "a": "🎨 colours"
+            },
+            {
+              "q": "Christmas",
+              "a": "🎄 tree"
+            },
+            {
+              "q": "Raksha Bandhan",
+              "a": "🧵 rakhi"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "Diwali",
+            "is",
+            "the",
+            "festival",
+            "of",
+            "lights."
+          ]
+        }
+      ]
+    },
+    "our-country": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🇮🇳",
+          "title": "Our country",
+          "text": "Our country is India. Its capital is New Delhi.\nWe are Indians and we love our country.",
+          "pictures": "🇮🇳"
+        },
+        {
+          "type": "info",
+          "emoji": "🏳️",
+          "title": "Our national flag",
+          "text": "Our flag has 3 colours: saffron on top, white in the middle and green at the bottom.\nThe blue wheel in the middle is the Ashoka Chakra.",
+          "pictures": "🟧⬜🟩"
+        },
+        {
+          "type": "info",
+          "emoji": "🐯",
+          "title": "National symbols",
+          "pictures": "🐯 🦚 🪷 🥭",
+          "examples": [
+            {
+              "q": "National animal",
+              "a": "tiger 🐯"
+            },
+            {
+              "q": "National bird",
+              "a": "peacock 🦚"
+            },
+            {
+              "q": "National flower",
+              "a": "lotus 🪷"
+            },
+            {
+              "q": "National fruit",
+              "a": "mango 🥭"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Our national symbols",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "animal",
+              "a": "🐯 tiger"
+            },
+            {
+              "q": "bird",
+              "a": "🦚 peacock"
+            },
+            {
+              "q": "flower",
+              "a": "🪷 lotus"
+            },
+            {
+              "q": "fruit",
+              "a": "🥭 mango"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "New",
+            "Delhi",
+            "is",
+            "the",
+            "capital",
+            "of",
+            "India."
+          ]
+        }
+      ]
+    },
+    "good-habits-and-safety": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🪥",
+          "title": "Keep clean",
+          "text": "Brush your teeth twice a day.\nTake a bath every day.\nWash your hands before eating.\nCut your nails every week.",
+          "pictures": "🪥🛁🧼✂️"
+        },
+        {
+          "type": "info",
+          "emoji": "🙏",
+          "title": "Good manners",
+          "text": "Say please, thank you and sorry.\nRespect elders. Share with friends.",
+          "pictures": "🙏😊🤝"
+        },
+        {
+          "type": "info",
+          "emoji": "⚠️",
+          "title": "Stay safe",
+          "text": "Do not play with fire or matchsticks.\nDo not touch switches with wet hands.\nDo not talk to strangers or take things from them.",
+          "pictures": "🔥🚫   ⚡🚫"
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "Good habit or not?",
+          "text": "Tap one on the left, then its partner on the right.",
+          "pairs": [
+            {
+              "q": "brush teeth",
+              "a": "✅ good"
+            },
+            {
+              "q": "bite nails",
+              "a": "❌ bad"
+            },
+            {
+              "q": "wash hands",
+              "a": "✅ do it"
+            },
+            {
+              "q": "waste water",
+              "a": "❌ don't"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "Build the sentence",
+          "text": "Tap the words in the right order.",
+          "words": [
+            "I",
+            "wash",
+            "my",
+            "hands",
+            "before",
+            "eating."
+          ]
+        }
+      ]
+    }
+  }
+}

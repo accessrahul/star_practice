@@ -1,6 +1,6 @@
 # StarPractice (httpsstarpractice.in)
 
-Online practice tests for CBSE Class 1 — Maths (Joyful Mathematics), English (Mridang), Hindi (Sarangi), English Grammar and Computer.
+Online practice tests for CBSE Class 1 — Maths (Joyful Mathematics), English (Mridang), Hindi (Sarangi), English Grammar, Computer and GK (General Knowledge).
 Built with ASP.NET Core 8 MVC. No database and no login: questions live in JSON files.
 
 ## Run it
@@ -21,7 +21,7 @@ Or open `StarPractice.Web.csproj` in Visual Studio 2022 and press F5.
 | Page | URL |
 |---|---|
 | Home (pick a subject) | `/` |
-| Chapters of a subject | `/maths`, `/english`, `/hindi`, `/grammar`, `/computer` |
+| Chapters of a subject | `/maths`, `/english`, `/hindi`, `/grammar`, `/computer`, `/gk` |
 | Learn the chapter (lesson cards, Listen, Try it) | `/{subject}/{chapter}/learn` |
 | Practice test (10 random questions) | `/{subject}/{chapter}/test` |
 | Score, stars and answer review | `/{subject}/{chapter}/result` (form post) |
@@ -31,7 +31,7 @@ Or open `StarPractice.Web.csproj` in Visual Studio 2022 and press F5.
 
 ## Adding or editing questions
 
-Edit any file in `Data/` (`maths`, `english`, `hindi`, `grammar`, `computer`). A new JSON file there becomes a new subject, then restart the app.
+Edit any file in `Data/` (`maths`, `english`, `hindi`, `grammar`, `computer`, `gk`). A new JSON file there becomes a new subject, then restart the app.
 
 ```json
 { "type": "mcq",  "text": "Which season is hot?", "options": ["Summer", "Winter"], "answer": ["Summer"], "explain": "optional tip" }

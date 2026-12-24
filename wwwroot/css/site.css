@@ -23,6 +23,7 @@
 .theme-hindi   { --accent: #e84393; --accent-soft: #fde8f2; }
 .theme-grammar { --accent: #7b4fd6; --accent-soft: #efe8ff; }
 .theme-computer { --accent: #2f80ed; --accent-soft: #e5f0ff; }
+.theme-gk { --accent: #2e9e4f; --accent-soft: #e4f6e9; }
 
 * { box-sizing: border-box; }
 

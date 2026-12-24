@@ -1,0 +1,2047 @@
+{
+  "id": "gk",
+  "name": "General Knowledge",
+  "nativeName": "सामान्य ज्ञान",
+  "book": "GK for Class 1",
+  "icon": "🌍",
+  "theme": "gk",
+  "order": 6,
+  "chapters": [
+    {
+      "id": "my-body",
+      "number": 1,
+      "title": "My Body",
+      "unit": "Me and My Family",
+      "icon": "🧍",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We see with our ____.",
+          "options": [
+            "eyes",
+            "ears",
+            "nose",
+            "hands"
+          ],
+          "answer": [
+            "eyes"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We hear with our ____.",
+          "options": [
+            "ears",
+            "eyes",
+            "legs",
+            "teeth"
+          ],
+          "answer": [
+            "ears"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We smell with our ____.",
+          "options": [
+            "nose",
+            "tongue",
+            "hair",
+            "eyes"
+          ],
+          "answer": [
+            "nose"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We taste with our ____.",
+          "options": [
+            "tongue",
+            "ears",
+            "nose",
+            "nails"
+          ],
+          "answer": [
+            "tongue"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We walk with our ____.",
+          "options": [
+            "legs",
+            "hands",
+            "ears",
+            "eyes"
+          ],
+          "answer": [
+            "legs"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Name it",
+          "text": "How many fingers are there on one hand?",
+          "options": [
+            "5",
+            "4",
+            "10",
+            "3"
+          ],
+          "answer": [
+            "5"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Name it",
+          "text": "How many eyes do we have?",
+          "options": [
+            "2",
+            "1",
+            "3",
+            "4"
+          ],
+          "answer": [
+            "2"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We feel hot and cold with our ____.",
+          "options": [
+            "skin",
+            "hair",
+            "teeth",
+            "nails"
+          ],
+          "answer": [
+            "skin"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "We chew food with our ____.",
+          "answer": [
+            "teeth"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "We have ____ ears.",
+          "answer": [
+            "2",
+            "two"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "We hear with our eyes.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "We have one nose.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "my-family",
+      "number": 2,
+      "title": "My Family",
+      "unit": "Me and My Family",
+      "icon": "👨‍👩‍👧",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "My father's father is my ____.",
+          "options": [
+            "grandfather",
+            "uncle",
+            "brother",
+            "cousin"
+          ],
+          "answer": [
+            "grandfather"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "My father's mother is my ____.",
+          "options": [
+            "grandmother",
+            "aunt",
+            "sister",
+            "mother"
+          ],
+          "answer": [
+            "grandmother"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "My mother's mother is my ____.",
+          "options": [
+            "nani",
+            "dadi",
+            "chachi",
+            "bua"
+          ],
+          "answer": [
+            "nani"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "My father's brother is my ____.",
+          "options": [
+            "uncle (chacha)",
+            "grandfather",
+            "cousin",
+            "nephew"
+          ],
+          "answer": [
+            "uncle (chacha)"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A family with mother, father and children is a ____ family.",
+          "options": [
+            "small",
+            "big",
+            "joint",
+            "school"
+          ],
+          "answer": [
+            "small"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A family with grandparents, uncles and aunts living together is a ____ family.",
+          "options": [
+            "joint",
+            "small",
+            "tiny",
+            "new"
+          ],
+          "answer": [
+            "joint"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should ____ our elders.",
+          "options": [
+            "respect",
+            "shout at",
+            "push",
+            "ignore"
+          ],
+          "answer": [
+            "respect"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "My mother's brother is my ____.",
+          "answer": [
+            "mama",
+            "uncle"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "My father's sister is my ____.",
+          "answer": [
+            "bua",
+            "aunt"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "We should help our family members.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "My mother's father is my dada.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fruits-and-vegetables",
+      "number": 3,
+      "title": "Fruits and Vegetables",
+      "unit": "Plants and Food",
+      "icon": "🍎",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which is the king of fruits?",
+          "options": [
+            "Mango",
+            "Apple",
+            "Banana",
+            "Grapes"
+          ],
+          "answer": [
+            "Mango"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which fruit is yellow and long?",
+          "options": [
+            "Banana",
+            "Apple",
+            "Orange",
+            "Grapes"
+          ],
+          "answer": [
+            "Banana"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which vegetable is orange and long?",
+          "options": [
+            "Carrot",
+            "Potato",
+            "Peas",
+            "Onion"
+          ],
+          "answer": [
+            "Carrot"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which vegetable grows under the ground?",
+          "options": [
+            "Potato",
+            "Tomato",
+            "Brinjal",
+            "Peas"
+          ],
+          "answer": [
+            "Potato"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which fruit is red and round?",
+          "options": [
+            "Apple",
+            "Banana",
+            "Mango",
+            "Pear"
+          ],
+          "answer": [
+            "Apple"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Find the odd one out",
+          "text": "Find the odd one out.",
+          "options": [
+            "Carrot",
+            "Apple",
+            "Banana",
+            "Mango"
+          ],
+          "answer": [
+            "Carrot"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Find the odd one out",
+          "text": "Find the odd one out.",
+          "options": [
+            "Grapes",
+            "Potato",
+            "Onion",
+            "Spinach"
+          ],
+          "answer": [
+            "Grapes"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which vegetable makes our eyes water when we cut it?",
+          "options": [
+            "Onion",
+            "Tomato",
+            "Cabbage",
+            "Potato"
+          ],
+          "answer": [
+            "Onion"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which fruit has a hard green shell and sweet water inside?",
+          "options": [
+            "Coconut",
+            "Apple",
+            "Grapes",
+            "Banana"
+          ],
+          "answer": [
+            "Coconut"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "Spinach is a ____ leafy vegetable.",
+          "answer": [
+            "green"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "Fruits and vegetables keep us healthy.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "Tomato is blue in colour.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "animals",
+      "number": 4,
+      "title": "Animals Around Us",
+      "unit": "Animals and Birds",
+      "icon": "🐘",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which animal gives us milk?",
+          "options": [
+            "Cow",
+            "Lion",
+            "Dog",
+            "Tiger"
+          ],
+          "answer": [
+            "Cow"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which animal is the king of the jungle?",
+          "options": [
+            "Lion",
+            "Cat",
+            "Horse",
+            "Goat"
+          ],
+          "answer": [
+            "Lion"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which is the biggest land animal?",
+          "options": [
+            "Elephant",
+            "Dog",
+            "Rabbit",
+            "Cat"
+          ],
+          "answer": [
+            "Elephant"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which animal guards our house?",
+          "options": [
+            "Dog",
+            "Cow",
+            "Fish",
+            "Hen"
+          ],
+          "answer": [
+            "Dog"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which animal is called the ship of the desert?",
+          "options": [
+            "Camel",
+            "Horse",
+            "Elephant",
+            "Deer"
+          ],
+          "answer": [
+            "Camel"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A lion lives in a ____.",
+          "options": [
+            "den",
+            "kennel",
+            "stable",
+            "nest"
+          ],
+          "answer": [
+            "den"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A dog lives in a ____.",
+          "options": [
+            "kennel",
+            "den",
+            "nest",
+            "hive"
+          ],
+          "answer": [
+            "kennel"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A horse lives in a ____.",
+          "options": [
+            "stable",
+            "burrow",
+            "web",
+            "den"
+          ],
+          "answer": [
+            "stable"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The young one of a cat is a ____.",
+          "options": [
+            "kitten",
+            "puppy",
+            "calf",
+            "cub"
+          ],
+          "answer": [
+            "kitten"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The young one of a dog is a ____.",
+          "options": [
+            "puppy",
+            "kitten",
+            "lamb",
+            "chick"
+          ],
+          "answer": [
+            "puppy"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A cow says ____.",
+          "options": [
+            "moo",
+            "bow-wow",
+            "meow",
+            "roar"
+          ],
+          "answer": [
+            "moo"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Find the odd one out",
+          "text": "Find the odd one out.",
+          "options": [
+            "Tiger",
+            "Cow",
+            "Goat",
+            "Buffalo"
+          ],
+          "answer": [
+            "Tiger"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "A cat says ____.",
+          "answer": [
+            "meow",
+            "mew"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "A fish lives in water.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "birds",
+      "number": 5,
+      "title": "Birds",
+      "unit": "Animals and Birds",
+      "icon": "🦜",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which is our national bird?",
+          "options": [
+            "Peacock",
+            "Crow",
+            "Parrot",
+            "Sparrow"
+          ],
+          "answer": [
+            "Peacock"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which bird can talk like us?",
+          "options": [
+            "Parrot",
+            "Crow",
+            "Owl",
+            "Duck"
+          ],
+          "answer": [
+            "Parrot"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which bird can see at night?",
+          "options": [
+            "Owl",
+            "Hen",
+            "Sparrow",
+            "Pigeon"
+          ],
+          "answer": [
+            "Owl"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which bird can swim?",
+          "options": [
+            "Duck",
+            "Crow",
+            "Parrot",
+            "Eagle"
+          ],
+          "answer": [
+            "Duck"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which bird is black and says caw-caw?",
+          "options": [
+            "Crow",
+            "Parrot",
+            "Peacock",
+            "Swan"
+          ],
+          "answer": [
+            "Crow"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which bird gives us eggs?",
+          "options": [
+            "Hen",
+            "Owl",
+            "Crow",
+            "Eagle"
+          ],
+          "answer": [
+            "Hen"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Birds live in a ____.",
+          "options": [
+            "nest",
+            "den",
+            "kennel",
+            "stable"
+          ],
+          "answer": [
+            "nest"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Birds have ____ to fly.",
+          "options": [
+            "wings",
+            "fins",
+            "horns",
+            "tails only"
+          ],
+          "answer": [
+            "wings"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which bird cannot fly?",
+          "options": [
+            "Ostrich",
+            "Parrot",
+            "Sparrow",
+            "Crow"
+          ],
+          "answer": [
+            "Ostrich"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "A parrot is ____ in colour.",
+          "answer": [
+            "green"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "Birds have two legs.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "A peacock lives in water.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colours-and-shapes",
+      "number": 6,
+      "title": "Colours and Shapes",
+      "unit": "The World Around Us",
+      "icon": "🎨",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The colour of the sky is ____.",
+          "options": [
+            "blue",
+            "red",
+            "black",
+            "brown"
+          ],
+          "answer": [
+            "blue"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The colour of grass is ____.",
+          "options": [
+            "green",
+            "pink",
+            "white",
+            "orange"
+          ],
+          "answer": [
+            "green"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The colour of milk is ____.",
+          "options": [
+            "white",
+            "yellow",
+            "blue",
+            "green"
+          ],
+          "answer": [
+            "white"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The colour of the sun is ____.",
+          "options": [
+            "yellow",
+            "green",
+            "purple",
+            "black"
+          ],
+          "answer": [
+            "yellow"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A ball is ____ in shape.",
+          "options": [
+            "round",
+            "square",
+            "triangle",
+            "flat"
+          ],
+          "answer": [
+            "round"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which shape has 3 sides?",
+          "options": [
+            "Triangle",
+            "Square",
+            "Circle",
+            "Rectangle"
+          ],
+          "answer": [
+            "Triangle"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which shape has 4 equal sides?",
+          "options": [
+            "Square",
+            "Triangle",
+            "Circle",
+            "Oval"
+          ],
+          "answer": [
+            "Square"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A wheel is shaped like a ____.",
+          "options": [
+            "circle",
+            "triangle",
+            "square",
+            "star"
+          ],
+          "answer": [
+            "circle"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Red and yellow mixed together make ____.",
+          "options": [
+            "orange",
+            "green",
+            "purple",
+            "black"
+          ],
+          "answer": [
+            "orange"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Blue and yellow mixed together make ____.",
+          "options": [
+            "green",
+            "orange",
+            "pink",
+            "brown"
+          ],
+          "answer": [
+            "green"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "A rainbow has ____ colours.",
+          "answer": [
+            "7",
+            "seven"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "A circle has corners.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "our-helpers",
+      "number": 7,
+      "title": "Our Helpers",
+      "unit": "The World Around Us",
+      "icon": "👩‍⚕️",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who treats us when we are sick?",
+          "options": [
+            "Doctor",
+            "Cobbler",
+            "Tailor",
+            "Farmer"
+          ],
+          "answer": [
+            "Doctor"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who grows food for us?",
+          "options": [
+            "Farmer",
+            "Postman",
+            "Barber",
+            "Driver"
+          ],
+          "answer": [
+            "Farmer"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who brings our letters?",
+          "options": [
+            "Postman",
+            "Teacher",
+            "Cook",
+            "Painter"
+          ],
+          "answer": [
+            "Postman"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who teaches us in school?",
+          "options": [
+            "Teacher",
+            "Doctor",
+            "Carpenter",
+            "Guard"
+          ],
+          "answer": [
+            "Teacher"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who stitches our clothes?",
+          "options": [
+            "Tailor",
+            "Cobbler",
+            "Barber",
+            "Milkman"
+          ],
+          "answer": [
+            "Tailor"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who mends our shoes?",
+          "options": [
+            "Cobbler",
+            "Tailor",
+            "Potter",
+            "Baker"
+          ],
+          "answer": [
+            "Cobbler"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who makes tables and chairs from wood?",
+          "options": [
+            "Carpenter",
+            "Potter",
+            "Farmer",
+            "Doctor"
+          ],
+          "answer": [
+            "Carpenter"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who puts out a fire?",
+          "options": [
+            "Firefighter",
+            "Postman",
+            "Cook",
+            "Teacher"
+          ],
+          "answer": [
+            "Firefighter"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who keeps us safe and catches thieves?",
+          "options": [
+            "Police officer",
+            "Barber",
+            "Tailor",
+            "Painter"
+          ],
+          "answer": [
+            "Police officer"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who cuts our hair?",
+          "options": [
+            "Barber",
+            "Cobbler",
+            "Carpenter",
+            "Farmer"
+          ],
+          "answer": [
+            "Barber"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "A ____ makes pots from clay.",
+          "answer": [
+            "potter"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "We should say thank you to our helpers.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "number": 8,
+      "title": "Means of Transport",
+      "unit": "The World Around Us",
+      "icon": "🚌",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which one flies in the sky?",
+          "options": [
+            "Aeroplane",
+            "Bus",
+            "Ship",
+            "Train"
+          ],
+          "answer": [
+            "Aeroplane"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which one moves on water?",
+          "options": [
+            "Ship",
+            "Car",
+            "Bus",
+            "Cycle"
+          ],
+          "answer": [
+            "Ship"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which one runs on rails (tracks)?",
+          "options": [
+            "Train",
+            "Boat",
+            "Scooter",
+            "Aeroplane"
+          ],
+          "answer": [
+            "Train"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which one has two wheels?",
+          "options": [
+            "Bicycle",
+            "Car",
+            "Bus",
+            "Truck"
+          ],
+          "answer": [
+            "Bicycle"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which one has three wheels?",
+          "options": [
+            "Auto-rickshaw",
+            "Bicycle",
+            "Car",
+            "Truck"
+          ],
+          "answer": [
+            "Auto-rickshaw"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Find the odd one out",
+          "text": "Find the odd one out.",
+          "options": [
+            "Ship",
+            "Bus",
+            "Car",
+            "Scooter"
+          ],
+          "answer": [
+            "Ship"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Find the odd one out",
+          "text": "Find the odd one out.",
+          "options": [
+            "Train",
+            "Aeroplane",
+            "Helicopter",
+            "Jet"
+          ],
+          "answer": [
+            "Train"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A red traffic light means ____.",
+          "options": [
+            "stop",
+            "go",
+            "run",
+            "wait and go"
+          ],
+          "answer": [
+            "stop"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "A green traffic light means ____.",
+          "options": [
+            "go",
+            "stop",
+            "sleep",
+            "turn back"
+          ],
+          "answer": [
+            "go"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should cross the road at the ____.",
+          "options": [
+            "zebra crossing",
+            "middle of the road",
+            "corner running",
+            "bus stop"
+          ],
+          "answer": [
+            "zebra crossing"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "A ____ traffic light means get ready.",
+          "answer": [
+            "yellow"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "A boat moves on land.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "days-months-seasons",
+      "number": 9,
+      "title": "Days, Months and Seasons",
+      "unit": "Time and Weather",
+      "icon": "📅",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Name it",
+          "text": "How many days are there in a week?",
+          "options": [
+            "7",
+            "5",
+            "10",
+            "12"
+          ],
+          "answer": [
+            "7"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Name it",
+          "text": "How many months are there in a year?",
+          "options": [
+            "12",
+            "7",
+            "10",
+            "30"
+          ],
+          "answer": [
+            "12"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which day comes after Monday?",
+          "options": [
+            "Tuesday",
+            "Sunday",
+            "Friday",
+            "Wednesday"
+          ],
+          "answer": [
+            "Tuesday"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which day is a holiday for most schools?",
+          "options": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": [
+            "Sunday"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which is the first month of the year?",
+          "options": [
+            "January",
+            "March",
+            "December",
+            "June"
+          ],
+          "answer": [
+            "January"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which is the last month of the year?",
+          "options": [
+            "December",
+            "January",
+            "October",
+            "May"
+          ],
+          "answer": [
+            "December"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "In which season do we wear sweaters?",
+          "options": [
+            "Winter",
+            "Summer",
+            "Rainy",
+            "Spring"
+          ],
+          "answer": [
+            "Winter"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "In which season do we use an umbrella and raincoat?",
+          "options": [
+            "Rainy",
+            "Winter",
+            "Summer",
+            "Spring"
+          ],
+          "answer": [
+            "Rainy"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "In which season is it very hot?",
+          "options": [
+            "Summer",
+            "Winter",
+            "Rainy",
+            "Spring"
+          ],
+          "answer": [
+            "Summer"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "The day before Saturday is ____.",
+          "answer": [
+            "friday"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "The month after January is ____.",
+          "answer": [
+            "february"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "The sun shines at night.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "False"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "festivals",
+      "number": 10,
+      "title": "Festivals of India",
+      "unit": "Our Country",
+      "icon": "🪔",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which festival is called the festival of lights?",
+          "options": [
+            "Diwali",
+            "Holi",
+            "Christmas",
+            "Eid"
+          ],
+          "answer": [
+            "Diwali"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which festival is called the festival of colours?",
+          "options": [
+            "Holi",
+            "Diwali",
+            "Onam",
+            "Lohri"
+          ],
+          "answer": [
+            "Holi"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "On which festival do we decorate a Christmas tree?",
+          "options": [
+            "Christmas",
+            "Diwali",
+            "Holi",
+            "Pongal"
+          ],
+          "answer": [
+            "Christmas"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "On which festival do sisters tie rakhi on their brothers' wrists?",
+          "options": [
+            "Raksha Bandhan",
+            "Diwali",
+            "Eid",
+            "Christmas"
+          ],
+          "answer": [
+            "Raksha Bandhan"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which festival do we celebrate by eating sweet sewaiyan and hugging friends?",
+          "options": [
+            "Eid",
+            "Holi",
+            "Lohri",
+            "Onam"
+          ],
+          "answer": [
+            "Eid"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "On Diwali we light ____.",
+          "options": [
+            "diyas",
+            "kites",
+            "rakhis",
+            "trees"
+          ],
+          "answer": [
+            "diyas"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Gurupurab is the festival of the ____.",
+          "options": [
+            "Sikhs",
+            "farmers only",
+            "birds",
+            "doctors"
+          ],
+          "answer": [
+            "Sikhs"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our Independence Day is on ____.",
+          "options": [
+            "15 August",
+            "26 January",
+            "2 October",
+            "25 December"
+          ],
+          "answer": [
+            "15 August"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our Republic Day is on ____.",
+          "options": [
+            "26 January",
+            "15 August",
+            "14 November",
+            "1 May"
+          ],
+          "answer": [
+            "26 January"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Children's Day is on ____.",
+          "options": [
+            "14 November",
+            "15 August",
+            "5 September",
+            "2 October"
+          ],
+          "answer": [
+            "14 November"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "Christmas is on 25 ____.",
+          "answer": [
+            "december"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "Festivals bring joy and happiness.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "our-country",
+      "number": 11,
+      "title": "Our Country India",
+      "unit": "Our Country",
+      "icon": "🇮🇳",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The name of our country is ____.",
+          "options": [
+            "India",
+            "Nepal",
+            "China",
+            "Japan"
+          ],
+          "answer": [
+            "India"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The capital of India is ____.",
+          "options": [
+            "New Delhi",
+            "Mumbai",
+            "Kolkata",
+            "Chennai"
+          ],
+          "answer": [
+            "New Delhi"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our national animal is the ____.",
+          "options": [
+            "tiger",
+            "lion",
+            "elephant",
+            "cow"
+          ],
+          "answer": [
+            "tiger"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our national flower is the ____.",
+          "options": [
+            "lotus",
+            "rose",
+            "sunflower",
+            "lily"
+          ],
+          "answer": [
+            "lotus"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our national fruit is the ____.",
+          "options": [
+            "mango",
+            "apple",
+            "banana",
+            "orange"
+          ],
+          "answer": [
+            "mango"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our national bird is the ____.",
+          "options": [
+            "peacock",
+            "parrot",
+            "crow",
+            "pigeon"
+          ],
+          "answer": [
+            "peacock"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "How many colours are there in our national flag?",
+          "options": [
+            "3",
+            "2",
+            "4",
+            "5"
+          ],
+          "answer": [
+            "3"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "The wheel in the middle of our flag is the ____.",
+          "options": [
+            "Ashoka Chakra",
+            "sun",
+            "moon",
+            "star"
+          ],
+          "answer": [
+            "Ashoka Chakra"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our national song is ____.",
+          "options": [
+            "Vande Mataram",
+            "Jana Gana Mana",
+            "Twinkle Twinkle",
+            "Happy Birthday"
+          ],
+          "answer": [
+            "Vande Mataram"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Our national anthem is ____.",
+          "options": [
+            "Jana Gana Mana",
+            "Vande Mataram",
+            "Saare Jahan Se Achha",
+            "Ek Do Teen"
+          ],
+          "answer": [
+            "Jana Gana Mana"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Who is called the Father of the Nation?",
+          "options": [
+            "Mahatma Gandhi",
+            "Jawaharlal Nehru",
+            "Bhagat Singh",
+            "Subhas Chandra Bose"
+          ],
+          "answer": [
+            "Mahatma Gandhi"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "The top colour of our flag is ____.",
+          "answer": [
+            "saffron",
+            "kesari"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "The middle colour of our flag is white.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "good-habits-and-safety",
+      "number": 12,
+      "title": "Good Habits and Safety",
+      "unit": "Healthy and Safe",
+      "icon": "🪥",
+      "questions": [
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should brush our teeth ____.",
+          "options": [
+            "twice a day",
+            "once a week",
+            "never",
+            "once a month"
+          ],
+          "answer": [
+            "twice a day"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should wash our hands ____ eating.",
+          "options": [
+            "before",
+            "never",
+            "only after sleeping",
+            "without soap"
+          ],
+          "answer": [
+            "before"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should take a bath ____.",
+          "options": [
+            "every day",
+            "once a month",
+            "never",
+            "once a year"
+          ],
+          "answer": [
+            "every day"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which is a good habit?",
+          "options": [
+            "Throwing litter in the dustbin",
+            "Shouting in class",
+            "Wasting water",
+            "Plucking flowers"
+          ],
+          "answer": [
+            "Throwing litter in the dustbin"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "Which is a bad habit?",
+          "options": [
+            "Biting nails",
+            "Sleeping on time",
+            "Eating fruits",
+            "Saying sorry"
+          ],
+          "answer": [
+            "Biting nails"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should not play with ____.",
+          "options": [
+            "fire and matchsticks",
+            "a ball",
+            "blocks",
+            "friends"
+          ],
+          "answer": [
+            "fire and matchsticks"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should not touch electric ____.",
+          "options": [
+            "switches with wet hands",
+            "books",
+            "toys",
+            "pencils"
+          ],
+          "answer": [
+            "switches with wet hands"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should not take sweets from ____.",
+          "options": [
+            "strangers",
+            "mother",
+            "father",
+            "grandmother"
+          ],
+          "answer": [
+            "strangers"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "We should cut our nails ____.",
+          "options": [
+            "every week",
+            "never",
+            "once a year",
+            "with teeth"
+          ],
+          "answer": [
+            "every week"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. Choose the correct answer",
+          "text": "When someone helps us we say ____.",
+          "options": [
+            "thank you",
+            "go away",
+            "nothing",
+            "no"
+          ],
+          "answer": [
+            "thank you"
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Fill in the blank",
+          "text": "When we make a mistake we say ____.",
+          "answer": [
+            "sorry"
+          ]
+        },
+        {
+          "type": "mcq",
+          "section": "Q. True or False",
+          "text": "We should cover our mouth when we sneeze.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ]
+        }
+      ]
+    }
+  ]
+}
