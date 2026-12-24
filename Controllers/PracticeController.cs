@@ -21,14 +21,16 @@ public class PracticeController(QuestionBankService bank) : Controller
         var subject = bank.GetSubject(subjectId);
         var chapter = subject is null ? null : bank.GetChapter(subject, chapterId);
         if (subject is null || chapter is null) return NotFound();
-        if (chapter.Lesson is null) return RedirectToAction(nameof(Test), new { subjectId, chapterId });
+        if (chapter.Lesson is null && !subject.LearnOnly) return RedirectToAction(nameof(Test), new { subjectId, chapterId });
+        if (chapter.Lesson is null) return NotFound();
 
         return View(new LearnViewModel
         {
             Subject = subject,
             Chapter = chapter,
             Lesson = chapter.Lesson,
-            TryIt = bank.BuildTryIt(chapter),
+            TryIt = bank.BuildTryIt(chapter, subject.LearnOnly ? 5 : 3),
+            NextChapter = subject.Chapters.SkipWhile(c => c != chapter).Skip(1).FirstOrDefault(),
         });
     }
 
@@ -38,6 +40,7 @@ public class PracticeController(QuestionBankService bank) : Controller
         var subject = bank.GetSubject(subjectId);
         var chapter = subject is null ? null : bank.GetChapter(subject, chapterId);
         if (subject is null || chapter is null) return NotFound();
+        if (subject.LearnOnly) return RedirectToAction(nameof(Learn), new { subjectId, chapterId });
 
         return View(new TestViewModel
         {
@@ -54,6 +57,7 @@ public class PracticeController(QuestionBankService bank) : Controller
         var subject = bank.GetSubject(subjectId);
         var chapter = subject is null ? null : bank.GetChapter(subject, chapterId);
         if (subject is null || chapter is null) return NotFound();
+        if (subject.LearnOnly) return RedirectToAction(nameof(Learn), new { subjectId, chapterId });
 
         var items = form.Keys
             .Distinct()

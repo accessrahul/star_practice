@@ -14,6 +14,9 @@ public class Subject
 
     /// <summary>Voice used by the Listen button, e.g. "en-IN" or "hi-IN".</summary>
     public string SpeechLang { get; set; } = "en-IN";
+
+    /// <summary>True for subjects that only have Learn lessons (no Practice tests), e.g. GK.</summary>
+    public bool LearnOnly { get; set; }
     public List<Chapter> Chapters { get; set; } = new();
 }
 
@@ -24,6 +27,8 @@ public class Chapter
     public string Title { get; set; } = "";
     public string? Unit { get; set; }
     public string Icon { get; set; } = "";
+    /// <summary>Optional read-aloud language for this chapter (e.g. "hi-IN"); falls back to the subject's.</summary>
+    public string? SpeechLang { get; set; }
     public List<Question> Questions { get; set; } = new();
 
     /// <summary>Attached at load time from Data/Lessons/{subject}.json; null if the chapter has no lesson yet.</summary>

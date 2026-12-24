@@ -27,6 +27,78 @@
           ]
         },
         {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "We see with our ____.",
+              "a": "eyes"
+            },
+            {
+              "q": "We hear with our ____.",
+              "a": "ears"
+            },
+            {
+              "q": "We smell with our ____.",
+              "a": "nose"
+            },
+            {
+              "q": "We taste with our ____.",
+              "a": "tongue"
+            },
+            {
+              "q": "We walk with our ____.",
+              "a": "legs"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "How many fingers are there on one hand?",
+              "a": "5"
+            },
+            {
+              "q": "How many eyes do we have?",
+              "a": "2"
+            },
+            {
+              "q": "We feel hot and cold with our ____.",
+              "a": "skin"
+            },
+            {
+              "q": "We chew food with our ____.",
+              "a": "Teeth"
+            },
+            {
+              "q": "We have ____ ears.",
+              "a": "2"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "We hear with our eyes.",
+              "a": "False"
+            },
+            {
+              "q": "We have one nose.",
+              "a": "True"
+            }
+          ]
+        },
+        {
           "type": "match",
           "emoji": "🧩",
           "title": "Body part and its job",
@@ -89,6 +161,74 @@
           "pictures": "👨👩👧   👴👵👨👩👦👧👨👩"
         },
         {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "My father's father is my ____.",
+              "a": "grandfather"
+            },
+            {
+              "q": "My father's mother is my ____.",
+              "a": "grandmother"
+            },
+            {
+              "q": "My mother's mother is my ____.",
+              "a": "nani"
+            },
+            {
+              "q": "My father's brother is my ____.",
+              "a": "uncle (chacha)"
+            },
+            {
+              "q": "A family with mother, father and children is a ____ family.",
+              "a": "small"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "A family with grandparents, uncles and aunts living together is a ____ family.",
+              "a": "joint"
+            },
+            {
+              "q": "We should ____ our elders.",
+              "a": "respect"
+            },
+            {
+              "q": "My mother's brother is my ____.",
+              "a": "Mama"
+            },
+            {
+              "q": "My father's sister is my ____.",
+              "a": "Bua"
+            },
+            {
+              "q": "We should help our family members.",
+              "a": "True"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "My mother's father is my dada.",
+              "a": "False"
+            }
+          ]
+        },
+        {
           "type": "match",
           "emoji": "🧩",
           "title": "Who is who?",
@@ -141,6 +281,78 @@
           "title": "Vegetables",
           "text": "Vegetables make us strong.\nSome grow under the ground, like potato and carrot.\nSome are green leaves, like spinach.",
           "pictures": "🥕🥔🍅🧅🥦🥬"
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which is the king of fruits?",
+              "a": "Mango"
+            },
+            {
+              "q": "Which fruit is yellow and long?",
+              "a": "Banana"
+            },
+            {
+              "q": "Which vegetable is orange and long?",
+              "a": "Carrot"
+            },
+            {
+              "q": "Which vegetable grows under the ground?",
+              "a": "Potato"
+            },
+            {
+              "q": "Which fruit is red and round?",
+              "a": "Apple"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Find the odd one out.",
+              "a": "Carrot"
+            },
+            {
+              "q": "Find the odd one out.",
+              "a": "Grapes"
+            },
+            {
+              "q": "Which vegetable makes our eyes water when we cut it?",
+              "a": "Onion"
+            },
+            {
+              "q": "Which fruit has a hard green shell and sweet water inside?",
+              "a": "Coconut"
+            },
+            {
+              "q": "Spinach is a ____ leafy vegetable.",
+              "a": "Green"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Fruits and vegetables keep us healthy.",
+              "a": "True"
+            },
+            {
+              "q": "Tomato is blue in colour.",
+              "a": "False"
+            }
+          ]
         },
         {
           "type": "match",
@@ -225,6 +437,86 @@
           ]
         },
         {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which animal gives us milk?",
+              "a": "Cow"
+            },
+            {
+              "q": "Which animal is the king of the jungle?",
+              "a": "Lion"
+            },
+            {
+              "q": "Which is the biggest land animal?",
+              "a": "Elephant"
+            },
+            {
+              "q": "Which animal guards our house?",
+              "a": "Dog"
+            },
+            {
+              "q": "Which animal is called the ship of the desert?",
+              "a": "Camel"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "A lion lives in a ____.",
+              "a": "den"
+            },
+            {
+              "q": "A dog lives in a ____.",
+              "a": "kennel"
+            },
+            {
+              "q": "A horse lives in a ____.",
+              "a": "stable"
+            },
+            {
+              "q": "The young one of a cat is a ____.",
+              "a": "kitten"
+            },
+            {
+              "q": "The young one of a dog is a ____.",
+              "a": "puppy"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "A cow says ____.",
+              "a": "moo"
+            },
+            {
+              "q": "Find the odd one out.",
+              "a": "Tiger"
+            },
+            {
+              "q": "A cat says ____.",
+              "a": "Meow"
+            },
+            {
+              "q": "A fish lives in water.",
+              "a": "True"
+            }
+          ]
+        },
+        {
           "type": "match",
           "emoji": "🧩",
           "title": "Mother and baby",
@@ -302,6 +594,78 @@
           "title": "Our national bird",
           "text": "The peacock is the national bird of India.\nIt dances in the rain with its colourful feathers.",
           "pictures": "🦚🌧️"
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which is our national bird?",
+              "a": "Peacock"
+            },
+            {
+              "q": "Which bird can talk like us?",
+              "a": "Parrot"
+            },
+            {
+              "q": "Which bird can see at night?",
+              "a": "Owl"
+            },
+            {
+              "q": "Which bird can swim?",
+              "a": "Duck"
+            },
+            {
+              "q": "Which bird is black and says caw-caw?",
+              "a": "Crow"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which bird gives us eggs?",
+              "a": "Hen"
+            },
+            {
+              "q": "Birds live in a ____.",
+              "a": "nest"
+            },
+            {
+              "q": "Birds have ____ to fly.",
+              "a": "wings"
+            },
+            {
+              "q": "Which bird cannot fly?",
+              "a": "Ostrich"
+            },
+            {
+              "q": "A parrot is ____ in colour.",
+              "a": "Green"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Birds have two legs.",
+              "a": "True"
+            },
+            {
+              "q": "A peacock lives in water.",
+              "a": "False"
+            }
+          ]
         },
         {
           "type": "match",
@@ -386,6 +750,78 @@
           ]
         },
         {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "The colour of the sky is ____.",
+              "a": "blue"
+            },
+            {
+              "q": "The colour of grass is ____.",
+              "a": "green"
+            },
+            {
+              "q": "The colour of milk is ____.",
+              "a": "white"
+            },
+            {
+              "q": "The colour of the sun is ____.",
+              "a": "yellow"
+            },
+            {
+              "q": "A ball is ____ in shape.",
+              "a": "round"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which shape has 3 sides?",
+              "a": "Triangle"
+            },
+            {
+              "q": "Which shape has 4 equal sides?",
+              "a": "Square"
+            },
+            {
+              "q": "A wheel is shaped like a ____.",
+              "a": "circle"
+            },
+            {
+              "q": "Red and yellow mixed together make ____.",
+              "a": "orange"
+            },
+            {
+              "q": "Blue and yellow mixed together make ____.",
+              "a": "green"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "A rainbow has ____ colours.",
+              "a": "7"
+            },
+            {
+              "q": "A circle has corners.",
+              "a": "False"
+            }
+          ]
+        },
+        {
           "type": "match",
           "emoji": "🧩",
           "title": "Shape of things",
@@ -448,6 +884,78 @@
             {
               "q": "Firefighter 👨‍🚒",
               "a": "puts out fire"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who treats us when we are sick?",
+              "a": "Doctor"
+            },
+            {
+              "q": "Who grows food for us?",
+              "a": "Farmer"
+            },
+            {
+              "q": "Who brings our letters?",
+              "a": "Postman"
+            },
+            {
+              "q": "Who teaches us in school?",
+              "a": "Teacher"
+            },
+            {
+              "q": "Who stitches our clothes?",
+              "a": "Tailor"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who mends our shoes?",
+              "a": "Cobbler"
+            },
+            {
+              "q": "Who makes tables and chairs from wood?",
+              "a": "Carpenter"
+            },
+            {
+              "q": "Who puts out a fire?",
+              "a": "Firefighter"
+            },
+            {
+              "q": "Who keeps us safe and catches thieves?",
+              "a": "Police officer"
+            },
+            {
+              "q": "Who cuts our hair?",
+              "a": "Barber"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "A ____ makes pots from clay.",
+              "a": "Potter"
+            },
+            {
+              "q": "We should say thank you to our helpers.",
+              "a": "True"
             }
           ]
         },
@@ -539,6 +1047,78 @@
           "pictures": "🔴🟡🟢"
         },
         {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which one flies in the sky?",
+              "a": "Aeroplane"
+            },
+            {
+              "q": "Which one moves on water?",
+              "a": "Ship"
+            },
+            {
+              "q": "Which one runs on rails (tracks)?",
+              "a": "Train"
+            },
+            {
+              "q": "Which one has two wheels?",
+              "a": "Bicycle"
+            },
+            {
+              "q": "Which one has three wheels?",
+              "a": "Auto-rickshaw"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Find the odd one out.",
+              "a": "Ship"
+            },
+            {
+              "q": "Find the odd one out.",
+              "a": "Train"
+            },
+            {
+              "q": "A red traffic light means ____.",
+              "a": "stop"
+            },
+            {
+              "q": "A green traffic light means ____.",
+              "a": "go"
+            },
+            {
+              "q": "We should cross the road at the ____.",
+              "a": "zebra crossing"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "A ____ traffic light means get ready.",
+              "a": "Yellow"
+            },
+            {
+              "q": "A boat moves on land.",
+              "a": "False"
+            }
+          ]
+        },
+        {
           "type": "match",
           "emoji": "🧩",
           "title": "Where does it move?",
@@ -607,6 +1187,78 @@
           "title": "Seasons",
           "text": "Summer → hot ☀️\nRainy → rain 🌧️\nWinter → cold ❄️\nSpring → flowers 🌸",
           "pictures": "☀️🌧️❄️🌸"
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "How many days are there in a week?",
+              "a": "7"
+            },
+            {
+              "q": "How many months are there in a year?",
+              "a": "12"
+            },
+            {
+              "q": "Which day comes after Monday?",
+              "a": "Tuesday"
+            },
+            {
+              "q": "Which day is a holiday for most schools?",
+              "a": "Sunday"
+            },
+            {
+              "q": "Which is the first month of the year?",
+              "a": "January"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which is the last month of the year?",
+              "a": "December"
+            },
+            {
+              "q": "In which season do we wear sweaters?",
+              "a": "Winter"
+            },
+            {
+              "q": "In which season do we use an umbrella and raincoat?",
+              "a": "Rainy"
+            },
+            {
+              "q": "In which season is it very hot?",
+              "a": "Summer"
+            },
+            {
+              "q": "The day before Saturday is ____.",
+              "a": "Friday"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "The month after January is ____.",
+              "a": "February"
+            },
+            {
+              "q": "The sun shines at night.",
+              "a": "False"
+            }
+          ]
         },
         {
           "type": "match",
@@ -683,6 +1335,78 @@
           "title": "National festivals",
           "text": "Independence Day → 15 August\nRepublic Day → 26 January\nGandhi Jayanti → 2 October",
           "pictures": "🇮🇳"
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Which festival is called the festival of lights?",
+              "a": "Diwali"
+            },
+            {
+              "q": "Which festival is called the festival of colours?",
+              "a": "Holi"
+            },
+            {
+              "q": "On which festival do we decorate a Christmas tree?",
+              "a": "Christmas"
+            },
+            {
+              "q": "On which festival do sisters tie rakhi on their brothers' wrists?",
+              "a": "Raksha Bandhan"
+            },
+            {
+              "q": "Which festival do we celebrate by eating sweet sewaiyan and hugging friends?",
+              "a": "Eid"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "On Diwali we light ____.",
+              "a": "diyas"
+            },
+            {
+              "q": "Gurupurab is the festival of the ____.",
+              "a": "Sikhs"
+            },
+            {
+              "q": "Our Independence Day is on ____.",
+              "a": "15 August"
+            },
+            {
+              "q": "Our Republic Day is on ____.",
+              "a": "26 January"
+            },
+            {
+              "q": "Children's Day is on ____.",
+              "a": "14 November"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Christmas is on 25 ____.",
+              "a": "December"
+            },
+            {
+              "q": "Festivals bring joy and happiness.",
+              "a": "True"
+            }
+          ]
         },
         {
           "type": "match",
@@ -765,6 +1489,82 @@
           ]
         },
         {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "The name of our country is ____.",
+              "a": "India"
+            },
+            {
+              "q": "The capital of India is ____.",
+              "a": "New Delhi"
+            },
+            {
+              "q": "Our national animal is the ____.",
+              "a": "tiger"
+            },
+            {
+              "q": "Our national flower is the ____.",
+              "a": "lotus"
+            },
+            {
+              "q": "Our national fruit is the ____.",
+              "a": "mango"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Our national bird is the ____.",
+              "a": "peacock"
+            },
+            {
+              "q": "How many colours are there in our national flag?",
+              "a": "3"
+            },
+            {
+              "q": "The wheel in the middle of our flag is the ____.",
+              "a": "Ashoka Chakra"
+            },
+            {
+              "q": "Our national song is ____.",
+              "a": "Vande Mataram"
+            },
+            {
+              "q": "Our national anthem is ____.",
+              "a": "Jana Gana Mana"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "Who is called the Father of the Nation?",
+              "a": "Mahatma Gandhi"
+            },
+            {
+              "q": "The top colour of our flag is ____.",
+              "a": "Saffron"
+            },
+            {
+              "q": "The middle colour of our flag is white.",
+              "a": "True"
+            }
+          ]
+        },
+        {
           "type": "match",
           "emoji": "🧩",
           "title": "Our national symbols",
@@ -829,6 +1629,78 @@
           "pictures": "🔥🚫   ⚡🚫"
         },
         {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (1)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "We should brush our teeth ____.",
+              "a": "twice a day"
+            },
+            {
+              "q": "We should wash our hands ____ eating.",
+              "a": "before"
+            },
+            {
+              "q": "We should take a bath ____.",
+              "a": "every day"
+            },
+            {
+              "q": "Which is a good habit?",
+              "a": "Throwing litter in the dustbin"
+            },
+            {
+              "q": "Which is a bad habit?",
+              "a": "Biting nails"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (2)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "We should not play with ____.",
+              "a": "fire and matchsticks"
+            },
+            {
+              "q": "We should not touch electric ____.",
+              "a": "switches with wet hands"
+            },
+            {
+              "q": "We should not take sweets from ____.",
+              "a": "strangers"
+            },
+            {
+              "q": "We should cut our nails ____.",
+              "a": "every week"
+            },
+            {
+              "q": "When someone helps us we say ____.",
+              "a": "thank you"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "Questions and answers (3)",
+          "text": "Read the question, think, then tap to see the answer.",
+          "examples": [
+            {
+              "q": "When we make a mistake we say ____.",
+              "a": "Sorry"
+            },
+            {
+              "q": "We should cover our mouth when we sneeze.",
+              "a": "True"
+            }
+          ]
+        },
+        {
           "type": "match",
           "emoji": "🧩",
           "title": "Good habit or not?",
@@ -865,6 +1737,1910 @@
             "before",
             "eating."
           ]
+        }
+      ]
+    },
+    "hamara-desh-bharat": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🇮🇳",
+          "title": "हमारा देश भारत",
+          "text": "भारत एशिया महाद्वीप में है।\nराजधानी: नई दिल्ली\n28 राज्य और 8 केंद्र शासित प्रदेश",
+          "pictures": "🇮🇳"
+        },
+        {
+          "type": "info",
+          "emoji": "🏳️",
+          "title": "राष्ट्रीय ध्वज — तिरंगा",
+          "text": "केसरिया, सफ़ेद और हरा रंग।\nबीच में 24 तीलियों वाला अशोक चक्र।",
+          "pictures": "🟧⬜🟩"
+        },
+        {
+          "type": "info",
+          "emoji": "🎵",
+          "title": "गान और गीत",
+          "text": "राष्ट्रीय गान: जन-गण-मन (रवींद्रनाथ टैगोर)\nराष्ट्रीय गीत: वंदे मातरम् (बंकिम चंद्र चटर्जी)\nराष्ट्रीय चिह्न: अशोक स्तंभ (सारनाथ) — सत्यमेव जयते"
+        },
+        {
+          "type": "info",
+          "emoji": "🐯",
+          "title": "राष्ट्रीय प्रतीक",
+          "pictures": "🐯 🦚 🪷 🌳 🥭 🐬",
+          "examples": [
+            {
+              "q": "राष्ट्रीय पशु",
+              "a": "बाघ"
+            },
+            {
+              "q": "राष्ट्रीय पक्षी",
+              "a": "मोर"
+            },
+            {
+              "q": "राष्ट्रीय पुष्प",
+              "a": "कमल"
+            },
+            {
+              "q": "राष्ट्रीय वृक्ष",
+              "a": "बरगद"
+            },
+            {
+              "q": "राष्ट्रीय फल",
+              "a": "आम"
+            },
+            {
+              "q": "राष्ट्रीय नदी",
+              "a": "गंगा"
+            },
+            {
+              "q": "राष्ट्रीय जलीय जीव",
+              "a": "गंगा डॉल्फ़िन"
+            },
+            {
+              "q": "राष्ट्रीय मुद्रा",
+              "a": "भारतीय रुपया ₹"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "📅",
+          "title": "महत्वपूर्ण दिन",
+          "text": "स्वतंत्रता दिवस: 15 अगस्त (1947)\nगणतंत्र दिवस: 26 जनवरी (1950)\nगांधी जयंती: 2 अक्टूबर"
+        },
+        {
+          "type": "info",
+          "emoji": "🏛️",
+          "title": "भारत के प्रमुख तथ्य",
+          "examples": [
+            {
+              "q": "प्रथम राष्ट्रपति",
+              "a": "डॉ. राजेंद्र प्रसाद"
+            },
+            {
+              "q": "प्रथम प्रधानमंत्री",
+              "a": "पं. जवाहरलाल नेहरू"
+            },
+            {
+              "q": "सबसे बड़ा राज्य (क्षेत्रफल)",
+              "a": "राजस्थान"
+            },
+            {
+              "q": "सबसे छोटा राज्य",
+              "a": "गोवा"
+            },
+            {
+              "q": "सबसे बड़ा राज्य (जनसंख्या)",
+              "a": "उत्तर प्रदेश"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (1)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "भारत का राष्ट्रीय ध्वज क्या है?",
+              "a": "तिरंगा"
+            },
+            {
+              "q": "भारत का राष्ट्रीय चिह्न क्या है?",
+              "a": "अशोक स्तंभ"
+            },
+            {
+              "q": "भारत का राष्ट्रीय गान क्या है?",
+              "a": "जन-गण-मन"
+            },
+            {
+              "q": "भारत का राष्ट्रीय गीत क्या है?",
+              "a": "वंदे मातरम्"
+            },
+            {
+              "q": "भारत का राष्ट्रीय पशु क्या है?",
+              "a": "बाघ"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (2)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "भारत का राष्ट्रीय पक्षी क्या है?",
+              "a": "मोर"
+            },
+            {
+              "q": "भारत का राष्ट्रीय पुष्प क्या है?",
+              "a": "कमल"
+            },
+            {
+              "q": "भारत का राष्ट्रीय वृक्ष क्या है?",
+              "a": "बरगद"
+            },
+            {
+              "q": "भारत का राष्ट्रीय फल क्या है?",
+              "a": "आम"
+            },
+            {
+              "q": "भारत का राष्ट्रीय नदी क्या है?",
+              "a": "गंगा"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (3)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "भारत का राष्ट्रीय जलीय जीव क्या है?",
+              "a": "गंगा डॉल्फ़िन"
+            },
+            {
+              "q": "भारत की राष्ट्रीय मुद्रा क्या है?",
+              "a": "भारतीय रुपया (₹)"
+            },
+            {
+              "q": "भारत किस महाद्वीप में स्थित है?",
+              "a": "एशिया"
+            },
+            {
+              "q": "भारत की राजधानी क्या है?",
+              "a": "नई दिल्ली"
+            },
+            {
+              "q": "भारत में कुल कितने राज्य हैं?",
+              "a": "28"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (4)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "भारत में कितने केंद्र शासित प्रदेश हैं?",
+              "a": "8"
+            },
+            {
+              "q": "अशोक चक्र में कितनी तीलियाँ होती हैं?",
+              "a": "24"
+            },
+            {
+              "q": "तिरंगे में कौन-से तीन रंग हैं?",
+              "a": "केसरिया, सफ़ेद और हरा"
+            },
+            {
+              "q": "राष्ट्रीय चिह्न अशोक स्तंभ कहाँ से लिया गया है?",
+              "a": "सारनाथ"
+            },
+            {
+              "q": "राष्ट्रीय चिह्न पर क्या लिखा है?",
+              "a": "सत्यमेव जयते"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (5)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "राष्ट्रीय गान 'जन-गण-मन' किसने लिखा?",
+              "a": "रवींद्रनाथ टैगोर"
+            },
+            {
+              "q": "राष्ट्रीय गीत 'वंदे मातरम्' किसने लिखा?",
+              "a": "बंकिम चंद्र चटर्जी"
+            },
+            {
+              "q": "स्वतंत्रता दिवस कब मनाया जाता है?",
+              "a": "15 अगस्त"
+            },
+            {
+              "q": "भारत किस वर्ष आज़ाद हुआ?",
+              "a": "1947"
+            },
+            {
+              "q": "गणतंत्र दिवस कब मनाया जाता है?",
+              "a": "26 जनवरी"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (6)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "भारत का संविधान किस वर्ष लागू हुआ?",
+              "a": "1950"
+            },
+            {
+              "q": "गांधी जयंती कब मनाई जाती है?",
+              "a": "2 अक्टूबर"
+            },
+            {
+              "q": "भारत के प्रथम राष्ट्रपति कौन थे?",
+              "a": "डॉ. राजेंद्र प्रसाद"
+            },
+            {
+              "q": "भारत के प्रथम प्रधानमंत्री कौन थे?",
+              "a": "पं. जवाहरलाल नेहरू"
+            },
+            {
+              "q": "क्षेत्रफल में भारत का सबसे बड़ा राज्य कौन-सा है?",
+              "a": "राजस्थान"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (7)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "क्षेत्रफल में भारत का सबसे छोटा राज्य कौन-सा है?",
+              "a": "गोवा"
+            },
+            {
+              "q": "जनसंख्या में भारत का सबसे बड़ा राज्य कौन-सा है?",
+              "a": "उत्तर प्रदेश"
+            },
+            {
+              "q": "भारत की राजधानी ____ है।",
+              "a": "नई दिल्ली"
+            },
+            {
+              "q": "भारत का राष्ट्रीय पक्षी मोर है।",
+              "a": "सही"
+            },
+            {
+              "q": "गणतंत्र दिवस 15 अगस्त को मनाया जाता है।",
+              "a": "गलत"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "प्रतीक मिलाओ",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "राष्ट्रीय पशु",
+              "a": "🐯 बाघ"
+            },
+            {
+              "q": "राष्ट्रीय पक्षी",
+              "a": "🦚 मोर"
+            },
+            {
+              "q": "राष्ट्रीय पुष्प",
+              "a": "🪷 कमल"
+            },
+            {
+              "q": "राष्ट्रीय वृक्ष",
+              "a": "🌳 बरगद"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "दिन मिलाओ",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "स्वतंत्रता दिवस",
+              "a": "15 अगस्त"
+            },
+            {
+              "q": "गणतंत्र दिवस",
+              "a": "26 जनवरी"
+            },
+            {
+              "q": "गांधी जयंती",
+              "a": "2 अक्टूबर"
+            },
+            {
+              "q": "बाल दिवस",
+              "a": "14 नवंबर"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "वाक्य बनाओ",
+          "text": "शब्दों को सही क्रम में टैप करो।",
+          "words": [
+            "भारत",
+            "की",
+            "राजधानी",
+            "नई",
+            "दिल्ली",
+            "है।"
+          ]
+        }
+      ]
+    },
+    "rajya-aur-rajdhani": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🗺️",
+          "title": "28 राज्य",
+          "text": "भारत में 28 राज्य हैं। हर राज्य की अपनी राजधानी है।\nपंजाब और हरियाणा दोनों की राजधानी चंडीगढ़ है।",
+          "pictures": "🗺️🇮🇳"
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "राज्य और राजधानी (1–7)",
+          "examples": [
+            {
+              "q": "आंध्र प्रदेश",
+              "a": "अमरावती"
+            },
+            {
+              "q": "अरुणाचल प्रदेश",
+              "a": "ईटानगर"
+            },
+            {
+              "q": "असम",
+              "a": "दिसपुर"
+            },
+            {
+              "q": "बिहार",
+              "a": "पटना"
+            },
+            {
+              "q": "छत्तीसगढ़",
+              "a": "रायपुर"
+            },
+            {
+              "q": "गोवा",
+              "a": "पणजी"
+            },
+            {
+              "q": "गुजरात",
+              "a": "गांधीनगर"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "राज्य और राजधानी (8–14)",
+          "examples": [
+            {
+              "q": "हरियाणा",
+              "a": "चंडीगढ़"
+            },
+            {
+              "q": "हिमाचल प्रदेश",
+              "a": "शिमला"
+            },
+            {
+              "q": "झारखंड",
+              "a": "रांची"
+            },
+            {
+              "q": "कर्नाटक",
+              "a": "बेंगलुरु"
+            },
+            {
+              "q": "केरल",
+              "a": "तिरुवनंतपुरम"
+            },
+            {
+              "q": "मध्य प्रदेश",
+              "a": "भोपाल"
+            },
+            {
+              "q": "महाराष्ट्र",
+              "a": "मुंबई"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "राज्य और राजधानी (15–21)",
+          "examples": [
+            {
+              "q": "मणिपुर",
+              "a": "इम्फाल"
+            },
+            {
+              "q": "मेघालय",
+              "a": "शिलॉन्ग"
+            },
+            {
+              "q": "मिज़ोरम",
+              "a": "आइजोल"
+            },
+            {
+              "q": "नागालैंड",
+              "a": "कोहिमा"
+            },
+            {
+              "q": "ओडिशा",
+              "a": "भुवनेश्वर"
+            },
+            {
+              "q": "पंजाब",
+              "a": "चंडीगढ़"
+            },
+            {
+              "q": "राजस्थान",
+              "a": "जयपुर"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "📍",
+          "title": "राज्य और राजधानी (22–28)",
+          "examples": [
+            {
+              "q": "सिक्किम",
+              "a": "गंगटोक"
+            },
+            {
+              "q": "तमिलनाडु",
+              "a": "चेन्नई"
+            },
+            {
+              "q": "तेलंगाना",
+              "a": "हैदराबाद"
+            },
+            {
+              "q": "त्रिपुरा",
+              "a": "अगरतला"
+            },
+            {
+              "q": "उत्तर प्रदेश",
+              "a": "लखनऊ"
+            },
+            {
+              "q": "उत्तराखंड",
+              "a": "देहरादून"
+            },
+            {
+              "q": "पश्चिम बंगाल",
+              "a": "कोलकाता"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (1)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "आंध्र प्रदेश की राजधानी क्या है?",
+              "a": "अमरावती"
+            },
+            {
+              "q": "अरुणाचल प्रदेश की राजधानी क्या है?",
+              "a": "ईटानगर"
+            },
+            {
+              "q": "असम की राजधानी क्या है?",
+              "a": "दिसपुर"
+            },
+            {
+              "q": "बिहार की राजधानी क्या है?",
+              "a": "पटना"
+            },
+            {
+              "q": "छत्तीसगढ़ की राजधानी क्या है?",
+              "a": "रायपुर"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (2)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "गोवा की राजधानी क्या है?",
+              "a": "पणजी"
+            },
+            {
+              "q": "गुजरात की राजधानी क्या है?",
+              "a": "गांधीनगर"
+            },
+            {
+              "q": "हरियाणा की राजधानी क्या है?",
+              "a": "चंडीगढ़"
+            },
+            {
+              "q": "हिमाचल प्रदेश की राजधानी क्या है?",
+              "a": "शिमला"
+            },
+            {
+              "q": "झारखंड की राजधानी क्या है?",
+              "a": "रांची"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (3)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "कर्नाटक की राजधानी क्या है?",
+              "a": "बेंगलुरु"
+            },
+            {
+              "q": "केरल की राजधानी क्या है?",
+              "a": "तिरुवनंतपुरम"
+            },
+            {
+              "q": "मध्य प्रदेश की राजधानी क्या है?",
+              "a": "भोपाल"
+            },
+            {
+              "q": "महाराष्ट्र की राजधानी क्या है?",
+              "a": "मुंबई"
+            },
+            {
+              "q": "मणिपुर की राजधानी क्या है?",
+              "a": "इम्फाल"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (4)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "मेघालय की राजधानी क्या है?",
+              "a": "शिलॉन्ग"
+            },
+            {
+              "q": "मिज़ोरम की राजधानी क्या है?",
+              "a": "आइजोल"
+            },
+            {
+              "q": "नागालैंड की राजधानी क्या है?",
+              "a": "कोहिमा"
+            },
+            {
+              "q": "ओडिशा की राजधानी क्या है?",
+              "a": "भुवनेश्वर"
+            },
+            {
+              "q": "पंजाब की राजधानी क्या है?",
+              "a": "चंडीगढ़"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (5)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "राजस्थान की राजधानी क्या है?",
+              "a": "जयपुर"
+            },
+            {
+              "q": "सिक्किम की राजधानी क्या है?",
+              "a": "गंगटोक"
+            },
+            {
+              "q": "तमिलनाडु की राजधानी क्या है?",
+              "a": "चेन्नई"
+            },
+            {
+              "q": "तेलंगाना की राजधानी क्या है?",
+              "a": "हैदराबाद"
+            },
+            {
+              "q": "त्रिपुरा की राजधानी क्या है?",
+              "a": "अगरतला"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (6)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "उत्तर प्रदेश की राजधानी क्या है?",
+              "a": "लखनऊ"
+            },
+            {
+              "q": "उत्तराखंड की राजधानी क्या है?",
+              "a": "देहरादून"
+            },
+            {
+              "q": "पश्चिम बंगाल की राजधानी क्या है?",
+              "a": "कोलकाता"
+            },
+            {
+              "q": "किन दो राज्यों की राजधानी एक ही है — चंडीगढ़?",
+              "a": "पंजाब और हरियाणा"
+            },
+            {
+              "q": "जयपुर किस राज्य की राजधानी है?",
+              "a": "राजस्थान"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (7)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "लखनऊ किस राज्य की राजधानी है?",
+              "a": "उत्तर प्रदेश"
+            },
+            {
+              "q": "बिहार की राजधानी ____ है।",
+              "a": "पटना"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "राजधानी मिलाओ",
+          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
+          "pairs": [
+            {
+              "q": "आंध्र प्रदेश",
+              "a": "अमरावती"
+            },
+            {
+              "q": "अरुणाचल प्रदेश",
+              "a": "ईटानगर"
+            },
+            {
+              "q": "असम",
+              "a": "दिसपुर"
+            },
+            {
+              "q": "बिहार",
+              "a": "पटना"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "राजधानी मिलाओ",
+          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
+          "pairs": [
+            {
+              "q": "हिमाचल प्रदेश",
+              "a": "शिमला"
+            },
+            {
+              "q": "झारखंड",
+              "a": "रांची"
+            },
+            {
+              "q": "कर्नाटक",
+              "a": "बेंगलुरु"
+            },
+            {
+              "q": "केरल",
+              "a": "तिरुवनंतपुरम"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "राजधानी मिलाओ",
+          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
+          "pairs": [
+            {
+              "q": "मिज़ोरम",
+              "a": "आइजोल"
+            },
+            {
+              "q": "नागालैंड",
+              "a": "कोहिमा"
+            },
+            {
+              "q": "ओडिशा",
+              "a": "भुवनेश्वर"
+            },
+            {
+              "q": "पंजाब",
+              "a": "चंडीगढ़"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "राजधानी मिलाओ",
+          "text": "राज्य पर टैप करो, फिर उसकी राजधानी पर।",
+          "pairs": [
+            {
+              "q": "त्रिपुरा",
+              "a": "अगरतला"
+            },
+            {
+              "q": "उत्तर प्रदेश",
+              "a": "लखनऊ"
+            },
+            {
+              "q": "उत्तराखंड",
+              "a": "देहरादून"
+            },
+            {
+              "q": "पश्चिम बंगाल",
+              "a": "कोलकाता"
+            }
+          ]
+        }
+      ]
+    },
+    "sharir-aur-jeev-jantu": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🦴",
+          "title": "हमारा शरीर",
+          "text": "206 हड्डियाँ, 32 दाँत\nसबसे बड़ी हड्डी: जाँघ की हड्डी (फीमर)\nहृदय एक मिनट में लगभग 72 बार धड़कता है।\nरक्त हीमोग्लोबिन के कारण लाल होता है।",
+          "pictures": "🦴🦷❤️🩸"
+        },
+        {
+          "type": "info",
+          "emoji": "🖐️",
+          "title": "5 ज्ञानेंद्रियाँ",
+          "text": "आँख, कान, नाक, जीभ और त्वचा।",
+          "pictures": "👀👂👃👅✋"
+        },
+        {
+          "type": "info",
+          "emoji": "🌱",
+          "title": "पौधे",
+          "text": "हरे पौधे सूर्य के प्रकाश में अपना भोजन बनाते हैं — प्रकाश संश्लेषण।\nपौधे ऑक्सीजन देते हैं और कार्बन डाइऑक्साइड लेते हैं।",
+          "pictures": "🌱☀️💨"
+        },
+        {
+          "type": "info",
+          "emoji": "🐋",
+          "title": "जीव-जंतु के रिकॉर्ड",
+          "pictures": "🐋🐆🦤🐦🐪",
+          "examples": [
+            {
+              "q": "सबसे बड़ा जीव",
+              "a": "ब्लू व्हेल"
+            },
+            {
+              "q": "सबसे तेज़ जानवर",
+              "a": "चीता"
+            },
+            {
+              "q": "सबसे बड़ा पक्षी",
+              "a": "शुतुरमुर्ग"
+            },
+            {
+              "q": "सबसे छोटा पक्षी",
+              "a": "हमिंगबर्ड"
+            },
+            {
+              "q": "रेगिस्तान का जहाज़",
+              "a": "ऊँट"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (1)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "एक वयस्क मनुष्य के शरीर में कितनी हड्डियाँ होती हैं?",
+              "a": "206"
+            },
+            {
+              "q": "मनुष्य के मुँह में सामान्यतः कितने दाँत होते हैं?",
+              "a": "32"
+            },
+            {
+              "q": "मानव शरीर में कितनी ज्ञानेंद्रियाँ होती हैं?",
+              "a": "5"
+            },
+            {
+              "q": "इनमें से कौन ज्ञानेंद्रिय नहीं है?",
+              "a": "हाथ"
+            },
+            {
+              "q": "मनुष्य का हृदय एक मिनट में लगभग कितनी बार धड़कता है?",
+              "a": "72"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (2)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "शरीर की सबसे बड़ी हड्डी कौन-सी है?",
+              "a": "जाँघ की हड्डी (फीमर)"
+            },
+            {
+              "q": "रक्त का रंग किसके कारण लाल होता है?",
+              "a": "हीमोग्लोबिन"
+            },
+            {
+              "q": "हरे पौधे सूर्य के प्रकाश में भोजन बनाते हैं। इसे क्या कहते हैं?",
+              "a": "प्रकाश संश्लेषण"
+            },
+            {
+              "q": "पौधे हमें कौन-सी गैस देते हैं?",
+              "a": "ऑक्सीजन"
+            },
+            {
+              "q": "पौधे कौन-सी गैस ग्रहण करते हैं?",
+              "a": "कार्बन डाइऑक्साइड"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (3)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "संसार का सबसे बड़ा जीव (स्तनधारी) कौन-सा है?",
+              "a": "ब्लू व्हेल"
+            },
+            {
+              "q": "ज़मीन पर सबसे तेज़ दौड़ने वाला जानवर कौन-सा है?",
+              "a": "चीता"
+            },
+            {
+              "q": "विश्व का सबसे बड़ा पक्षी कौन-सा है?",
+              "a": "शुतुरमुर्ग"
+            },
+            {
+              "q": "विश्व का सबसे छोटा पक्षी कौन-सा है?",
+              "a": "हमिंगबर्ड"
+            },
+            {
+              "q": "'रेगिस्तान का जहाज़' किसे कहा जाता है?",
+              "a": "ऊँट"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (4)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "मानव शरीर में ____ ज्ञानेंद्रियाँ होती हैं।",
+              "a": "5"
+            },
+            {
+              "q": "पौधे हमें ऑक्सीजन देते हैं।",
+              "a": "सही"
+            },
+            {
+              "q": "हमिंगबर्ड विश्व का सबसे बड़ा पक्षी है।",
+              "a": "गलत"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "संख्या मिलाओ",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "हड्डियाँ",
+              "a": "206"
+            },
+            {
+              "q": "दाँत",
+              "a": "32"
+            },
+            {
+              "q": "ज्ञानेंद्रियाँ",
+              "a": "5"
+            },
+            {
+              "q": "दिल की धड़कन (1 मिनट)",
+              "a": "72"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "कौन है?",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "सबसे बड़ा जीव",
+              "a": "🐋 ब्लू व्हेल"
+            },
+            {
+              "q": "सबसे तेज़",
+              "a": "🐆 चीता"
+            },
+            {
+              "q": "सबसे बड़ा पक्षी",
+              "a": "शुतुरमुर्ग"
+            },
+            {
+              "q": "रेगिस्तान का जहाज़",
+              "a": "🐪 ऊँट"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "कितनी ज्ञानेंद्रियाँ?",
+          "pictures": "👀👂👃👅✋"
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "वाक्य बनाओ",
+          "text": "शब्दों को सही क्रम में टैप करो।",
+          "words": [
+            "पौधे",
+            "हमें",
+            "ऑक्सीजन",
+            "देते",
+            "हैं।"
+          ]
+        }
+      ]
+    },
+    "saurmandal-aur-prithvi": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "☀️",
+          "title": "सौरमंडल",
+          "text": "सूर्य और उसके चारों ओर चक्कर लगाने वाले ग्रहों का परिवार सौरमंडल है।\nइसमें 8 ग्रह हैं।",
+          "pictures": "☀️🪐🌍🌕"
+        },
+        {
+          "type": "info",
+          "emoji": "🪐",
+          "title": "8 ग्रह (क्रम से)",
+          "text": "बुध, शुक्र, पृथ्वी, मंगल, बृहस्पति, शनि, अरुण (यूरेनस), वरुण (नेपच्यून)",
+          "pictures": "☀️ ⚫🟡🌍🔴🟠🪐🔵🔵"
+        },
+        {
+          "type": "info",
+          "emoji": "🔭",
+          "title": "ग्रहों के नाम और पहचान",
+          "examples": [
+            {
+              "q": "सबसे बड़ा ग्रह",
+              "a": "बृहस्पति"
+            },
+            {
+              "q": "सबसे छोटा ग्रह",
+              "a": "बुध"
+            },
+            {
+              "q": "सबसे गर्म, चमकीला — भोर का तारा",
+              "a": "शुक्र"
+            },
+            {
+              "q": "लाल ग्रह",
+              "a": "मंगल"
+            },
+            {
+              "q": "नीला ग्रह",
+              "a": "पृथ्वी"
+            },
+            {
+              "q": "पृथ्वी का उपग्रह",
+              "a": "चंद्रमा"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🌍",
+          "title": "7 महाद्वीप",
+          "text": "एशिया, अफ्रीका, उत्तरी अमेरिका, दक्षिणी अमेरिका, अंटार्कटिका, यूरोप, ऑस्ट्रेलिया",
+          "pictures": "🌏🌍🌎"
+        },
+        {
+          "type": "info",
+          "emoji": "🌊",
+          "title": "5 महासागर",
+          "text": "प्रशांत, अटलांटिक, हिंद, दक्षिणी (अंटार्कटिक), आर्कटिक",
+          "pictures": "🌊🌊🌊🌊🌊"
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (1)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "सूर्य और उसके चारों ओर घूमने वाले ग्रहों के परिवार को क्या कहते हैं?",
+              "a": "सौरमंडल"
+            },
+            {
+              "q": "हमारे सौरमंडल में कितने ग्रह हैं?",
+              "a": "8"
+            },
+            {
+              "q": "सूर्य के सबसे पास वाला ग्रह कौन-सा है?",
+              "a": "बुध"
+            },
+            {
+              "q": "सबसे बड़ा ग्रह कौन-सा है?",
+              "a": "बृहस्पति"
+            },
+            {
+              "q": "सबसे छोटा ग्रह कौन-सा है?",
+              "a": "बुध"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (2)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "सबसे गर्म और चमकीला ग्रह कौन-सा है?",
+              "a": "शुक्र"
+            },
+            {
+              "q": "किस ग्रह को 'भोर का तारा' कहते हैं?",
+              "a": "शुक्र"
+            },
+            {
+              "q": "'लाल ग्रह' किसे कहते हैं?",
+              "a": "मंगल"
+            },
+            {
+              "q": "'नीला ग्रह' किसे कहते हैं?",
+              "a": "पृथ्वी"
+            },
+            {
+              "q": "पृथ्वी को नीला ग्रह क्यों कहते हैं?",
+              "a": "जल की अधिकता के कारण"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (3)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "पृथ्वी का प्राकृतिक उपग्रह कौन-सा है?",
+              "a": "चंद्रमा"
+            },
+            {
+              "q": "पृथ्वी पर कितने महाद्वीप हैं?",
+              "a": "7"
+            },
+            {
+              "q": "पृथ्वी पर कितने महासागर हैं?",
+              "a": "5"
+            },
+            {
+              "q": "इनमें से कौन महाद्वीप है?",
+              "a": "अफ्रीका"
+            },
+            {
+              "q": "इनमें से कौन महासागर है?",
+              "a": "अटलांटिक"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (4)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "हम किस ग्रह पर रहते हैं?",
+              "a": "पृथ्वी"
+            },
+            {
+              "q": "पृथ्वी के बाद सूर्य से अगला ग्रह कौन-सा है?",
+              "a": "मंगल"
+            },
+            {
+              "q": "सौरमंडल में ____ ग्रह हैं।",
+              "a": "8"
+            },
+            {
+              "q": "चंद्रमा पृथ्वी का उपग्रह है।",
+              "a": "सही"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "ग्रह पहचानो",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "सबसे बड़ा",
+              "a": "बृहस्पति"
+            },
+            {
+              "q": "लाल ग्रह",
+              "a": "मंगल"
+            },
+            {
+              "q": "नीला ग्रह",
+              "a": "पृथ्वी"
+            },
+            {
+              "q": "भोर का तारा",
+              "a": "शुक्र"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "कितने महासागर?",
+          "pictures": "🌊🌊🌊🌊🌊"
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "वाक्य बनाओ",
+          "text": "शब्दों को सही क्रम में टैप करो।",
+          "words": [
+            "पृथ्वी",
+            "को",
+            "नीला",
+            "ग्रह",
+            "कहते",
+            "हैं।"
+          ]
+        }
+      ]
+    },
+    "aitihasik-sthal-mahapurush": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🕌",
+          "title": "प्रसिद्ध ऐतिहासिक स्थल",
+          "pictures": "🕌🏰🗼⛩️",
+          "examples": [
+            {
+              "q": "ताजमहल",
+              "a": "आगरा"
+            },
+            {
+              "q": "लाल किला",
+              "a": "दिल्ली"
+            },
+            {
+              "q": "कुतुब मीनार",
+              "a": "दिल्ली"
+            },
+            {
+              "q": "इंडिया गेट",
+              "a": "नई दिल्ली"
+            },
+            {
+              "q": "गेटवे ऑफ इंडिया",
+              "a": "मुंबई"
+            },
+            {
+              "q": "हवा महल",
+              "a": "जयपुर"
+            },
+            {
+              "q": "स्वर्ण मंदिर",
+              "a": "अमृतसर"
+            },
+            {
+              "q": "चारमीनार",
+              "a": "हैदराबाद"
+            },
+            {
+              "q": "कोणार्क सूर्य मंदिर",
+              "a": "पुरी (ओडिशा)"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🙏",
+          "title": "महापुरुषों के उपनाम",
+          "examples": [
+            {
+              "q": "राष्ट्रपिता / बापू",
+              "a": "महात्मा गांधी"
+            },
+            {
+              "q": "चाचा नेहरू",
+              "a": "पं. जवाहरलाल नेहरू"
+            },
+            {
+              "q": "लौह पुरुष",
+              "a": "सरदार वल्लभभाई पटेल"
+            },
+            {
+              "q": "नेताजी",
+              "a": "सुभाष चंद्र बोस"
+            },
+            {
+              "q": "मिसाइल मैन ऑफ इंडिया",
+              "a": "डॉ. ए.पी.जे. अब्दुल कलाम"
+            },
+            {
+              "q": "संविधान के जनक",
+              "a": "डॉ. भीमराव आंबेडकर"
+            },
+            {
+              "q": "स्वर कोकिला",
+              "a": "लता मंगेशकर"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (1)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "ताजमहल कहाँ है?",
+              "a": "आगरा"
+            },
+            {
+              "q": "लाल किला कहाँ है?",
+              "a": "दिल्ली"
+            },
+            {
+              "q": "कुतुब मीनार कहाँ है?",
+              "a": "दिल्ली"
+            },
+            {
+              "q": "इंडिया गेट कहाँ है?",
+              "a": "नई दिल्ली"
+            },
+            {
+              "q": "गेटवे ऑफ इंडिया कहाँ है?",
+              "a": "मुंबई"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (2)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "हवा महल कहाँ है?",
+              "a": "जयपुर"
+            },
+            {
+              "q": "स्वर्ण मंदिर कहाँ है?",
+              "a": "अमृतसर"
+            },
+            {
+              "q": "चारमीनार कहाँ है?",
+              "a": "हैदराबाद"
+            },
+            {
+              "q": "कोणार्क सूर्य मंदिर कहाँ है?",
+              "a": "पुरी (ओडिशा)"
+            },
+            {
+              "q": "'राष्ट्रपिता / बापू' किसे कहा जाता है?",
+              "a": "महात्मा गांधी"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (3)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "'चाचा नेहरू' किसे कहा जाता है?",
+              "a": "पं. जवाहरलाल नेहरू"
+            },
+            {
+              "q": "'लौह पुरुष' किसे कहा जाता है?",
+              "a": "सरदार वल्लभभाई पटेल"
+            },
+            {
+              "q": "'नेताजी' किसे कहा जाता है?",
+              "a": "सुभाष चंद्र बोस"
+            },
+            {
+              "q": "'मिसाइल मैन ऑफ इंडिया' किसे कहा जाता है?",
+              "a": "डॉ. ए.पी.जे. अब्दुल कलाम"
+            },
+            {
+              "q": "'संविधान के जनक' किसे कहा जाता है?",
+              "a": "डॉ. भीमराव आंबेडकर"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (4)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "'स्वर कोकिला' किसे कहा जाता है?",
+              "a": "लता मंगेशकर"
+            },
+            {
+              "q": "हवा महल किस राज्य में है?",
+              "a": "राजस्थान"
+            },
+            {
+              "q": "स्वर्ण मंदिर किस राज्य में है?",
+              "a": "पंजाब"
+            },
+            {
+              "q": "चारमीनार किस राज्य में है?",
+              "a": "तेलंगाना"
+            },
+            {
+              "q": "ताजमहल आगरा (उत्तर प्रदेश) में है।",
+              "a": "सही"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "स्थल और शहर",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "ताजमहल",
+              "a": "आगरा"
+            },
+            {
+              "q": "हवा महल",
+              "a": "जयपुर"
+            },
+            {
+              "q": "स्वर्ण मंदिर",
+              "a": "अमृतसर"
+            },
+            {
+              "q": "चारमीनार",
+              "a": "हैदराबाद"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "उपनाम मिलाओ",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "बापू",
+              "a": "महात्मा गांधी"
+            },
+            {
+              "q": "चाचा नेहरू",
+              "a": "जवाहरलाल नेहरू"
+            },
+            {
+              "q": "लौह पुरुष",
+              "a": "सरदार पटेल"
+            },
+            {
+              "q": "नेताजी",
+              "a": "सुभाष चंद्र बोस"
+            }
+          ]
+        },
+        {
+          "type": "build",
+          "emoji": "🧱",
+          "title": "वाक्य बनाओ",
+          "text": "शब्दों को सही क्रम में टैप करो।",
+          "words": [
+            "ताजमहल",
+            "आगरा",
+            "में",
+            "है।"
+          ]
+        }
+      ]
+    },
+    "khel-aur-computer": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "🏏",
+          "title": "टीम में खिलाड़ी",
+          "pictures": "🏏🏑⚽🏐🏀",
+          "examples": [
+            {
+              "q": "क्रिकेट",
+              "a": "11"
+            },
+            {
+              "q": "हॉकी",
+              "a": "11"
+            },
+            {
+              "q": "फुटबॉल",
+              "a": "11"
+            },
+            {
+              "q": "खो-खो",
+              "a": "9"
+            },
+            {
+              "q": "कबड्डी",
+              "a": "7"
+            },
+            {
+              "q": "वॉलीबॉल",
+              "a": "6"
+            },
+            {
+              "q": "बास्केटबॉल",
+              "a": "5"
+            },
+            {
+              "q": "शतरंज / बैडमिंटन",
+              "a": "1 या 2"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "💻",
+          "title": "कंप्यूटर की मूल बातें",
+          "text": "कंप्यूटर के जनक: चार्ल्स बैबेज\nकंप्यूटर का मस्तिष्क: सी.पी.यू. (Central Processing Unit)",
+          "pictures": "💻🧠"
+        },
+        {
+          "type": "info",
+          "emoji": "⌨️",
+          "title": "इनपुट और आउटपुट",
+          "text": "इनपुट डिवाइस: कीबोर्ड, माउस, माइक्रोफ़ोन, स्कैनर\nआउटपुट डिवाइस: मॉनिटर, प्रिंटर, स्पीकर",
+          "pictures": "⌨️🖱️🎤 ➡️ 🖥️🖨️🔊"
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (1)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "क्रिकेट की एक टीम में कितने खिलाड़ी होते हैं?",
+              "a": "11"
+            },
+            {
+              "q": "हॉकी की एक टीम में कितने खिलाड़ी होते हैं?",
+              "a": "11"
+            },
+            {
+              "q": "फुटबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
+              "a": "11"
+            },
+            {
+              "q": "खो-खो की एक टीम में कितने खिलाड़ी होते हैं?",
+              "a": "9"
+            },
+            {
+              "q": "कबड्डी की एक टीम में कितने खिलाड़ी होते हैं?",
+              "a": "7"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (2)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "वॉलीबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
+              "a": "6"
+            },
+            {
+              "q": "बास्केटबॉल की एक टीम में कितने खिलाड़ी होते हैं?",
+              "a": "5"
+            },
+            {
+              "q": "शतरंज में एक तरफ़ से कितने खिलाड़ी खेलते हैं?",
+              "a": "1"
+            },
+            {
+              "q": "बैडमिंटन में एक तरफ़ से कितने खिलाड़ी खेलते हैं?",
+              "a": "1 या 2"
+            },
+            {
+              "q": "कंप्यूटर के जनक कौन हैं?",
+              "a": "चार्ल्स बैबेज"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (3)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "कंप्यूटर का मस्तिष्क किसे कहते हैं?",
+              "a": "सी.पी.यू. (CPU)"
+            },
+            {
+              "q": "इनमें से कौन इनपुट डिवाइस है?",
+              "a": "कीबोर्ड"
+            },
+            {
+              "q": "इनमें से कौन इनपुट डिवाइस है?",
+              "a": "स्कैनर"
+            },
+            {
+              "q": "इनमें से कौन आउटपुट डिवाइस है?",
+              "a": "प्रिंटर"
+            },
+            {
+              "q": "इनमें से कौन आउटपुट डिवाइस है?",
+              "a": "स्पीकर"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (4)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "CPU का पूरा नाम क्या है?",
+              "a": "Central Processing Unit"
+            },
+            {
+              "q": "मॉनिटर एक आउटपुट डिवाइस है।",
+              "a": "सही"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "खेल और खिलाड़ी",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "कबड्डी",
+              "a": "7"
+            },
+            {
+              "q": "वॉलीबॉल",
+              "a": "6"
+            },
+            {
+              "q": "बास्केटबॉल",
+              "a": "5"
+            },
+            {
+              "q": "खो-खो",
+              "a": "9"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "इनपुट या आउटपुट?",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "⌨️ कीबोर्ड",
+              "a": "इनपुट"
+            },
+            {
+              "q": "🖥️ मॉनिटर",
+              "a": "आउटपुट"
+            },
+            {
+              "q": "🖱️ माउस",
+              "a": "इनपुट डिवाइस"
+            },
+            {
+              "q": "🖨️ प्रिंटर",
+              "a": "आउटपुट डिवाइस"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "क्रिकेट टीम में कितने खिलाड़ी?",
+          "pictures": "🏏🏏🏏🏏🏏🏏🏏🏏🏏🏏🏏"
+        }
+      ]
+    },
+    "abhyas-prashnottari": {
+      "cards": [
+        {
+          "type": "info",
+          "emoji": "📆",
+          "title": "दिन और तारीखें",
+          "examples": [
+            {
+              "q": "एक वर्ष",
+              "a": "365 दिन (लीप वर्ष में 366)"
+            },
+            {
+              "q": "शिक्षक दिवस",
+              "a": "5 सितंबर"
+            },
+            {
+              "q": "बाल दिवस",
+              "a": "14 नवंबर"
+            },
+            {
+              "q": "विश्व पर्यावरण दिवस",
+              "a": "5 जून"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "🌈",
+          "title": "प्रकृति",
+          "pictures": "🌈🌅🏔️",
+          "examples": [
+            {
+              "q": "इंद्रधनुष के रंग",
+              "a": "7"
+            },
+            {
+              "q": "सूर्य निकलता है",
+              "a": "पूर्व दिशा से"
+            },
+            {
+              "q": "भारत की सबसे लंबी नदी",
+              "a": "गंगा"
+            },
+            {
+              "q": "सबसे ऊँची चोटी",
+              "a": "माउंट एवरेस्ट"
+            },
+            {
+              "q": "पृथ्वी के सबसे निकट तारा",
+              "a": "सूर्य"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "💡",
+          "title": "और भी तथ्य",
+          "examples": [
+            {
+              "q": "गुलाबी नगरी",
+              "a": "जयपुर"
+            },
+            {
+              "q": "मसालों का बगीचा",
+              "a": "केरल"
+            },
+            {
+              "q": "राष्ट्रीय खेल (माना जाता है)",
+              "a": "हॉकी"
+            },
+            {
+              "q": "रक्त शुद्ध करती है",
+              "a": "किडनी"
+            },
+            {
+              "q": "विटामिन C की कमी",
+              "a": "स्कर्वी"
+            },
+            {
+              "q": "बल्ब का आविष्कार",
+              "a": "थॉमस अल्वा एडिसन"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (1)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "एक वर्ष में कितने दिन होते हैं?",
+              "a": "365"
+            },
+            {
+              "q": "लीप वर्ष में कितने दिन होते हैं?",
+              "a": "366"
+            },
+            {
+              "q": "इंद्रधनुष में कुल कितने रंग होते हैं?",
+              "a": "7"
+            },
+            {
+              "q": "सूर्य किस दिशा से निकलता है?",
+              "a": "पूर्व"
+            },
+            {
+              "q": "भारत की सबसे लंबी नदी कौन-सी है?",
+              "a": "गंगा"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (2)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "विश्व की सबसे ऊँची पर्वत चोटी कौन-सी है?",
+              "a": "माउंट एवरेस्ट"
+            },
+            {
+              "q": "किस शहर को 'गुलाबी नगरी' (Pink City) कहा जाता है?",
+              "a": "जयपुर"
+            },
+            {
+              "q": "शिक्षक दिवस कब मनाया जाता है?",
+              "a": "5 सितंबर"
+            },
+            {
+              "q": "बाल दिवस कब मनाया जाता है?",
+              "a": "14 नवंबर"
+            },
+            {
+              "q": "विश्व पर्यावरण दिवस कब मनाया जाता है?",
+              "a": "5 जून"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (3)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "भारत का राष्ट्रीय खेल किसे माना जाता है?",
+              "a": "हॉकी"
+            },
+            {
+              "q": "पृथ्वी के सबसे निकट कौन-सा तारा है?",
+              "a": "सूर्य"
+            },
+            {
+              "q": "मानव शरीर में रक्त को शुद्ध करने का काम कौन करता है?",
+              "a": "किडनी (वृक्क)"
+            },
+            {
+              "q": "विटामिन C की कमी से कौन-सा रोग होता है?",
+              "a": "स्कर्वी"
+            },
+            {
+              "q": "बल्ब का आविष्कार किसने किया था?",
+              "a": "थॉमस अल्वा एडिसन"
+            }
+          ]
+        },
+        {
+          "type": "info",
+          "emoji": "❓",
+          "title": "प्रश्न-उत्तर (4)",
+          "text": "प्रश्न पढ़ो, सोचो, फिर उत्तर देखने के लिए टैप करो।",
+          "examples": [
+            {
+              "q": "भारत के किस राज्य को 'मसालों का बगीचा' कहा जाता है?",
+              "a": "केरल"
+            }
+          ]
+        },
+        {
+          "type": "match",
+          "emoji": "🧩",
+          "title": "दिवस मिलाओ",
+          "text": "बाईं ओर एक पर टैप करो, फिर दाईं ओर उसकी जोड़ी पर।",
+          "pairs": [
+            {
+              "q": "शिक्षक दिवस",
+              "a": "5 सितंबर"
+            },
+            {
+              "q": "बाल दिवस",
+              "a": "14 नवंबर"
+            },
+            {
+              "q": "पर्यावरण दिवस",
+              "a": "5 जून"
+            },
+            {
+              "q": "गांधी जयंती",
+              "a": "2 अक्टूबर"
+            }
+          ]
+        },
+        {
+          "type": "count",
+          "emoji": "🔢",
+          "title": "इंद्रधनुष के कितने रंग?",
+          "pictures": "🔴🟠🟡🟢🔵🟣💜"
         }
       ]
     }

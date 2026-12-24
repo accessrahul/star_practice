@@ -36,4 +36,5 @@ public class LearnViewModel
     public required Chapter Chapter { get; init; }
     public required Lesson Lesson { get; init; }
     public required IReadOnlyList<TestQuestionView> TryIt { get; init; }
+    public Chapter? NextChapter { get; init; }
 }

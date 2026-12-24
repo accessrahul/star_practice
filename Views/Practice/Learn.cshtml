@@ -8,7 +8,7 @@
 }
 <nav class="crumbs"><a href="/">Home</a> <span>›</span> <a href="/@Model.Subject.Id">@Model.Subject.Name</a> <span>›</span> Learn</nav>
 
-<div class="lesson" id="lesson" data-lang="@Model.Subject.SpeechLang" data-total="@total">
+<div class="lesson" id="lesson" data-lang="@(Model.Chapter.SpeechLang ?? Model.Subject.SpeechLang)" data-total="@total">
     <div class="lesson-top">
         <div>
             <p class="eyebrow">📖 Learn · Chapter @Model.Chapter.Number</p>
@@ -145,7 +145,18 @@
         }
         <div class="finish">
             <p class="finish-stars" data-finish>🌟 Lesson complete! 🌟</p>
-            <a class="btn btn-primary btn-big" href="/@Model.Subject.Id/@Model.Chapter.Id/test">I'm ready! Start practice ✏️</a>
+            @if (!Model.Subject.LearnOnly)
+            {
+                <a class="btn btn-primary btn-big" href="/@Model.Subject.Id/@Model.Chapter.Id/test">I'm ready! Start practice ✏️</a>
+            }
+            else if (Model.NextChapter is not null)
+            {
+                <a class="btn btn-primary btn-big" href="/@Model.Subject.Id/@Model.NextChapter.Id/learn">Next lesson: @Model.NextChapter.Title →</a>
+            }
+            else
+            {
+                <a class="btn btn-primary btn-big" href="/@Model.Subject.Id">All lessons done! Back to chapters 📚</a>
+            }
         </div>
     </section>
 
@@ -154,6 +165,7 @@
         <span class="lesson-count" data-count></span>
         <button type="button" class="btn btn-primary" data-next>Next →</button>
     </div>
-    <p class="center sound-toggle"><button type="button" class="linkish" data-sound>🔈 Sound on</button> · <a href="/@Model.Subject.Id/@Model.Chapter.Id/test">Skip to practice →</a></p>
+    <p class="center sound-toggle"><button type="button" class="linkish" data-sound>🔈 Sound on</button>@if (!Model.Subject.LearnOnly)
+{<text> · <a href="/@Model.Subject.Id/@Model.Chapter.Id/test">Skip to practice →</a></text>}</p>
 </div>
 <div class="confetti" aria-hidden="true" data-confetti></div>
