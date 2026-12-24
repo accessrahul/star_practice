@@ -24,14 +24,14 @@ public static partial class ListenScript
         string TrueFalse, string AnswerIs, string[] Praise, string Remember, string Bye, string Blank, string Stop = ".");
 
     private static readonly Phrases En = new(
-        "Hello, little star! Today we will learn: {0}.", "Listen carefully, and say it with me.",
+        "Hello, little star! Today we will learn: {0}.", "Listen carefully.",
         "Say it with me.", "Now, a fun game! I will ask. You answer out loud.", "Is it", "or",
         "True, or false?", "The answer is", new[] { "Well done!", "Super!", "Very good!", "Great job!" },
         "Let us remember everything once more.", "Great job, little star! You learned: {0}. Come back tomorrow and listen again!",
         "blank");
 
     private static readonly Phrases Hi = new(
-        "नमस्ते बच्चो! आज हम सीखेंगे: {0}।", "ध्यान से सुनो, और मेरे साथ बोलो।",
+        "नमस्ते बच्चो! आज हम सीखेंगे: {0}।", "ध्यान से सुनो।",
         "मेरे साथ बोलो।", "अब एक खेल! मैं पूछूँगी, तुम ज़ोर से जवाब दो।", "क्या उत्तर है:", "या",
         "सही या गलत?", "सही उत्तर है:", new[] { "शाबाश!", "बहुत बढ़िया!", "वाह!", "बहुत अच्छे!" },
         "चलो, सब कुछ एक बार फिर याद करते हैं।", "बहुत बढ़िया, नन्हे सितारे! तुमने सीखा: {0}। कल फिर सुनना!",
@@ -76,8 +76,7 @@ public static partial class ListenScript
         steps.Add(new("intro", p.Listen, "👂🗣️", "🦉", 500));
         foreach (var (say, show, emoji) in facts)
         {
-            steps.Add(new("teach", say, show, emoji, 700));
-            steps.Add(new("repeat", $"{p.SayWithMe} {say}", show, "🗣️", RepeatPause(say)));
+            steps.Add(new("teach", say, show, emoji, 1200));
         }
 
         var qs = chapter.Questions;
@@ -97,7 +96,7 @@ public static partial class ListenScript
                 var a = Speakable(q.Answer[0]);
                 // a fill-in-the-blank question becomes a full sentence to remember: "We hear with our ears."
                 var full = q.Text.Contains("___") ? Speakable(Regex.Replace(q.Text, "_{3,}", q.Answer[0])) : null;
-                var sayAnswer = full is null ? $"{p.AnswerIs} {a}! {a}{p.Stop}" : $"{p.AnswerIs} {a}! {full}";
+                var sayAnswer = full is null ? $"{p.AnswerIs} {a}{p.Stop}" : $"{p.AnswerIs} {a}! {full}";
                 steps.Add(new("answer", sayAnswer, "✅ " + (full ?? q.Answer[0]), "✅", 900));
                 if (++n % 3 == 0) steps.Add(new("praise", p.Praise[(n / 3) % p.Praise.Length], "⭐", "⭐", 300));
             }
@@ -123,8 +122,7 @@ public static partial class ListenScript
         foreach (var f in audio.Facts)
         {
             var say = Speakable(f.Text);
-            steps.Add(new("teach", say, f.Text, f.Emoji, 700));
-            steps.Add(new("repeat", $"{p.SayWithMe} {say}", f.Text, "🗣️", RepeatPause(say)));
+            steps.Add(new("teach", say, f.Text, f.Emoji, 1200));
         }
         if (audio.Qa.Count > 0)
         {
