@@ -4,7 +4,7 @@ using StarPractice.Web.Services;
 
 namespace StarPractice.Web.Controllers;
 
-public class PracticeController(QuestionBankService bank) : Controller
+public class PracticeController(QuestionBankService bank, RecordedVoice voice) : Controller
 {
     private const int QuestionsPerTest = 10;
 
@@ -30,7 +30,8 @@ public class PracticeController(QuestionBankService bank) : Controller
             {
                 Subject = subject,
                 Chapter = chapter,
-                Steps = ListenScript.Build(subject, chapter),
+                Steps = ListenScript.Build(subject, chapter).Select(s => s with { Audio = voice.Url(s.Say) }).ToList(),
+                Replies = ListenViewModel.ReplyLines.ToDictionary(t => t, t => voice.Url(t)),
                 NextChapter = subject.Chapters.SkipWhile(c => c != chapter).Skip(1).FirstOrDefault(),
             });
 

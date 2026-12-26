@@ -18,6 +18,7 @@ builder.Services.Configure<ForwardedHeadersOptions>(o =>
 
 builder.Services.AddControllersWithViews();
 builder.Services.AddSingleton<QuestionBankService>();
+builder.Services.AddSingleton<RecordedVoice>();
 
 var app = builder.Build();
 

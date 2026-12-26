@@ -36,6 +36,14 @@ public class ListenViewModel
     public required Chapter Chapter { get; init; }
     public required IReadOnlyList<StarPractice.Web.Services.ListenStep> Steps { get; init; }
     public Chapter? NextChapter { get; init; }
+    /// <summary>What the voice says after a spoken answer, with its recording when there is one.</summary>
+    public IReadOnlyDictionary<string, string?> Replies { get; init; } = new Dictionary<string, string?>();
+
+    public static readonly string[] ReplyLines =
+    [
+        "Yes! That is right!", "Correct! Well done!", "You got it! Super!", "Yes! Very good!",
+        "Good try! Listen to the answer.", "Nice try! Here is the answer.",
+    ];
 }
 
 public class LearnViewModel

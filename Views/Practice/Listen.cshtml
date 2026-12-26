@@ -9,7 +9,7 @@
 }
 <nav class="crumbs"><a href="/">Home</a> <span>›</span> <a href="/@Model.Subject.Id">@Model.Subject.Name</a> <span>›</span> Listen</nav>
 
-<div class="listen" id="listen" data-lang="@lang">
+<div class="listen" id="listen" data-lang="@lang" data-replies="@JsonSerializer.Serialize(Model.Replies)">
     <p class="eyebrow">🎧 @(hindi ? "सुनो और सीखो" : "Listen and learn") · Chapter @Model.Chapter.Number</p>
     <h1>@Model.Chapter.Title</h1>
 

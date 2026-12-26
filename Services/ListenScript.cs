@@ -12,7 +12,8 @@ namespace StarPractice.Web.Services;
 /// <param name="Emoji">Big picture shown while this step plays.</param>
 /// <param name="PauseMs">Silence after speaking, so the child can repeat or answer aloud.</param>
 /// <param name="Expect">On a question: the right answer, so a spoken answer can be checked.</param>
-public record ListenStep(string Kind, string Say, string Show, string Emoji, int PauseMs, string? Expect = null);
+/// <param name="Audio">A recording of <paramref name="Say"/>, played instead of the device's voice when present.</param>
+public record ListenStep(string Kind, string Say, string Show, string Emoji, int PauseMs, string? Expect = null, string? Audio = null);
 
 /// <summary>
 /// Turns a chapter's lesson cards and questions into a "teacher talking" script:

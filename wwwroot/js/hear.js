@@ -47,6 +47,11 @@ export async function mic() {
     } catch { return false; }
 }
 
+/** Turns the microphone off. */
+export function release() {
+    if (stream) { stream.getTracks().forEach(t => t.stop()); stream = null; }
+}
+
 /** Whisper wants 16 kHz; microphones give 44.1 or 48 kHz. */
 function to16k(data, rate) {
     if (rate === 16000) return data;
@@ -84,6 +89,7 @@ export async function listen({ maxMs = 7000, waitMs = 5000, silenceMs = 1200, on
         src.connect(proc); proc.connect(ctx.destination);
     });
     proc.disconnect(); src.disconnect();
+    release(); // mic off between answers, so phones go back to clear (not phone-call) sound
     if (!spoke || signal.cancelled || !asr) return "";
     const n = chunks.reduce((a, c) => a + c.length, 0), audio = new Float32Array(n);
     let o = 0; for (const c of chunks) { audio.set(c, o); o += c.length; }

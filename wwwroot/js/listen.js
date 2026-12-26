@@ -44,6 +44,7 @@
                 setMic(true);
                 const m = hear || await import("/js/hear.js").then(x => (hear = x));
                 if (!(await m.mic())) { setMic(false); micText("Please allow the microphone so I can hear your answer."); }
+                else m.release();
             });
             if (localStorage.getItem(KEY) === "on") setMic(true);
         }
@@ -64,7 +65,8 @@
                 const ok = hear.check(text, s.expect, s.say);
                 caption.textContent = `${ok ? "✅" : "🤔"} You said: “${text}”`;
                 const list = ok ? RIGHT : WRONG;
-                say(list[Math.floor(Math.random() * list.length)], () => waitFor(300, done));
+                const line = list[Math.floor(Math.random() * list.length)];
+                say(line, () => waitFor(300, done), replies[line]);
             })
             .catch(() => { stage.classList.remove("hearing"); hearing = null; if (my === token) done(); });
     }
@@ -89,14 +91,42 @@
         bar.style.width = Math.round((n + 1) / steps.length * 100) + "%";
     }
 
-    function say(text, done) {
+    // Recorded voice: one clear studio recording per line, the same on every device.
+    // The phone's own voice is only a backup for lines without a recording, or if a file fails to play.
+    const player = new Audio(), prefetch = new Audio();
+    player.preload = prefetch.preload = "auto";
+    const replies = JSON.parse(root.dataset.replies || "{}");
+
+    function speakWithDevice(text, done) {
         if (!synth) { setTimeout(done, 1500); return; }
         const u = new SpeechSynthesisUtterance(text);
         u.lang = lang; if (voice) u.voice = voice;
-        u.rate = 0.85; u.pitch = 1.1;
+        u.rate = 0.85; u.pitch = 1;
         const my = token;
         u.onend = u.onerror = () => { if (my === token) done(); };
         synth.speak(u);
+    }
+
+    function say(text, done, audio) {
+        if (!audio) { speakWithDevice(text, done); return; }
+        const my = token;
+        let finished = false;
+        const finish = ok => {
+            if (finished) return; finished = true;
+            player.onended = player.onerror = null;
+            if (my !== token) return;
+            if (ok) done(); else speakWithDevice(text, done);
+        };
+        player.onended = () => finish(true);
+        player.onerror = () => finish(false);
+        player.src = audio;
+        const p = player.play();
+        if (p && p.catch) p.catch(() => finish(false));
+    }
+
+    function preload(n) {
+        const s = steps[n];
+        if (s && s.audio) prefetch.src = s.audio;
     }
 
     function waitFor(ms, done) {
@@ -111,8 +141,11 @@
     function stop() {
         token++;
         if (hearing) { hearing.cancelled = true; hearing = null; stage.classList.remove("hearing"); }
+        hear?.release?.();
         clearTimeout(timer); wait.classList.remove("on");
         if (synth) synth.cancel();
+        player.onended = player.onerror = null;
+        player.pause();
     }
 
     function run() {
@@ -121,8 +154,9 @@
         show(i);
         const s = steps[i];
         const next = () => { i++; run(); };
-        if (s.kind === "ask" && s.expect && voiceOn && hear?.ready()) say(s.say, () => listenFor(s, next));
-        else say(s.say, () => waitFor(s.pauseMs, next));
+        preload(i + 1);
+        if (s.kind === "ask" && s.expect && voiceOn && hear?.ready()) say(s.say, () => listenFor(s, next), s.audio);
+        else say(s.say, () => waitFor(s.pauseMs, next), s.audio);
     }
 
     function end() {
@@ -137,7 +171,7 @@
         if (playing) { playing = false; stop(); setBtn(); return; }
         if (i >= steps.length) { i = 0; finish.hidden = true; }
         playing = true; setBtn(); stop();
-        if (voiceOn && hear) hear.mic(); // wake the microphone while the tap still counts
+        if (voiceOn && hear) hear.mic().then(() => hear.release()); // ask for the mic while the tap still counts, then turn it off until a question
         run();
     });
     function jump(n) { stop(); i = Math.max(0, Math.min(steps.length - 1, n)); show(i); if (playing) run(); else setBtn(); }
