@@ -20,6 +20,7 @@
         <div class="listen-emoji" data-emoji aria-hidden="true">@Model.Chapter.Icon</div>
         <p class="listen-caption" data-caption aria-live="polite">@Model.Chapter.Title</p>
         <div class="listen-wait" data-wait aria-hidden="true"><span></span></div>
+        <div class="listen-hear" aria-hidden="true"><span data-level>🎤</span></div>
     </div>
 
     <div class="listen-controls">
@@ -31,6 +32,14 @@
         <button type="button" class="linkish" data-again>🔁 @(hindi ? "फिर से सुनो" : "Say it again")</button> ·
         <button type="button" class="linkish" data-words>👁 @(hindi ? "शब्द छुपाओ" : "Hide words")</button>
     </p>
+    @if (!hindi)
+    {
+        <div class="listen-mic">
+            <button type="button" class="btn btn-ghost" data-mic aria-pressed="false">🎤 Let me answer with my voice</button>
+            <p class="listen-mic-status" data-mic-status>Say the answer out loud. The voice will tell you the answer.</p>
+            <p class="listen-mic-note">Your voice stays on this device. It is never sent anywhere.</p>
+        </div>
+    }
     <p class="listen-novoice" data-novoice hidden>🔇 @(hindi ? "इस डिवाइस में हिंदी आवाज़ नहीं मिली। Chrome या Edge में खोलें।" : "No voice found on this device. Please open the site in Chrome or Edge.")</p>
 
     <div class="listen-finish" data-finish hidden>

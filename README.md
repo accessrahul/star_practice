@@ -33,7 +33,9 @@ Or open `StarPractice.Web.csproj` in Visual Studio 2022 and press F5.
 
 Edit any file in `Data/` (`maths`, `english`, `hindi`, `grammar`, `computer`, `gk`). A new JSON file there becomes a new subject, then restart the app.
 
-GK is a Learn-only subject (`"learnOnly": true` in `Data/gk.json`) with no Practice tests. Its Learn page is an audio lesson (`Views/Practice/Listen.cshtml`, `wwwroot/js/listen.js`): a teacher voice reads each fact, says "say it with me", asks every question with a pause to answer aloud, then recaps. The script is built from the lesson cards and questions by `Services/ListenScript.cs`. A chapter can set `"speechLang": "hi-IN"` to read its lesson aloud in Hindi.
+GK is a Learn-only subject (`"learnOnly": true` in `Data/gk.json`) with no Practice tests. Its Learn page is an audio lesson (`Views/Practice/Listen.cshtml`, `wwwroot/js/listen.js`). Each chapter's words come from a hand-written script (`audio.script` in `Data/Lessons/gk.json`: intro, teach, quiz, ask, answer, praise, recap, end), spoken line by line by `Services/ListenScript.cs`. A chapter can set `"speechLang": "hi-IN"` to read its lesson aloud in Hindi.
+
+**Voice answers (optional):** the "Let me answer with my voice" button turns on speech recognition. After each question the page listens, the Whisper `tiny.en` model turns the child's words into text inside the browser (`wwwroot/js/hear.js`, using transformers.js and ONNX Runtime in `wwwroot/lib/whisper/`), and the voice says whether the answer is right before giving the answer. Recordings never leave the device. The model (about 40 MB, from Hugging Face `onnx-community/whisper-tiny.en`) and the speech engine (about 27 MB) download once and are cached by the browser. Answers are checked leniently: key words only, number words equal digits, and names may be slightly misheard.
 
 ```json
 { "type": "mcq",  "text": "Which season is hot?", "options": ["Summer", "Winter"], "answer": ["Summer"], "explain": "optional tip" }

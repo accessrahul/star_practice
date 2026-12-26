@@ -20,6 +20,8 @@ public class LessonAudio
 {
     public List<AudioFact> Facts { get; set; } = new();
     public List<LessonExample> Qa { get; set; } = new();
+    /// <summary>When set, the whole lesson exactly as written, line by line (intro, teach, quiz, ask, answer, praise, recap, end).</summary>
+    public List<ScriptLine> Script { get; set; } = new();
 }
 
 public class AudioFact
@@ -60,4 +62,12 @@ public class LessonExample
 {
     public string Q { get; set; } = "";
     public string A { get; set; } = "";
+}
+
+/// <summary>One line of a hand-written lesson script, spoken exactly as written.</summary>
+public class ScriptLine
+{
+    public string Kind { get; set; } = "";
+    public string Text { get; set; } = "";
+    public string Emoji { get; set; } = "";
 }

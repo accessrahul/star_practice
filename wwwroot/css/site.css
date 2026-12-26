@@ -403,3 +403,13 @@ h1 { font-size: 1.75rem; font-weight: 800; }
 .listen-novoice { background: #fff3cd; border-radius: 14px; padding: .6rem .9rem; font-weight: 700; }
 .listen-finish { margin-top: 1rem; display: grid; gap: .7rem; justify-items: center; }
 .listen-finish[hidden], .listen-novoice[hidden] { display: none; }
+
+/* answering out loud (Whisper listens in the browser) */
+.listen-hear { position: absolute; top: .8rem; right: .9rem; display: none; }
+.listen-hear span { display: inline-grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: #ffe1e1; font-size: 1.4rem; transition: transform .1s; }
+.listen-stage.hearing .listen-hear { display: block; animation: listen-pulse 1s ease-in-out infinite; }
+@keyframes listen-pulse { 50% { opacity: .6; } }
+.listen-mic { text-align: center; margin: 1rem 0 .4rem; }
+.listen-mic [data-mic][aria-pressed="true"] { background: var(--accent); color: #fff; border-color: var(--accent); }
+.listen-mic-status { margin: .5rem 0 0; font-weight: 600; }
+.listen-mic-note { margin: .2rem 0 0; font-size: .85rem; opacity: .7; }

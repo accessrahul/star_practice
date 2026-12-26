@@ -16,156 +16,91 @@
       "icon": "🧍",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We see with our ____.",
-          "options": [
-            "eyes",
-            "ears",
-            "nose",
-            "hands"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we see with?",
           "answer": [
-            "eyes"
+            "We see with our eyes."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We hear with our ____.",
-          "options": [
-            "ears",
-            "eyes",
-            "legs",
-            "teeth"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we hear with?",
           "answer": [
-            "ears"
+            "We hear with our ears."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We smell with our ____.",
-          "options": [
-            "nose",
-            "tongue",
-            "hair",
-            "eyes"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we smell with?",
           "answer": [
-            "nose"
+            "We smell with our nose."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We taste with our ____.",
-          "options": [
-            "tongue",
-            "ears",
-            "nose",
-            "nails"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we taste with?",
           "answer": [
-            "tongue"
+            "We taste with our tongue."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We walk with our ____.",
-          "options": [
-            "legs",
-            "hands",
-            "ears",
-            "eyes"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we walk with?",
           "answer": [
-            "legs"
+            "We walk with our legs."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Name it",
-          "text": "How many fingers are there on one hand?",
-          "options": [
-            "5",
-            "4",
-            "10",
-            "3"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we chew with?",
           "answer": [
-            "5"
+            "We chew with our teeth."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Name it",
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we feel with?",
+          "answer": [
+            "We feel with our skin."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many fingers on one hand?",
+          "answer": [
+            "Five fingers."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
           "text": "How many eyes do we have?",
-          "options": [
-            "2",
-            "1",
-            "3",
-            "4"
-          ],
           "answer": [
-            "2"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We feel hot and cold with our ____.",
-          "options": [
-            "skin",
-            "hair",
-            "teeth",
-            "nails"
-          ],
-          "answer": [
-            "skin"
+            "Two eyes."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "We chew food with our ____.",
+          "section": "Q. Say the answer",
+          "text": "How many ears do we have?",
           "answer": [
-            "teeth"
+            "Two ears."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "We have ____ ears.",
+          "section": "Q. Say the answer",
+          "text": "How many noses do we have?",
           "answer": [
-            "2",
-            "two"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "We hear with our eyes.",
-          "options": [
-            "True",
-            "False"
-          ],
-          "answer": [
-            "False"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "We have one nose.",
-          "options": [
-            "True",
-            "False"
-          ],
-          "answer": [
-            "True"
+            "One nose."
           ]
         }
       ]
@@ -178,143 +113,75 @@
       "icon": "👨‍👩‍👧",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "My father's father is my ____.",
-          "options": [
-            "grandfather",
-            "uncle",
-            "brother",
-            "cousin"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who is father’s father?",
           "answer": [
-            "grandfather"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "My father's mother is my ____.",
-          "options": [
-            "grandmother",
-            "aunt",
-            "sister",
-            "mother"
-          ],
-          "answer": [
-            "grandmother"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "My mother's mother is my ____.",
-          "options": [
-            "nani",
-            "dadi",
-            "chachi",
-            "bua"
-          ],
-          "answer": [
-            "nani"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "My father's brother is my ____.",
-          "options": [
-            "uncle (chacha)",
-            "grandfather",
-            "cousin",
-            "nephew"
-          ],
-          "answer": [
-            "uncle (chacha)"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A family with mother, father and children is a ____ family.",
-          "options": [
-            "small",
-            "big",
-            "joint",
-            "school"
-          ],
-          "answer": [
-            "small"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A family with grandparents, uncles and aunts living together is a ____ family.",
-          "options": [
-            "joint",
-            "small",
-            "tiny",
-            "new"
-          ],
-          "answer": [
-            "joint"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should ____ our elders.",
-          "options": [
-            "respect",
-            "shout at",
-            "push",
-            "ignore"
-          ],
-          "answer": [
-            "respect"
+            "Dada."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "My mother's brother is my ____.",
+          "section": "Q. Say the answer",
+          "text": "Who is father’s mother?",
           "answer": [
-            "mama",
-            "uncle"
+            "Dadi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "My father's sister is my ____.",
+          "section": "Q. Say the answer",
+          "text": "Who is mother’s mother?",
           "answer": [
-            "bua",
-            "aunt"
+            "Nani."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "We should help our family members.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who is father’s brother?",
           "answer": [
-            "True"
+            "Chacha."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "My mother's father is my dada.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who is mother’s brother?",
           "answer": [
-            "False"
+            "Mama."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who is father’s sister?",
+          "answer": [
+            "Bua."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who lives in a small family?",
+          "answer": [
+            "Father, mother and children."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who lives in a big family?",
+          "answer": [
+            "Grandparents, uncles, aunts and cousins."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How do we treat elders?",
+          "answer": [
+            "We respect them."
           ]
         }
       ]
@@ -327,161 +194,91 @@
       "icon": "🍎",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which is the king of fruits?",
-          "options": [
-            "Mango",
-            "Apple",
-            "Banana",
-            "Grapes"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which fruit is the king of fruits?",
           "answer": [
-            "Mango"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which fruit is yellow and long?",
-          "options": [
-            "Banana",
-            "Apple",
-            "Orange",
-            "Grapes"
-          ],
-          "answer": [
-            "Banana"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which vegetable is orange and long?",
-          "options": [
-            "Carrot",
-            "Potato",
-            "Peas",
-            "Onion"
-          ],
-          "answer": [
-            "Carrot"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which vegetable grows under the ground?",
-          "options": [
-            "Potato",
-            "Tomato",
-            "Brinjal",
-            "Peas"
-          ],
-          "answer": [
-            "Potato"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which fruit is red and round?",
-          "options": [
-            "Apple",
-            "Banana",
-            "Mango",
-            "Pear"
-          ],
-          "answer": [
-            "Apple"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Find the odd one out",
-          "text": "Find the odd one out.",
-          "options": [
-            "Carrot",
-            "Apple",
-            "Banana",
-            "Mango"
-          ],
-          "answer": [
-            "Carrot"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Find the odd one out",
-          "text": "Find the odd one out.",
-          "options": [
-            "Grapes",
-            "Potato",
-            "Onion",
-            "Spinach"
-          ],
-          "answer": [
-            "Grapes"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which vegetable makes our eyes water when we cut it?",
-          "options": [
-            "Onion",
-            "Tomato",
-            "Cabbage",
-            "Potato"
-          ],
-          "answer": [
-            "Onion"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which fruit has a hard green shell and sweet water inside?",
-          "options": [
-            "Coconut",
-            "Apple",
-            "Grapes",
-            "Banana"
-          ],
-          "answer": [
-            "Coconut"
+            "Mango."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "Spinach is a ____ leafy vegetable.",
+          "section": "Q. Say the answer",
+          "text": "Which fruit is yellow and long?",
           "answer": [
-            "green"
+            "Banana."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "Fruits and vegetables keep us healthy.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which fruit is red and round?",
           "answer": [
-            "True"
+            "Apple."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "Tomato is blue in colour.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which fruit has sweet water inside?",
           "answer": [
-            "False"
+            "Coconut."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour is carrot?",
+          "answer": [
+            "Orange."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which vegetable grows under the ground?",
+          "answer": [
+            "Potato."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which vegetable makes eyes water?",
+          "answer": [
+            "Onion."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour is spinach?",
+          "answer": [
+            "Green."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour is tomato?",
+          "answer": [
+            "Red."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Is carrot a fruit or vegetable?",
+          "answer": [
+            "Vegetable."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Are grapes a fruit or vegetable?",
+          "answer": [
+            "Fruit."
           ]
         }
       ]
@@ -494,192 +291,115 @@
       "icon": "🐘",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
+          "type": "fill",
+          "section": "Q. Say the answer",
           "text": "Which animal gives us milk?",
-          "options": [
-            "Cow",
-            "Lion",
-            "Dog",
-            "Tiger"
-          ],
           "answer": [
-            "Cow"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which animal is the king of the jungle?",
-          "options": [
-            "Lion",
-            "Cat",
-            "Horse",
-            "Goat"
-          ],
-          "answer": [
-            "Lion"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which is the biggest land animal?",
-          "options": [
-            "Elephant",
-            "Dog",
-            "Rabbit",
-            "Cat"
-          ],
-          "answer": [
-            "Elephant"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which animal guards our house?",
-          "options": [
-            "Dog",
-            "Cow",
-            "Fish",
-            "Hen"
-          ],
-          "answer": [
-            "Dog"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which animal is called the ship of the desert?",
-          "options": [
-            "Camel",
-            "Horse",
-            "Elephant",
-            "Deer"
-          ],
-          "answer": [
-            "Camel"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A lion lives in a ____.",
-          "options": [
-            "den",
-            "kennel",
-            "stable",
-            "nest"
-          ],
-          "answer": [
-            "den"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A dog lives in a ____.",
-          "options": [
-            "kennel",
-            "den",
-            "nest",
-            "hive"
-          ],
-          "answer": [
-            "kennel"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A horse lives in a ____.",
-          "options": [
-            "stable",
-            "burrow",
-            "web",
-            "den"
-          ],
-          "answer": [
-            "stable"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The young one of a cat is a ____.",
-          "options": [
-            "kitten",
-            "puppy",
-            "calf",
-            "cub"
-          ],
-          "answer": [
-            "kitten"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The young one of a dog is a ____.",
-          "options": [
-            "puppy",
-            "kitten",
-            "lamb",
-            "chick"
-          ],
-          "answer": [
-            "puppy"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A cow says ____.",
-          "options": [
-            "moo",
-            "bow-wow",
-            "meow",
-            "roar"
-          ],
-          "answer": [
-            "moo"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Find the odd one out",
-          "text": "Find the odd one out.",
-          "options": [
-            "Tiger",
-            "Cow",
-            "Goat",
-            "Buffalo"
-          ],
-          "answer": [
-            "Tiger"
+            "Cow."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "A cat says ____.",
+          "section": "Q. Say the answer",
+          "text": "Who is the king of the jungle?",
           "answer": [
-            "meow",
-            "mew"
+            "Lion."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "A fish lives in water.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which is the biggest land animal?",
           "answer": [
-            "True"
+            "Elephant."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which animal guards our house?",
+          "answer": [
+            "Dog."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which animal is the ship of the desert?",
+          "answer": [
+            "Camel."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Where does a lion live?",
+          "answer": [
+            "In a den."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Where does a dog live?",
+          "answer": [
+            "In a kennel."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Where does a horse live?",
+          "answer": [
+            "In a stable."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Where does a fish live?",
+          "answer": [
+            "In water."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What is a baby cat called?",
+          "answer": [
+            "Kitten."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What is a baby dog called?",
+          "answer": [
+            "Puppy."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What does a cow say?",
+          "answer": [
+            "Moo."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What does a cat say?",
+          "answer": [
+            "Meow."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Is a tiger a pet or wild animal?",
+          "answer": [
+            "Wild animal."
           ]
         }
       ]
@@ -692,161 +412,91 @@
       "icon": "🦜",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which is our national bird?",
-          "options": [
-            "Peacock",
-            "Crow",
-            "Parrot",
-            "Sparrow"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which bird is our national bird?",
           "answer": [
-            "Peacock"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which bird can talk like us?",
-          "options": [
-            "Parrot",
-            "Crow",
-            "Owl",
-            "Duck"
-          ],
-          "answer": [
-            "Parrot"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which bird can see at night?",
-          "options": [
-            "Owl",
-            "Hen",
-            "Sparrow",
-            "Pigeon"
-          ],
-          "answer": [
-            "Owl"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which bird can swim?",
-          "options": [
-            "Duck",
-            "Crow",
-            "Parrot",
-            "Eagle"
-          ],
-          "answer": [
-            "Duck"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which bird is black and says caw-caw?",
-          "options": [
-            "Crow",
-            "Parrot",
-            "Peacock",
-            "Swan"
-          ],
-          "answer": [
-            "Crow"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which bird gives us eggs?",
-          "options": [
-            "Hen",
-            "Owl",
-            "Crow",
-            "Eagle"
-          ],
-          "answer": [
-            "Hen"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Birds live in a ____.",
-          "options": [
-            "nest",
-            "den",
-            "kennel",
-            "stable"
-          ],
-          "answer": [
-            "nest"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Birds have ____ to fly.",
-          "options": [
-            "wings",
-            "fins",
-            "horns",
-            "tails only"
-          ],
-          "answer": [
-            "wings"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which bird cannot fly?",
-          "options": [
-            "Ostrich",
-            "Parrot",
-            "Sparrow",
-            "Crow"
-          ],
-          "answer": [
-            "Ostrich"
+            "Peacock."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "A parrot is ____ in colour.",
+          "section": "Q. Say the answer",
+          "text": "Which bird can talk?",
           "answer": [
-            "green"
+            "Parrot."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "Birds have two legs.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which bird can see at night?",
           "answer": [
-            "True"
+            "Owl."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "A peacock lives in water.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which bird can swim?",
           "answer": [
-            "False"
+            "Duck."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which bird is black and says caw-caw?",
+          "answer": [
+            "Crow."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which bird gives us eggs?",
+          "answer": [
+            "Hen."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Where do birds live?",
+          "answer": [
+            "In nests."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do birds use to fly?",
+          "answer": [
+            "Wings."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which bird cannot fly?",
+          "answer": [
+            "Ostrich."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour is a parrot?",
+          "answer": [
+            "Green."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many legs does a bird have?",
+          "answer": [
+            "Two legs."
           ]
         }
       ]
@@ -859,164 +509,99 @@
       "icon": "🎨",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The colour of the sky is ____.",
-          "options": [
-            "blue",
-            "red",
-            "black",
-            "brown"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour is the sky?",
           "answer": [
-            "blue"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The colour of grass is ____.",
-          "options": [
-            "green",
-            "pink",
-            "white",
-            "orange"
-          ],
-          "answer": [
-            "green"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The colour of milk is ____.",
-          "options": [
-            "white",
-            "yellow",
-            "blue",
-            "green"
-          ],
-          "answer": [
-            "white"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The colour of the sun is ____.",
-          "options": [
-            "yellow",
-            "green",
-            "purple",
-            "black"
-          ],
-          "answer": [
-            "yellow"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A ball is ____ in shape.",
-          "options": [
-            "round",
-            "square",
-            "triangle",
-            "flat"
-          ],
-          "answer": [
-            "round"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which shape has 3 sides?",
-          "options": [
-            "Triangle",
-            "Square",
-            "Circle",
-            "Rectangle"
-          ],
-          "answer": [
-            "Triangle"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which shape has 4 equal sides?",
-          "options": [
-            "Square",
-            "Triangle",
-            "Circle",
-            "Oval"
-          ],
-          "answer": [
-            "Square"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A wheel is shaped like a ____.",
-          "options": [
-            "circle",
-            "triangle",
-            "square",
-            "star"
-          ],
-          "answer": [
-            "circle"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Red and yellow mixed together make ____.",
-          "options": [
-            "orange",
-            "green",
-            "purple",
-            "black"
-          ],
-          "answer": [
-            "orange"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Blue and yellow mixed together make ____.",
-          "options": [
-            "green",
-            "orange",
-            "pink",
-            "brown"
-          ],
-          "answer": [
-            "green"
+            "Blue."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "A rainbow has ____ colours.",
+          "section": "Q. Say the answer",
+          "text": "What colour is the grass?",
           "answer": [
-            "7",
-            "seven"
+            "Green."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "A circle has corners.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour is milk?",
           "answer": [
-            "False"
+            "White."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour is the sun?",
+          "answer": [
+            "Yellow."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What shape is a ball?",
+          "answer": [
+            "Circle."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which shape has three sides?",
+          "answer": [
+            "Triangle."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which shape has four equal sides?",
+          "answer": [
+            "Square."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What shape is a wheel?",
+          "answer": [
+            "Circle."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour do red and yellow make?",
+          "answer": [
+            "Orange."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What colour do blue and yellow make?",
+          "answer": [
+            "Green."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many colours in a rainbow?",
+          "answer": [
+            "Seven."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Does a circle have corners?",
+          "answer": [
+            "No."
           ]
         }
       ]
@@ -1029,163 +614,99 @@
       "icon": "👩‍⚕️",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who treats us when we are sick?",
-          "options": [
-            "Doctor",
-            "Cobbler",
-            "Tailor",
-            "Farmer"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who helps us when we are sick?",
           "answer": [
-            "Doctor"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who grows food for us?",
-          "options": [
-            "Farmer",
-            "Postman",
-            "Barber",
-            "Driver"
-          ],
-          "answer": [
-            "Farmer"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who brings our letters?",
-          "options": [
-            "Postman",
-            "Teacher",
-            "Cook",
-            "Painter"
-          ],
-          "answer": [
-            "Postman"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who teaches us in school?",
-          "options": [
-            "Teacher",
-            "Doctor",
-            "Carpenter",
-            "Guard"
-          ],
-          "answer": [
-            "Teacher"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who stitches our clothes?",
-          "options": [
-            "Tailor",
-            "Cobbler",
-            "Barber",
-            "Milkman"
-          ],
-          "answer": [
-            "Tailor"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who mends our shoes?",
-          "options": [
-            "Cobbler",
-            "Tailor",
-            "Potter",
-            "Baker"
-          ],
-          "answer": [
-            "Cobbler"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who makes tables and chairs from wood?",
-          "options": [
-            "Carpenter",
-            "Potter",
-            "Farmer",
-            "Doctor"
-          ],
-          "answer": [
-            "Carpenter"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who puts out a fire?",
-          "options": [
-            "Firefighter",
-            "Postman",
-            "Cook",
-            "Teacher"
-          ],
-          "answer": [
-            "Firefighter"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who keeps us safe and catches thieves?",
-          "options": [
-            "Police officer",
-            "Barber",
-            "Tailor",
-            "Painter"
-          ],
-          "answer": [
-            "Police officer"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who cuts our hair?",
-          "options": [
-            "Barber",
-            "Cobbler",
-            "Carpenter",
-            "Farmer"
-          ],
-          "answer": [
-            "Barber"
+            "Doctor."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "A ____ makes pots from clay.",
+          "section": "Q. Say the answer",
+          "text": "Who grows food for us?",
           "answer": [
-            "potter"
+            "Farmer."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "We should say thank you to our helpers.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who brings our letters?",
           "answer": [
-            "True"
+            "Postman."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who teaches us in school?",
+          "answer": [
+            "Teacher."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who stitches our clothes?",
+          "answer": [
+            "Tailor."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who mends our shoes?",
+          "answer": [
+            "Cobbler."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who makes tables and chairs?",
+          "answer": [
+            "Carpenter."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who puts out fire?",
+          "answer": [
+            "Firefighter."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who keeps us safe?",
+          "answer": [
+            "Police officer."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who cuts our hair?",
+          "answer": [
+            "Barber."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who makes pots from clay?",
+          "answer": [
+            "Potter."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we say to our helpers?",
+          "answer": [
+            "Thank you."
           ]
         }
       ]
@@ -1198,163 +719,83 @@
       "icon": "🚌",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which one flies in the sky?",
-          "options": [
-            "Aeroplane",
-            "Bus",
-            "Ship",
-            "Train"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What flies in the sky?",
           "answer": [
-            "Aeroplane"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which one moves on water?",
-          "options": [
-            "Ship",
-            "Car",
-            "Bus",
-            "Cycle"
-          ],
-          "answer": [
-            "Ship"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which one runs on rails (tracks)?",
-          "options": [
-            "Train",
-            "Boat",
-            "Scooter",
-            "Aeroplane"
-          ],
-          "answer": [
-            "Train"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which one has two wheels?",
-          "options": [
-            "Bicycle",
-            "Car",
-            "Bus",
-            "Truck"
-          ],
-          "answer": [
-            "Bicycle"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which one has three wheels?",
-          "options": [
-            "Auto-rickshaw",
-            "Bicycle",
-            "Car",
-            "Truck"
-          ],
-          "answer": [
-            "Auto-rickshaw"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Find the odd one out",
-          "text": "Find the odd one out.",
-          "options": [
-            "Ship",
-            "Bus",
-            "Car",
-            "Scooter"
-          ],
-          "answer": [
-            "Ship"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Find the odd one out",
-          "text": "Find the odd one out.",
-          "options": [
-            "Train",
-            "Aeroplane",
-            "Helicopter",
-            "Jet"
-          ],
-          "answer": [
-            "Train"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A red traffic light means ____.",
-          "options": [
-            "stop",
-            "go",
-            "run",
-            "wait and go"
-          ],
-          "answer": [
-            "stop"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "A green traffic light means ____.",
-          "options": [
-            "go",
-            "stop",
-            "sleep",
-            "turn back"
-          ],
-          "answer": [
-            "go"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should cross the road at the ____.",
-          "options": [
-            "zebra crossing",
-            "middle of the road",
-            "corner running",
-            "bus stop"
-          ],
-          "answer": [
-            "zebra crossing"
+            "Aeroplane."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "A ____ traffic light means get ready.",
+          "section": "Q. Say the answer",
+          "text": "What moves on water?",
           "answer": [
-            "yellow"
+            "Ship."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "A boat moves on land.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What runs on rails?",
           "answer": [
-            "False"
+            "Train."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many wheels does a bicycle have?",
+          "answer": [
+            "Two."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many wheels does an auto-rickshaw have?",
+          "answer": [
+            "Three."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What does red light mean?",
+          "answer": [
+            "Stop."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What does yellow light mean?",
+          "answer": [
+            "Get ready."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What does green light mean?",
+          "answer": [
+            "Go."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Where should we cross the road?",
+          "answer": [
+            "At zebra crossing."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Does a boat move on land or water?",
+          "answer": [
+            "On water."
           ]
         }
       ]
@@ -1367,157 +808,91 @@
       "icon": "📅",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Name it",
-          "text": "How many days are there in a week?",
-          "options": [
-            "7",
-            "5",
-            "10",
-            "12"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many days in a week?",
           "answer": [
-            "7"
+            "Seven."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Name it",
-          "text": "How many months are there in a year?",
-          "options": [
-            "12",
-            "7",
-            "10",
-            "30"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many months in a year?",
           "answer": [
-            "12"
+            "Twelve."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
+          "type": "fill",
+          "section": "Q. Say the answer",
           "text": "Which day comes after Monday?",
-          "options": [
-            "Tuesday",
-            "Sunday",
-            "Friday",
-            "Wednesday"
-          ],
           "answer": [
-            "Tuesday"
+            "Tuesday."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which day is a holiday for most schools?",
-          "options": [
-            "Sunday",
-            "Monday",
-            "Tuesday",
-            "Thursday"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which day comes before Saturday?",
           "answer": [
-            "Sunday"
+            "Friday."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which is the first month of the year?",
-          "options": [
-            "January",
-            "March",
-            "December",
-            "June"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which day is a holiday?",
           "answer": [
-            "January"
+            "Sunday."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which is the last month of the year?",
-          "options": [
-            "December",
-            "January",
-            "October",
-            "May"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which is the first month?",
           "answer": [
-            "December"
+            "January."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which month comes after January?",
+          "answer": [
+            "February."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which is the last month?",
+          "answer": [
+            "December."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
           "text": "In which season do we wear sweaters?",
-          "options": [
-            "Winter",
-            "Summer",
-            "Rainy",
-            "Spring"
-          ],
           "answer": [
-            "Winter"
+            "Winter."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "In which season do we use an umbrella and raincoat?",
-          "options": [
-            "Rainy",
-            "Winter",
-            "Summer",
-            "Spring"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "In which season do we use umbrella?",
           "answer": [
-            "Rainy"
+            "Rainy season."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
+          "type": "fill",
+          "section": "Q. Say the answer",
           "text": "In which season is it very hot?",
-          "options": [
-            "Summer",
-            "Winter",
-            "Rainy",
-            "Spring"
-          ],
           "answer": [
-            "Summer"
-          ]
-        },
-        {
-          "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "The day before Saturday is ____.",
-          "answer": [
-            "friday"
-          ]
-        },
-        {
-          "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "The month after January is ____.",
-          "answer": [
-            "february"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "The sun shines at night.",
-          "options": [
-            "True",
-            "False"
-          ],
-          "answer": [
-            "False"
+            "Summer."
           ]
         }
       ]
@@ -1530,163 +905,83 @@
       "icon": "🪔",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which festival is called the festival of lights?",
-          "options": [
-            "Diwali",
-            "Holi",
-            "Christmas",
-            "Eid"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which festival is the festival of lights?",
           "answer": [
-            "Diwali"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which festival is called the festival of colours?",
-          "options": [
-            "Holi",
-            "Diwali",
-            "Onam",
-            "Lohri"
-          ],
-          "answer": [
-            "Holi"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "On which festival do we decorate a Christmas tree?",
-          "options": [
-            "Christmas",
-            "Diwali",
-            "Holi",
-            "Pongal"
-          ],
-          "answer": [
-            "Christmas"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "On which festival do sisters tie rakhi on their brothers' wrists?",
-          "options": [
-            "Raksha Bandhan",
-            "Diwali",
-            "Eid",
-            "Christmas"
-          ],
-          "answer": [
-            "Raksha Bandhan"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which festival do we celebrate by eating sweet sewaiyan and hugging friends?",
-          "options": [
-            "Eid",
-            "Holi",
-            "Lohri",
-            "Onam"
-          ],
-          "answer": [
-            "Eid"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "On Diwali we light ____.",
-          "options": [
-            "diyas",
-            "kites",
-            "rakhis",
-            "trees"
-          ],
-          "answer": [
-            "diyas"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Gurupurab is the festival of the ____.",
-          "options": [
-            "Sikhs",
-            "farmers only",
-            "birds",
-            "doctors"
-          ],
-          "answer": [
-            "Sikhs"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our Independence Day is on ____.",
-          "options": [
-            "15 August",
-            "26 January",
-            "2 October",
-            "25 December"
-          ],
-          "answer": [
-            "15 August"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our Republic Day is on ____.",
-          "options": [
-            "26 January",
-            "15 August",
-            "14 November",
-            "1 May"
-          ],
-          "answer": [
-            "26 January"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Children's Day is on ____.",
-          "options": [
-            "14 November",
-            "15 August",
-            "5 September",
-            "2 October"
-          ],
-          "answer": [
-            "14 November"
+            "Diwali."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "Christmas is on 25 ____.",
+          "section": "Q. Say the answer",
+          "text": "Which festival is the festival of colours?",
           "answer": [
-            "december"
+            "Holi."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "Festivals bring joy and happiness.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "On which festival do we decorate a Christmas tree?",
           "answer": [
-            "True"
+            "Christmas."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "On which festival do sisters tie rakhi?",
+          "answer": [
+            "Raksha Bandhan."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "On which festival do we eat sewaiyan?",
+          "answer": [
+            "Eid."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we light on Diwali?",
+          "answer": [
+            "Diyas."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "When is Christmas?",
+          "answer": [
+            "25 December."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "When is Independence Day?",
+          "answer": [
+            "15 August."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "When is Republic Day?",
+          "answer": [
+            "26 January."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "When is Children’s Day?",
+          "answer": [
+            "14 November."
           ]
         }
       ]
@@ -1699,178 +994,99 @@
       "icon": "🇮🇳",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The name of our country is ____.",
-          "options": [
-            "India",
-            "Nepal",
-            "China",
-            "Japan"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What is the name of our country?",
           "answer": [
-            "India"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The capital of India is ____.",
-          "options": [
-            "New Delhi",
-            "Mumbai",
-            "Kolkata",
-            "Chennai"
-          ],
-          "answer": [
-            "New Delhi"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our national animal is the ____.",
-          "options": [
-            "tiger",
-            "lion",
-            "elephant",
-            "cow"
-          ],
-          "answer": [
-            "tiger"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our national flower is the ____.",
-          "options": [
-            "lotus",
-            "rose",
-            "sunflower",
-            "lily"
-          ],
-          "answer": [
-            "lotus"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our national fruit is the ____.",
-          "options": [
-            "mango",
-            "apple",
-            "banana",
-            "orange"
-          ],
-          "answer": [
-            "mango"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our national bird is the ____.",
-          "options": [
-            "peacock",
-            "parrot",
-            "crow",
-            "pigeon"
-          ],
-          "answer": [
-            "peacock"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "How many colours are there in our national flag?",
-          "options": [
-            "3",
-            "2",
-            "4",
-            "5"
-          ],
-          "answer": [
-            "3"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "The wheel in the middle of our flag is the ____.",
-          "options": [
-            "Ashoka Chakra",
-            "sun",
-            "moon",
-            "star"
-          ],
-          "answer": [
-            "Ashoka Chakra"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our national song is ____.",
-          "options": [
-            "Vande Mataram",
-            "Jana Gana Mana",
-            "Twinkle Twinkle",
-            "Happy Birthday"
-          ],
-          "answer": [
-            "Vande Mataram"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Our national anthem is ____.",
-          "options": [
-            "Jana Gana Mana",
-            "Vande Mataram",
-            "Saare Jahan Se Achha",
-            "Ek Do Teen"
-          ],
-          "answer": [
-            "Jana Gana Mana"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Who is called the Father of the Nation?",
-          "options": [
-            "Mahatma Gandhi",
-            "Jawaharlal Nehru",
-            "Bhagat Singh",
-            "Subhas Chandra Bose"
-          ],
-          "answer": [
-            "Mahatma Gandhi"
+            "India."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "The top colour of our flag is ____.",
+          "section": "Q. Say the answer",
+          "text": "What is the capital of India?",
           "answer": [
-            "saffron",
-            "kesari"
+            "New Delhi."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "The middle colour of our flag is white.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which animal is our national animal?",
           "answer": [
-            "True"
+            "Tiger."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which bird is our national bird?",
+          "answer": [
+            "Peacock."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which flower is our national flower?",
+          "answer": [
+            "Lotus."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which fruit is our national fruit?",
+          "answer": [
+            "Mango."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many colours in our flag?",
+          "answer": [
+            "Three."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Which colour is on top of the flag?",
+          "answer": [
+            "Saffron."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What is the wheel in the flag called?",
+          "answer": [
+            "Ashoka Chakra."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What is our national anthem?",
+          "answer": [
+            "Jana Gana Mana."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What is our national song?",
+          "answer": [
+            "Vande Mataram."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Who is Father of the Nation?",
+          "answer": [
+            "Mahatma Gandhi."
           ]
         }
       ]
@@ -1883,163 +1099,91 @@
       "icon": "🪥",
       "questions": [
         {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should brush our teeth ____.",
-          "options": [
-            "twice a day",
-            "once a week",
-            "never",
-            "once a month"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How many times a day should we brush teeth?",
           "answer": [
-            "twice a day"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should wash our hands ____ eating.",
-          "options": [
-            "before",
-            "never",
-            "only after sleeping",
-            "without soap"
-          ],
-          "answer": [
-            "before"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should take a bath ____.",
-          "options": [
-            "every day",
-            "once a month",
-            "never",
-            "once a year"
-          ],
-          "answer": [
-            "every day"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which is a good habit?",
-          "options": [
-            "Throwing litter in the dustbin",
-            "Shouting in class",
-            "Wasting water",
-            "Plucking flowers"
-          ],
-          "answer": [
-            "Throwing litter in the dustbin"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "Which is a bad habit?",
-          "options": [
-            "Biting nails",
-            "Sleeping on time",
-            "Eating fruits",
-            "Saying sorry"
-          ],
-          "answer": [
-            "Biting nails"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should not play with ____.",
-          "options": [
-            "fire and matchsticks",
-            "a ball",
-            "blocks",
-            "friends"
-          ],
-          "answer": [
-            "fire and matchsticks"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should not touch electric ____.",
-          "options": [
-            "switches with wet hands",
-            "books",
-            "toys",
-            "pencils"
-          ],
-          "answer": [
-            "switches with wet hands"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should not take sweets from ____.",
-          "options": [
-            "strangers",
-            "mother",
-            "father",
-            "grandmother"
-          ],
-          "answer": [
-            "strangers"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "We should cut our nails ____.",
-          "options": [
-            "every week",
-            "never",
-            "once a year",
-            "with teeth"
-          ],
-          "answer": [
-            "every week"
-          ]
-        },
-        {
-          "type": "mcq",
-          "section": "Q. Choose the correct answer",
-          "text": "When someone helps us we say ____.",
-          "options": [
-            "thank you",
-            "go away",
-            "nothing",
-            "no"
-          ],
-          "answer": [
-            "thank you"
+            "Two times."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Fill in the blank",
-          "text": "When we make a mistake we say ____.",
+          "section": "Q. Say the answer",
+          "text": "When should we wash hands?",
           "answer": [
-            "sorry"
+            "Before eating."
           ]
         },
         {
-          "type": "mcq",
-          "section": "Q. True or False",
-          "text": "We should cover our mouth when we sneeze.",
-          "options": [
-            "True",
-            "False"
-          ],
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "How often should we take bath?",
           "answer": [
-            "True"
+            "Every day."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Where should we throw litter?",
+          "answer": [
+            "In the dustbin."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Is biting nails a good habit or bad habit?",
+          "answer": [
+            "Bad habit."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Should we play with fire?",
+          "answer": [
+            "No."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Should we touch switches with wet hands?",
+          "answer": [
+            "No."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "Should we take sweets from strangers?",
+          "answer": [
+            "No."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we say when someone helps us?",
+          "answer": [
+            "Thank you."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What do we say when we make a mistake?",
+          "answer": [
+            "Sorry."
+          ]
+        },
+        {
+          "type": "fill",
+          "section": "Q. Say the answer",
+          "text": "What should we do when we sneeze?",
+          "answer": [
+            "Cover our mouth."
           ]
         }
       ]
@@ -2053,250 +1197,250 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "In which continent is India?",
           "answer": [
-            "India is in the continent of Asia."
+            "Asia."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is the capital of India?",
           "answer": [
-            "The capital of India is New Delhi."
+            "New Delhi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "How many states does India have?",
           "answer": [
-            "India has 28 states."
+            "28."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many union territories does India have?",
+          "section": "Q. Say the answer",
+          "text": "How many union territories?",
           "answer": [
-            "India has 8 union territories."
+            "8."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is our national flag called?",
+          "section": "Q. Say the answer",
+          "text": "What is our flag called?",
           "answer": [
-            "Our national flag is called the Tiranga."
+            "Tiranga."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What are the colours of our flag?",
           "answer": [
-            "Our flag is saffron, white and green."
+            "Saffron, white and green."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many spokes does the Ashoka Chakra have?",
+          "section": "Q. Say the answer",
+          "text": "How many spokes in Ashoka Chakra?",
           "answer": [
-            "The Ashoka Chakra has 24 spokes."
+            "24."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national emblem?",
           "answer": [
-            "Our national emblem is the Ashoka Pillar."
+            "Ashoka Pillar."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is written on our national emblem?",
+          "section": "Q. Say the answer",
+          "text": "What is written on the national emblem?",
           "answer": [
-            "Satyameva Jayate is written on our national emblem."
+            "Satyameva Jayate."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national anthem?",
           "answer": [
-            "Our national anthem is Jana Gana Mana."
+            "Jana Gana Mana."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who wrote Jana Gana Mana?",
           "answer": [
-            "Rabindranath Tagore wrote Jana Gana Mana."
+            "Rabindranath Tagore."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national song?",
           "answer": [
-            "Our national song is Vande Mataram."
+            "Vande Mataram."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who wrote Vande Mataram?",
           "answer": [
-            "Bankim Chandra Chatterjee wrote Vande Mataram."
+            "Bankim Chandra Chatterjee."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national animal?",
           "answer": [
-            "Our national animal is the tiger."
+            "Tiger."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national bird?",
           "answer": [
-            "Our national bird is the peacock."
+            "Peacock."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national flower?",
           "answer": [
-            "Our national flower is the lotus."
+            "Lotus."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national tree?",
           "answer": [
-            "Our national tree is the banyan tree."
+            "Banyan."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national fruit?",
           "answer": [
-            "Our national fruit is the mango."
+            "Mango."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national river?",
           "answer": [
-            "Our national river is the Ganga."
+            "Ganga."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our national water animal?",
           "answer": [
-            "Our national water animal is the Ganga river dolphin."
+            "Ganga river dolphin."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What is our money called?",
           "answer": [
-            "Our money is called the Indian rupee."
+            "Indian rupee."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "When do we celebrate Independence Day?",
+          "section": "Q. Say the answer",
+          "text": "When is Independence Day?",
           "answer": [
-            "We celebrate Independence Day on the 15th of August."
+            "15 August."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "In which year did India become free?",
           "answer": [
-            "India became free in 1947."
+            "1947."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "When do we celebrate Republic Day?",
+          "section": "Q. Say the answer",
+          "text": "When is Republic Day?",
           "answer": [
-            "We celebrate Republic Day on the 26th of January."
+            "26 January."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "In which year did our Constitution start?",
+          "section": "Q. Say the answer",
+          "text": "In which year did Constitution start?",
           "answer": [
-            "Our Constitution started in 1950."
+            "1950."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "When do we celebrate Gandhi Jayanti?",
+          "section": "Q. Say the answer",
+          "text": "When is Gandhi Jayanti?",
           "answer": [
-            "We celebrate Gandhi Jayanti on the 2nd of October."
+            "2 October."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who was the first President of India?",
+          "section": "Q. Say the answer",
+          "text": "Who was the first President?",
           "answer": [
-            "Doctor Rajendra Prasad was the first President of India."
+            "Dr Rajendra Prasad."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who was the first Prime Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who was the first Prime Minister?",
           "answer": [
-            "Pandit Jawaharlal Nehru was the first Prime Minister of India."
+            "Pandit Jawaharlal Nehru."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which is the biggest state of India by size?",
+          "section": "Q. Say the answer",
+          "text": "Which is the biggest state by size?",
           "answer": [
-            "Rajasthan is the biggest state of India by size."
+            "Rajasthan."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which is the smallest state of India by size?",
+          "section": "Q. Say the answer",
+          "text": "Which is the smallest state by size?",
           "answer": [
-            "Goa is the smallest state of India by size."
+            "Goa."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which state has the most people?",
           "answer": [
-            "Uttar Pradesh has the most people."
+            "Uttar Pradesh."
           ]
         }
       ]
@@ -2310,250 +1454,250 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Andhra Pradesh?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Andhra Pradesh?",
           "answer": [
-            "The capital of Andhra Pradesh is Amaravati."
+            "Amaravati."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Arunachal Pradesh?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Arunachal Pradesh?",
           "answer": [
-            "The capital of Arunachal Pradesh is Itanagar."
+            "Itanagar."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Assam?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Assam?",
           "answer": [
-            "The capital of Assam is Dispur."
+            "Dispur."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Bihar?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Bihar?",
           "answer": [
-            "The capital of Bihar is Patna."
+            "Patna."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Chhattisgarh?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Chhattisgarh?",
           "answer": [
-            "The capital of Chhattisgarh is Raipur."
+            "Raipur."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Goa?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Goa?",
           "answer": [
-            "The capital of Goa is Panaji."
+            "Panaji."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Gujarat?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Gujarat?",
           "answer": [
-            "The capital of Gujarat is Gandhinagar."
+            "Gandhinagar."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Haryana?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Haryana?",
           "answer": [
-            "The capital of Haryana is Chandigarh."
+            "Chandigarh."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Himachal Pradesh?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Himachal Pradesh?",
           "answer": [
-            "The capital of Himachal Pradesh is Shimla."
+            "Shimla."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Jharkhand?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Jharkhand?",
           "answer": [
-            "The capital of Jharkhand is Ranchi."
+            "Ranchi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Karnataka?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Karnataka?",
           "answer": [
-            "The capital of Karnataka is Bengaluru."
+            "Bengaluru."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Kerala?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Kerala?",
           "answer": [
-            "The capital of Kerala is Thiruvananthapuram."
+            "Thiruvananthapuram."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Madhya Pradesh?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Madhya Pradesh?",
           "answer": [
-            "The capital of Madhya Pradesh is Bhopal."
+            "Bhopal."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Maharashtra?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Maharashtra?",
           "answer": [
-            "The capital of Maharashtra is Mumbai."
+            "Mumbai."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Manipur?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Manipur?",
           "answer": [
-            "The capital of Manipur is Imphal."
+            "Imphal."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Meghalaya?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Meghalaya?",
           "answer": [
-            "The capital of Meghalaya is Shillong."
+            "Shillong."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Mizoram?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Mizoram?",
           "answer": [
-            "The capital of Mizoram is Aizawl."
+            "Aizawl."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Nagaland?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Nagaland?",
           "answer": [
-            "The capital of Nagaland is Kohima."
+            "Kohima."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Odisha?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Odisha?",
           "answer": [
-            "The capital of Odisha is Bhubaneswar."
+            "Bhubaneswar."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Punjab?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Punjab?",
           "answer": [
-            "The capital of Punjab is Chandigarh."
+            "Chandigarh."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Rajasthan?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Rajasthan?",
           "answer": [
-            "The capital of Rajasthan is Jaipur."
+            "Jaipur."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Sikkim?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Sikkim?",
           "answer": [
-            "The capital of Sikkim is Gangtok."
+            "Gangtok."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Tamil Nadu?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Tamil Nadu?",
           "answer": [
-            "The capital of Tamil Nadu is Chennai."
+            "Chennai."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Telangana?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Telangana?",
           "answer": [
-            "The capital of Telangana is Hyderabad."
+            "Hyderabad."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Tripura?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Tripura?",
           "answer": [
-            "The capital of Tripura is Agartala."
+            "Agartala."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Uttar Pradesh?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Uttar Pradesh?",
           "answer": [
-            "The capital of Uttar Pradesh is Lucknow."
+            "Lucknow."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of Uttarakhand?",
+          "section": "Q. Say the answer",
+          "text": "Capital of Uttarakhand?",
           "answer": [
-            "The capital of Uttarakhand is Dehradun."
+            "Dehradun."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the capital of West Bengal?",
+          "section": "Q. Say the answer",
+          "text": "Capital of West Bengal?",
           "answer": [
-            "The capital of West Bengal is Kolkata."
+            "Kolkata."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which two states have Chandigarh as their capital?",
+          "section": "Q. Say the answer",
+          "text": "Which two states have Chandigarh as capital?",
           "answer": [
-            "Punjab and Haryana have Chandigarh as their capital."
+            "Punjab and Haryana."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Jaipur is the capital of which state?",
+          "section": "Q. Say the answer",
+          "text": "Jaipur is capital of which state?",
           "answer": [
-            "Jaipur is the capital of Rajasthan."
+            "Rajasthan."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Lucknow is the capital of which state?",
+          "section": "Q. Say the answer",
+          "text": "Lucknow is capital of which state?",
           "answer": [
-            "Lucknow is the capital of Uttar Pradesh."
+            "Uttar Pradesh."
           ]
         }
       ]
@@ -2567,130 +1711,130 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many bones does a grown-up person have?",
+          "section": "Q. Say the answer",
+          "text": "How many bones does a grown-up have?",
           "answer": [
-            "A grown-up person has 206 bones."
+            "206."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many teeth does a grown-up person have?",
+          "section": "Q. Say the answer",
+          "text": "How many teeth does a grown-up have?",
           "answer": [
-            "A grown-up person has 32 teeth."
+            "32."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "How many sense organs do we have?",
           "answer": [
-            "We have five sense organs."
+            "Five."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which sense organ do we see with?",
           "answer": [
-            "We see with our eyes."
+            "Eyes."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which sense organ do we hear with?",
           "answer": [
-            "We hear with our ears."
+            "Ears."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many times does our heart beat in one minute?",
+          "section": "Q. Say the answer",
+          "text": "How many times does heart beat in one minute?",
           "answer": [
-            "Our heart beats about 72 times in one minute."
+            "About 72 times."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which is the biggest bone in our body?",
+          "section": "Q. Say the answer",
+          "text": "Which is the biggest bone?",
           "answer": [
-            "The thigh bone is the biggest bone in our body."
+            "Thigh bone."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Why is our blood red?",
+          "section": "Q. Say the answer",
+          "text": "Why is blood red?",
           "answer": [
-            "Our blood is red because of haemoglobin."
+            "Because of haemoglobin."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How do plants make their food?",
+          "section": "Q. Say the answer",
+          "text": "How do plants make food?",
           "answer": [
-            "Plants make their food in sunlight."
+            "In sunlight."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which gas do plants give us?",
           "answer": [
-            "Plants give us oxygen."
+            "Oxygen."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which gas do plants take in?",
           "answer": [
-            "Plants take in carbon dioxide."
+            "Carbon dioxide."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which is the biggest animal in the world?",
           "answer": [
-            "The blue whale is the biggest animal in the world."
+            "Blue whale."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which is the fastest animal on land?",
           "answer": [
-            "The cheetah is the fastest animal on land."
+            "Cheetah."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which is the biggest bird in the world?",
+          "section": "Q. Say the answer",
+          "text": "Which is the biggest bird?",
           "answer": [
-            "The ostrich is the biggest bird in the world."
+            "Ostrich."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which is the smallest bird in the world?",
+          "section": "Q. Say the answer",
+          "text": "Which is the smallest bird?",
           "answer": [
-            "The hummingbird is the smallest bird in the world."
+            "Hummingbird."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which animal is called the ship of the desert?",
+          "section": "Q. Say the answer",
+          "text": "Which animal is the ship of the desert?",
           "answer": [
-            "The camel is called the ship of the desert."
+            "Camel."
           ]
         }
       ]
@@ -2704,122 +1848,122 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What do we call the Sun and its planets?",
           "answer": [
-            "The Sun and its planets are called the solar system."
+            "Solar system."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many planets are there in our solar system?",
+          "section": "Q. Say the answer",
+          "text": "How many planets are there?",
           "answer": [
-            "There are eight planets in our solar system."
+            "Eight."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which planet is closest to the Sun?",
           "answer": [
-            "Mercury is the closest planet to the Sun."
+            "Mercury."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which is the biggest planet?",
           "answer": [
-            "Jupiter is the biggest planet."
+            "Jupiter."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which is the smallest planet?",
           "answer": [
-            "Mercury is the smallest planet."
+            "Mercury."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which is the hottest and brightest planet?",
           "answer": [
-            "Venus is the hottest and brightest planet."
+            "Venus."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which planet is called the morning star?",
+          "section": "Q. Say the answer",
+          "text": "Which planet is called morning star?",
           "answer": [
-            "Venus is called the morning star."
+            "Venus."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which planet is called the red planet?",
+          "section": "Q. Say the answer",
+          "text": "Which planet is called red planet?",
           "answer": [
-            "Mars is called the red planet."
+            "Mars."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which planet is called the blue planet?",
+          "section": "Q. Say the answer",
+          "text": "Which planet is called blue planet?",
           "answer": [
-            "Earth is called the blue planet."
+            "Earth."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Why is Earth called the blue planet?",
+          "section": "Q. Say the answer",
+          "text": "Why is Earth called blue planet?",
           "answer": [
-            "Earth is called the blue planet because it has lots of water."
+            "Because it has lots of water."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is the Earth's satellite?",
+          "section": "Q. Say the answer",
+          "text": "What is Earth’s satellite?",
           "answer": [
-            "The Moon is the Earth's satellite."
+            "Moon."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "How many continents are there?",
           "answer": [
-            "There are seven continents."
+            "Seven."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "How many oceans are there?",
           "answer": [
-            "There are five oceans."
+            "Five."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which continent do we live in?",
           "answer": [
-            "We live in the continent of Asia."
+            "Asia."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which planet do we live on?",
           "answer": [
-            "We live on the planet Earth."
+            "Earth."
           ]
         }
       ]
@@ -2833,130 +1977,130 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Taj Mahal?",
           "answer": [
-            "The Taj Mahal is in Agra, in Uttar Pradesh."
+            "Agra, Uttar Pradesh."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Red Fort?",
           "answer": [
-            "The Red Fort is in Delhi."
+            "Delhi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Qutub Minar?",
           "answer": [
-            "The Qutub Minar is in Delhi."
+            "Delhi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is India Gate?",
           "answer": [
-            "India Gate is in New Delhi."
+            "New Delhi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Gateway of India?",
           "answer": [
-            "The Gateway of India is in Mumbai, in Maharashtra."
+            "Mumbai, Maharashtra."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Hawa Mahal?",
           "answer": [
-            "The Hawa Mahal is in Jaipur, in Rajasthan."
+            "Jaipur, Rajasthan."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Golden Temple?",
           "answer": [
-            "The Golden Temple is in Amritsar, in Punjab."
+            "Amritsar, Punjab."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Charminar?",
           "answer": [
-            "The Charminar is in Hyderabad, in Telangana."
+            "Hyderabad, Telangana."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where is the Konark Sun Temple?",
           "answer": [
-            "The Konark Sun Temple is in Puri, in Odisha."
+            "Puri, Odisha."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is called the Father of the Nation, or Bapu?",
+          "section": "Q. Say the answer",
+          "text": "Who is called Father of the Nation or Bapu?",
           "answer": [
-            "Mahatma Gandhi is called the Father of the Nation, or Bapu."
+            "Mahatma Gandhi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who is called Chacha Nehru?",
           "answer": [
-            "Pandit Jawaharlal Nehru is called Chacha Nehru."
+            "Pandit Jawaharlal Nehru."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is called the Iron Man of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is called Iron Man of India?",
           "answer": [
-            "Sardar Vallabhbhai Patel is called the Iron Man of India."
+            "Sardar Vallabhbhai Patel."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who is called Netaji?",
           "answer": [
-            "Subhas Chandra Bose is called Netaji."
+            "Subhas Chandra Bose."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is called the Missile Man of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is called Missile Man of India?",
           "answer": [
-            "Doctor A P J Abdul Kalam is called the Missile Man of India."
+            "Dr A P J Abdul Kalam."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is called the Father of our Constitution?",
+          "section": "Q. Say the answer",
+          "text": "Who is called Father of our Constitution?",
           "answer": [
-            "Doctor B R Ambedkar is called the Father of our Constitution."
+            "Dr B R Ambedkar."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is called the Nightingale of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is called Nightingale of India?",
           "answer": [
-            "Lata Mangeshkar is called the Nightingale of India."
+            "Lata Mangeshkar."
           ]
         }
       ]
@@ -2970,114 +2114,114 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players are there in a cricket team?",
+          "section": "Q. Say the answer",
+          "text": "How many players in a cricket team?",
           "answer": [
-            "A cricket team has 11 players."
+            "11."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players are there in a hockey team?",
+          "section": "Q. Say the answer",
+          "text": "How many players in a hockey team?",
           "answer": [
-            "A hockey team has 11 players."
+            "11."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players are there in a football team?",
+          "section": "Q. Say the answer",
+          "text": "How many players in a football team?",
           "answer": [
-            "A football team has 11 players."
+            "11."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players are there in a kho-kho team?",
+          "section": "Q. Say the answer",
+          "text": "How many players in a kho-kho team?",
           "answer": [
-            "A kho-kho team has 9 players."
+            "9."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players are there in a kabaddi team?",
+          "section": "Q. Say the answer",
+          "text": "How many players in a kabaddi team?",
           "answer": [
-            "A kabaddi team has 7 players."
+            "7."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players are there in a volleyball team?",
+          "section": "Q. Say the answer",
+          "text": "How many players in a volleyball team?",
           "answer": [
-            "A volleyball team has 6 players."
+            "6."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players are there in a basketball team?",
+          "section": "Q. Say the answer",
+          "text": "How many players in a basketball team?",
           "answer": [
-            "A basketball team has 5 players."
+            "5."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many players play on each side in chess?",
+          "section": "Q. Say the answer",
+          "text": "How many players on each side in chess?",
           "answer": [
-            "In chess, one player plays on each side."
+            "One."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is called the father of the computer?",
+          "section": "Q. Say the answer",
+          "text": "Who is father of the computer?",
           "answer": [
-            "Charles Babbage is called the father of the computer."
+            "Charles Babbage."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "What is called the brain of the computer?",
+          "section": "Q. Say the answer",
+          "text": "What is the brain of the computer?",
           "answer": [
-            "The CPU is called the brain of the computer."
+            "CPU."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Is a keyboard an input device or an output device?",
+          "section": "Q. Say the answer",
+          "text": "Is keyboard input or output device?",
           "answer": [
-            "A keyboard is an input device."
+            "Input."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Is a printer an input device or an output device?",
+          "section": "Q. Say the answer",
+          "text": "Is printer input or output device?",
           "answer": [
-            "A printer is an output device."
+            "Output."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Is a monitor an input device or an output device?",
+          "section": "Q. Say the answer",
+          "text": "Is monitor input or output device?",
           "answer": [
-            "A monitor is an output device."
+            "Output."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Is a mouse an input device or an output device?",
+          "section": "Q. Say the answer",
+          "text": "Is mouse input or output device?",
           "answer": [
-            "A mouse is an input device."
+            "Input."
           ]
         }
       ]
@@ -3091,130 +2235,130 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many days are there in a year?",
+          "section": "Q. Say the answer",
+          "text": "How many days in a year?",
           "answer": [
-            "There are 365 days in a year."
+            "365."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many days are there in a leap year?",
+          "section": "Q. Say the answer",
+          "text": "How many days in a leap year?",
           "answer": [
-            "There are 366 days in a leap year."
+            "366."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "How many colours are there in a rainbow?",
+          "section": "Q. Say the answer",
+          "text": "How many colours in a rainbow?",
           "answer": [
-            "There are seven colours in a rainbow."
+            "Seven."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "In which direction does the Sun rise?",
           "answer": [
-            "The Sun rises in the east."
+            "East."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which is the longest river in India?",
           "answer": [
-            "The Ganga is the longest river in India."
+            "Ganga."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which is the highest mountain in the world?",
           "answer": [
-            "Mount Everest is the highest mountain in the world."
+            "Mount Everest."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which city is called the Pink City?",
           "answer": [
-            "Jaipur is called the Pink City."
+            "Jaipur."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "When is Teachers' Day?",
+          "section": "Q. Say the answer",
+          "text": "When is Teachers’ Day?",
           "answer": [
-            "Teachers' Day is on the 5th of September."
+            "5 September."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "When is Children's Day?",
+          "section": "Q. Say the answer",
+          "text": "When is Children’s Day?",
           "answer": [
-            "Children's Day is on the 14th of November."
+            "14 November."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "When is World Environment Day?",
           "answer": [
-            "World Environment Day is on the 5th of June."
+            "5 June."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which game is thought of as India's national game?",
+          "section": "Q. Say the answer",
+          "text": "Which game is thought of as India’s national game?",
           "answer": [
-            "Hockey is thought of as India's national game."
+            "Hockey."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Which star is closest to the Earth?",
+          "section": "Q. Say the answer",
+          "text": "Which star is closest to Earth?",
           "answer": [
-            "The Sun is the star closest to the Earth."
+            "Sun."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What cleans our blood?",
           "answer": [
-            "Our kidneys clean our blood."
+            "Kidneys."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Not getting enough vitamin C causes which disease?",
+          "section": "Q. Say the answer",
+          "text": "Not enough vitamin C causes which disease?",
           "answer": [
-            "Not getting enough vitamin C causes scurvy."
+            "Scurvy."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who invented the light bulb?",
           "answer": [
-            "Thomas Alva Edison invented the light bulb."
+            "Thomas Alva Edison."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Which state is called the garden of spices?",
           "answer": [
-            "Kerala is called the garden of spices."
+            "Kerala."
           ]
         }
       ]
@@ -3228,186 +2372,186 @@
       "questions": [
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who is the President of India?",
           "answer": [
-            "Our President is Droupadi Murmu."
+            "Droupadi Murmu."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who is the Vice President of India?",
           "answer": [
-            "Our Vice President is C. P. Radhakrishnan."
+            "C. P. Radhakrishnan."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who is the Prime Minister of India?",
           "answer": [
-            "Our Prime Minister is Narendra Modi."
+            "Narendra Modi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Home Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Home Minister?",
           "answer": [
-            "Our Home Minister is Amit Shah."
+            "Amit Shah."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Defence Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Defence Minister?",
           "answer": [
-            "Our Defence Minister is Rajnath Singh."
+            "Rajnath Singh."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Finance Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Finance Minister?",
           "answer": [
-            "Our Finance Minister is Nirmala Sitharaman."
+            "Nirmala Sitharaman."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the External Affairs Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the External Affairs Minister?",
           "answer": [
-            "Our External Affairs Minister is S. Jaishankar."
+            "S. Jaishankar."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Education Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Education Minister?",
           "answer": [
-            "Our Education Minister is Pralhad Joshi."
+            "Pralhad Joshi."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Railway Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Railway Minister?",
           "answer": [
-            "Our Railway Minister is Ashwini Vaishnaw."
+            "Ashwini Vaishnaw."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Road Transport Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Road Transport Minister?",
           "answer": [
-            "Our Road Transport Minister is Nitin Gadkari."
+            "Nitin Gadkari."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Health Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Health Minister?",
           "answer": [
-            "Our Health Minister is J. P. Nadda."
+            "J. P. Nadda."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
-          "text": "Who is the Agriculture Minister of India?",
+          "section": "Q. Say the answer",
+          "text": "Who is the Agriculture Minister?",
           "answer": [
-            "Our Agriculture Minister is Shivraj Singh Chouhan."
+            "Shivraj Singh Chouhan."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who is the Speaker of the Lok Sabha?",
           "answer": [
-            "The Speaker of the Lok Sabha is Om Birla."
+            "Om Birla."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Who is the Chief Justice of India?",
           "answer": [
-            "The Chief Justice of India is Surya Kant."
+            "Surya Kant."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the President do?",
           "answer": [
-            "The President is the head of our country."
+            "President is the head of our country."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the Vice President do?",
           "answer": [
-            "The Vice President helps the President."
+            "Helps the President."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the Prime Minister do?",
           "answer": [
-            "The Prime Minister leads the government of India."
+            "Leads the government."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the Home Minister do?",
           "answer": [
-            "The Home Minister keeps our country safe from inside."
+            "Keeps our country safe inside."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the Defence Minister do?",
           "answer": [
-            "The Defence Minister looks after the army, the navy and the air force."
+            "Looks after army, navy and air force."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the Finance Minister do?",
           "answer": [
-            "The Finance Minister looks after the money of our country."
+            "Looks after the money of our country."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the External Affairs Minister do?",
           "answer": [
-            "The External Affairs Minister talks with other countries for India."
+            "Talks with other countries."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "What does the Education Minister do?",
           "answer": [
-            "The Education Minister looks after schools and learning."
+            "Looks after schools."
           ]
         },
         {
           "type": "fill",
-          "section": "Q. Answer in a full sentence",
+          "section": "Q. Say the answer",
           "text": "Where does the President live?",
           "answer": [
-            "The President lives in Rashtrapati Bhavan in New Delhi."
+            "Rashtrapati Bhavan in New Delhi."
           ]
         }
       ]

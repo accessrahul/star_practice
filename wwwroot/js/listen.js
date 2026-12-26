@@ -17,6 +17,58 @@
 
     let i = 0, playing = false, timer = null, token = 0, voice = null;
 
+    // ---- answering out loud: Whisper listens and the voice says if the answer is right ----
+    const micBtn = $("[data-mic]"), micStatus = $("[data-mic-status]");
+    const KEY = "sp-voice-answers";
+    let hear = null, voiceOn = false, hearing = null;
+    const RIGHT = ["Yes! That is right!", "Correct! Well done!", "You got it! Super!", "Yes! Very good!"];
+    const WRONG = ["Good try! Listen to the answer.", "Nice try! Here is the answer."];
+    function micText(t) { if (micStatus) micStatus.textContent = t; }
+    function setMic(on) {
+        voiceOn = on;
+        localStorage.setItem(KEY, on ? "on" : "off");
+        if (micBtn) { micBtn.setAttribute("aria-pressed", on ? "true" : "false"); micBtn.textContent = on ? "🎤 Voice answers: ON" : "🎤 Let me answer with my voice"; }
+        root.classList.toggle("voice-on", on);
+        if (!on) { micText("Say the answer out loud. The voice will tell you the answer."); return; }
+        if (hear?.ready()) { micText("Ready! After each question, say your answer. I am listening."); return; }
+        micText("Getting ready to listen… (one time download, about 70 MB)");
+        import("/js/hear.js").then(m => { hear = m; return m.load(pct => micText(`Getting ready to listen… ${pct}%`)); })
+            .then(() => { if (voiceOn) micText("Ready! After each question, say your answer. I am listening."); })
+            .catch(() => { setMic(false); micText("Voice answers could not start on this device. The lesson still works: say the answer out loud."); });
+    }
+    if (micBtn) {
+        if (!navigator.mediaDevices?.getUserMedia || !window.WebAssembly) { micBtn.hidden = true; micText(""); }
+        else {
+            micBtn.addEventListener("click", async () => {
+                if (voiceOn) { setMic(false); return; }
+                setMic(true);
+                const m = hear || await import("/js/hear.js").then(x => (hear = x));
+                if (!(await m.mic())) { setMic(false); micText("Please allow the microphone so I can hear your answer."); }
+            });
+            if (localStorage.getItem(KEY) === "on") setMic(true);
+        }
+    }
+
+    function listenFor(s, done) {
+        const my = token;
+        chip.textContent = "🎤 Say your answer!";
+        stage.classList.add("hearing");
+        const signal = { cancelled: false };
+        hearing = signal;
+        const level = $("[data-level]");
+        hear.listen({ signal, onLevel: v => { if (level) level.style.transform = `scale(${1 + v})`; } })
+            .then(text => {
+                stage.classList.remove("hearing"); hearing = null;
+                if (my !== token) return;
+                if (!text) { done(); return; }
+                const ok = hear.check(text, s.expect, s.say);
+                caption.textContent = `${ok ? "✅" : "🤔"} You said: “${text}”`;
+                const list = ok ? RIGHT : WRONG;
+                say(list[Math.floor(Math.random() * list.length)], () => waitFor(300, done));
+            })
+            .catch(() => { stage.classList.remove("hearing"); hearing = null; if (my === token) done(); });
+    }
+
     function pickVoice() {
         if (!synth) return;
         const vs = synth.getVoices();
@@ -58,6 +110,7 @@
 
     function stop() {
         token++;
+        if (hearing) { hearing.cancelled = true; hearing = null; stage.classList.remove("hearing"); }
         clearTimeout(timer); wait.classList.remove("on");
         if (synth) synth.cancel();
     }
@@ -67,7 +120,9 @@
         if (i >= steps.length) { end(); return; }
         show(i);
         const s = steps[i];
-        say(s.say, () => waitFor(s.pauseMs, () => { i++; run(); }));
+        const next = () => { i++; run(); };
+        if (s.kind === "ask" && s.expect && voiceOn && hear?.ready()) say(s.say, () => listenFor(s, next));
+        else say(s.say, () => waitFor(s.pauseMs, next));
     }
 
     function end() {
@@ -81,7 +136,9 @@
     playBtn.addEventListener("click", () => {
         if (playing) { playing = false; stop(); setBtn(); return; }
         if (i >= steps.length) { i = 0; finish.hidden = true; }
-        playing = true; setBtn(); stop(); run();
+        playing = true; setBtn(); stop();
+        if (voiceOn && hear) hear.mic(); // wake the microphone while the tap still counts
+        run();
     });
     function jump(n) { stop(); i = Math.max(0, Math.min(steps.length - 1, n)); show(i); if (playing) run(); else setBtn(); }
     $("[data-prev]").addEventListener("click", () => jump(i - 1));

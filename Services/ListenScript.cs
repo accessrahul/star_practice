@@ -11,7 +11,8 @@ namespace StarPractice.Web.Services;
 /// <param name="Show">Short caption on screen (may contain emoji).</param>
 /// <param name="Emoji">Big picture shown while this step plays.</param>
 /// <param name="PauseMs">Silence after speaking, so the child can repeat or answer aloud.</param>
-public record ListenStep(string Kind, string Say, string Show, string Emoji, int PauseMs);
+/// <param name="Expect">On a question: the right answer, so a spoken answer can be checked.</param>
+public record ListenStep(string Kind, string Say, string Show, string Emoji, int PauseMs, string? Expect = null);
 
 /// <summary>
 /// Turns a chapter's lesson cards and questions into a "teacher talking" script:
@@ -42,6 +43,7 @@ public static partial class ListenScript
         var lang = chapter.SpeechLang ?? subject.SpeechLang;
         var p = lang.StartsWith("hi", StringComparison.OrdinalIgnoreCase) ? Hi : En;
         var audio = chapter.Lesson?.Audio;
+        if (audio is not null && audio.Script.Count > 0) return FromScript(chapter, audio.Script);
         if (audio is not null && (audio.Facts.Count > 0 || audio.Qa.Count > 0)) return FromAudio(p, chapter, audio);
 
         var steps = new List<ListenStep>();
@@ -130,7 +132,7 @@ public static partial class ListenScript
             var n = 0;
             foreach (var qa in audio.Qa)
             {
-                steps.Add(new("ask", Speakable(qa.Q), qa.Q, "🤔", 5000));
+                steps.Add(new("ask", Speakable(qa.Q), qa.Q, "🤔", 5000, qa.A));
                 steps.Add(new("answer", Speakable(qa.A), "✅ " + qa.A, "✅", 1200));
                 if (++n % 3 == 0) steps.Add(new("praise", p.Praise[(n / 3) % p.Praise.Length], "⭐", "⭐", 300));
             }
@@ -144,6 +146,34 @@ public static partial class ListenScript
         return steps;
     }
 
+    /// <summary>A teacher's own script, spoken line by line exactly as written.</summary>
+    private static List<ListenStep> FromScript(Chapter chapter, List<ScriptLine> script)
+    {
+        var steps = new List<ListenStep>();
+        for (var n = 0; n < script.Count; n++)
+        {
+            var line = script[n];
+            var text = line.Text.Trim();
+            var say = Speakable(text);
+            steps.Add(line.Kind switch
+            {
+                "intro" => new("intro", say, n == 0 ? chapter.Title : "👂🗣️", n == 0 ? chapter.Icon : "🦉", 600),
+                "teach" => new("teach", say, text, Pick(line.Emoji, chapter.Icon), 1200),
+                "quiz" => new("quiz", say, "🎤", "🎯", 800),
+                // the next line is the answer: keep it with the question so a spoken answer can be checked
+                "ask" => new("ask", say, text, "🤔", 5000, n + 1 < script.Count && script[n + 1].Kind == "answer" ? script[n + 1].Text.Trim() : null),
+                "answer" => new("answer", say, "✅ " + text, "✅", 1200),
+                "praise" => new("praise", say, "⭐", "⭐", 300),
+                "recap" => new("recap", say, text, Pick(line.Emoji, "🧠"), 500),
+                "end" => new("end", say, "🌟 🌟 🌟", "🏆", 0),
+                _ => new("teach", say, text, chapter.Icon, 800),
+            });
+        }
+        return steps;
+    }
+
+    private static string Pick(string a, string b) => string.IsNullOrWhiteSpace(a) ? b : a;
+
     private static string Pair(string q, string a) => q.TrimEnd().EndsWith("…") || q.TrimEnd().EndsWith("...") ? $"{q} {a}" : $"{q} — {a}";
 
     /// <summary>Time for a child to say the sentence back: about half a second a word.</summary>
@@ -152,7 +182,7 @@ public static partial class ListenScript
     /// <summary>Removes emoji and symbols the voice would read out ("red apple emoji"), and arrows.</summary>
     public static string Speakable(string s)
     {
-        s = s.Replace("(₹)", "").Replace("₹", "").Replace("→", " — ").Replace("↔", " — ").Replace("➡️", " — ").Replace("…", "...").Replace("✅", "").Replace("❌", "");
+        s = s.Replace("(₹)", "").Replace("₹", "").Replace(" – ", ", ").Replace("→", " — ").Replace("↔", " — ").Replace("➡️", " — ").Replace("…", "...").Replace("✅", "").Replace("❌", "");
         var sb = new StringBuilder();
         var e = StringInfo.GetTextElementEnumerator(s);
         while (e.MoveNext())
