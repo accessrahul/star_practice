@@ -31,7 +31,7 @@
         root.classList.toggle("voice-on", on);
         if (!on) { micText("Say the answer out loud. The voice will tell you the answer."); return; }
         if (hear?.ready()) { micText("Ready! After each question, say your answer. I am listening."); return; }
-        micText("Getting ready to listen… (one time download, about 70 MB)");
+        micText("Getting ready to listen… (one time download, about 100 MB)");
         import("/js/hear.js").then(m => { hear = m; return m.load(pct => micText(`Getting ready to listen… ${pct}%`)); })
             .then(() => { if (voiceOn) micText("Ready! After each question, say your answer. I am listening."); })
             .catch(() => { setMic(false); micText("Voice answers could not start on this device. The lesson still works: say the answer out loud."); });
@@ -48,6 +48,16 @@
             });
             if (localStorage.getItem(KEY) === "on") setMic(true);
         }
+    }
+
+    // open the microphone ~0.7 s before the question ends, so a quick answer is not cut off
+    function warmMic(s) {
+        const my = token;
+        if (!s.audio) { hear.prepare(); return; }
+        player.ontimeupdate = () => {
+            if (my !== token) { player.ontimeupdate = null; return; }
+            if (player.duration && player.duration - player.currentTime < 0.7) { player.ontimeupdate = null; hear.prepare(); }
+        };
     }
 
     function listenFor(s, done) {
@@ -141,7 +151,8 @@
     function stop() {
         token++;
         if (hearing) { hearing.cancelled = true; hearing = null; stage.classList.remove("hearing"); }
-        hear?.release?.();
+        hear?.cancel?.();
+        player.ontimeupdate = null;
         clearTimeout(timer); wait.classList.remove("on");
         if (synth) synth.cancel();
         player.onended = player.onerror = null;
@@ -155,7 +166,10 @@
         const s = steps[i];
         const next = () => { i++; run(); };
         preload(i + 1);
-        if (s.kind === "ask" && s.expect && voiceOn && hear?.ready()) say(s.say, () => listenFor(s, next), s.audio);
+        if (s.kind === "ask" && s.expect && voiceOn && hear?.ready()) {
+            say(s.say, () => listenFor(s, next), s.audio);
+            warmMic(s);
+        }
         else say(s.say, () => waitFor(s.pauseMs, next), s.audio);
     }
 

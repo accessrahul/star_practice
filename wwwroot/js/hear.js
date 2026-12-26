@@ -1,8 +1,9 @@
 // Lets a child answer out loud: records from the microphone, turns speech into text with the
-// Whisper "tiny.en" model running inside the browser (nothing is uploaded), and checks the answer.
-// The model (about 40 MB) and the speech engine (about 27 MB) download once and are then cached.
+// Whisper "base.en" model running inside the browser (nothing is uploaded), and checks the answer.
+// The model (about 75 MB) and the speech engine (about 27 MB) download once and are then cached.
 const BASE = new URL("../lib/whisper/", import.meta.url).href;
-const MODEL = "onnx-community/whisper-tiny.en";
+// "base" understands short answers and children much better than "tiny" (about 75 MB, downloaded once)
+const MODEL = "onnx-community/whisper-base.en";
 
 let asr = null, loading = null, stream = null, ctx = null;
 
@@ -41,6 +42,7 @@ export async function mic() {
         // made while the child's tap is still "fresh", so phones let it run later
         ctx ??= new (window.AudioContext || window.webkitAudioContext)();
         if (ctx.state === "suspended") await ctx.resume();
+        if (!(stream && stream.active)) setSession("play-and-record");
         if (!(stream && stream.active))
             stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } });
         return true;
@@ -50,6 +52,12 @@ export async function mic() {
 /** Turns the microphone off. */
 export function release() {
     if (stream) { stream.getTracks().forEach(t => t.stop()); stream = null; }
+    setSession("playback");
+}
+
+/** iPhone/iPad Safari: "play-and-record" while listening, back to full-volume "playback" afterwards. */
+function setSession(type) {
+    try { if (navigator.audioSession) navigator.audioSession.type = type; } catch { }
 }
 
 /** Whisper wants 16 kHz; microphones give 44.1 or 48 kHz. */
@@ -63,40 +71,119 @@ function to16k(data, rate) {
     return out;
 }
 
+/** A soft "ding" so the child knows it is their turn to speak (it also gives the microphone a moment to start). */
+function ding() {
+    try {
+        const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+        o.frequency.setValueAtTime(880, t); o.frequency.exponentialRampToValueAtTime(1320, t + 0.12);
+        g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.25, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.25);
+        o.connect(g); g.connect(ctx.destination); o.start(t); o.stop(t + 0.3);
+    } catch { /* no ding is fine */ }
+}
+
+/** Whisper wants 16 kHz. Let the browser resample properly (filtering out high sounds first), not by skipping samples. */
+async function resample16k(data, rate) {
+    if (rate === 16000) return data;
+    try {
+        const n = Math.ceil(data.length * 16000 / rate);
+        const off = new OfflineAudioContext(1, n, 16000);
+        const buf = off.createBuffer(1, data.length, rate); buf.copyToChannel(data, 0);
+        const src = off.createBufferSource(); src.buffer = buf; src.connect(off.destination); src.start();
+        return (await off.startRendering()).getChannelData(0);
+    } catch { return to16k(data, rate); }
+}
+
+/** Cuts the silence around the answer and makes a quiet voice (a laptop mic far away) loud enough. */
+function tidy(audio, floor) {
+    const win = 320; // 20 ms at 16 kHz
+    let first = -1, last = -1;
+    for (let k = 0; k + win <= audio.length; k += win) {
+        let sum = 0; for (let j = k; j < k + win; j++) sum += audio[j] * audio[j];
+        if (Math.sqrt(sum / win) > floor) { if (first < 0) first = k; last = k + win; }
+    }
+    if (first < 0) return null;
+    const pad = 4800; // 0.3 s
+    const cut = audio.slice(Math.max(0, first - pad), Math.min(audio.length, last + pad));
+    let peak = 0; for (const v of cut) peak = Math.max(peak, Math.abs(v));
+    if (peak > 0 && peak < 0.5) { const g = Math.min(20, 0.7 / peak); for (let k = 0; k < cut.length; k++) cut[k] *= g; }
+    return cut;
+}
+
+// The microphone is opened just before the question finishes ("prepare"), so an answer that starts straight away
+// is not cut off. Sound from before the question ended is thrown away, except a short moment just before "listen".
+let tap = null; // { src, proc, chunks, levels }
+
+/** Opens the microphone a moment before it is needed. Safe to call more than once. */
+export async function prepare() {
+    if (tap) return true;
+    if (!(await mic())) return false;
+    if (tap) return true;
+    if (ctx.state === "suspended") { try { await ctx.resume(); } catch { } }
+    const src = ctx.createMediaStreamSource(stream);
+    const proc = ctx.createScriptProcessor(2048, 1, 1);
+    const t = { src, proc, chunks: [], levels: [], onChunk: null };
+    proc.onaudioprocess = e => {
+        const d = new Float32Array(e.inputBuffer.getChannelData(0));
+        let sum = 0; for (let k = 0; k < d.length; k++) sum += d[k] * d[k];
+        t.chunks.push(d); t.levels.push(Math.sqrt(sum / d.length));
+        if (!t.onChunk && t.chunks.length > 40) { t.chunks.shift(); t.levels.shift(); } // keep ~2 s while waiting
+        t.onChunk?.();
+    };
+    src.connect(proc); proc.connect(ctx.destination);
+    tap = t;
+    return true;
+}
+
+function closeTap() {
+    if (tap) { try { tap.proc.disconnect(); tap.src.disconnect(); } catch { } tap = null; }
+    release(); // mic off between answers, so phones go back to clear (not phone-call) sound
+}
+
 /**
  * Listens until the child stops talking (or maxMs), then returns what Whisper heard ("" for silence).
- * signal.cancelled = true stops it early.
+ * Works with quiet microphones and with answers that start straight away. signal.cancelled = true stops it early.
  */
-export async function listen({ maxMs = 7000, waitMs = 5000, silenceMs = 1200, onLevel, signal = {} } = {}) {
-    if (!(await mic())) return "";
-    const src = ctx.createMediaStreamSource(stream);
-    const proc = ctx.createScriptProcessor(4096, 1, 1);
-    const chunks = [];
-    let spoke = false, quietSince = performance.now(), start = performance.now(), noise = 0.01;
+export async function listen({ maxMs = 7000, waitMs = 5000, silenceMs = 1100, onLevel, signal = {} } = {}) {
+    if (!(await prepare())) return "";
+    const t = tap, start = performance.now();
+    // keep only the last 0.25 s from before now: the end of the question is not part of the answer
+    const keep = Math.max(1, Math.ceil(0.25 * ctx.sampleRate / 2048));
+    t.chunks = t.chunks.slice(-keep); t.levels = t.levels.slice(-keep);
+    let spoke = false, quietSince = 0;
+    const floor = () => {
+        // room noise = the quietest moments; until we have enough, use a small fixed level
+        if (t.levels.length < 12) return 0.004;
+        const sorted = [...t.levels].sort((x, y) => x - y);
+        return Math.min(0.05, Math.max(0.004, sorted[Math.floor(sorted.length * 0.1)] * 3));
+    };
+    ding();
     await new Promise(resolve => {
-        proc.onaudioprocess = e => {
-            const d = e.inputBuffer.getChannelData(0);
-            chunks.push(new Float32Array(d));
-            let sum = 0; for (let k = 0; k < d.length; k++) sum += d[k] * d[k];
-            const rms = Math.sqrt(sum / d.length), now = performance.now();
-            if (!spoke && now - start < 400) noise = Math.max(noise, rms); // room noise in the first moment
-            const loud = rms > Math.max(0.02, noise * 2.5);
-            onLevel?.(Math.min(1, rms * 12));
-            if (loud) { spoke = true; quietSince = now; }
-            const done = signal.cancelled || now - start > maxMs || (!spoke && now - start > waitMs) || (spoke && now - quietSince > silenceMs);
-            if (done) resolve();
+        const check = () => {
+            const rms = t.levels[t.levels.length - 1] || 0, now = performance.now();
+            onLevel?.(Math.min(1, rms * 25));
+            if (rms > floor()) { spoke = true; quietSince = now; }
+            if (signal.cancelled || now - start > maxMs || (!spoke && now - start > waitMs) || (spoke && now - quietSince > silenceMs)) {
+                t.onChunk = null; resolve();
+            }
         };
-        src.connect(proc); proc.connect(ctx.destination);
+        t.onChunk = check;
     });
-    proc.disconnect(); src.disconnect();
-    release(); // mic off between answers, so phones go back to clear (not phone-call) sound
+    const chunks = t.chunks, lim = floor(), rate = ctx.sampleRate;
+    if (window.__hearDebug) console.log("DBG spoke", spoke, "chunks", chunks.length, "rate", rate, "floor", lim.toFixed(4), "max", Math.max(...t.levels).toFixed(4), "ms", Math.round(performance.now() - start));
+    closeTap();
     if (!spoke || signal.cancelled || !asr) return "";
-    const n = chunks.reduce((a, c) => a + c.length, 0), audio = new Float32Array(n);
-    let o = 0; for (const c of chunks) { audio.set(c, o); o += c.length; }
-    const out = await asr(to16k(audio, ctx.sampleRate));
+    const n = chunks.reduce((a, c) => a + c.length, 0), raw = new Float32Array(n);
+    let o = 0; for (const c of chunks) { raw.set(c, o); o += c.length; }
+    const clip = tidy(await resample16k(raw, rate), lim);
+    if (!clip) return "";
+    const out = await asr(clip);
+    if (window.__hearDebug) console.log("DBG clip", (clip.length / 16000).toFixed(2), "s text", JSON.stringify(out?.text));
     const text = (out?.text || "").replace(/\[[^\]]*\]|\([^)]*\)/g, " ").trim();
-    return /^(you|thank you\.?|thanks for watching!?)$/i.test(text) ? "" : text;
+    return /^(you|thank you\.?|thanks for watching!?|bye\.?)$/i.test(text) ? "" : text;
 }
+
+/** Stops listening early (lesson paused or skipped). */
+export function cancel() { closeTap(); }
 
 // ---------- checking the answer: kind to small children, unsure speech and Indian names ----------
 
@@ -142,7 +229,8 @@ function nearName(a, b) {
     if (near(a, b)) return true;
     if (/^\d+$/.test(a) || /^\d+$/.test(b) || b.length < 4) return false;
     const sa = sound(a), sb = sound(b);
-    if (a[0] !== b[0] || sb.length < 2 || dist(sa, sb) > (sb.length >= 4 ? 1 : 0)) return false;
+    const vowel = c => "aeiou".includes(c);
+    if ((a[0] !== b[0] && !(vowel(a[0]) && vowel(b[0]))) || sb.length < 2 || dist(sa, sb) > (sb.length >= 4 ? 1 : 0)) return false;
     // and not too different as written: "Dada" is not "Dadi", "Tiger" is not "Tagore"
     if (b.length <= 5 && a[a.length - 1] !== b[b.length - 1]) return false;
     return dist(a, b) <= Math.ceil(b.length * 0.3);
@@ -176,7 +264,8 @@ export function check(heard, expected, question = "") {
     }
     // capitalised words in the answer are names: match them by sound too
     const names = new Set(words((expected.match(/\b[A-Z][a-z]+/g) || []).join(" ")));
-    const got = k => said.some(s => (names.has(k) ? nearName : near)(s, k));
+    // other words: also accept a word that sounds the same ("airs" for "ears"), as small children and the model both slip
+    const got = k => said.some(s => (names.has(k) || k.length >= 4 ? nearName : near)(s, k));
     // numbers must all be right ("5 June" is not "5 September")
     const nums = key.filter(k => /^\d+$/.test(k)), rest = key.filter(k => !/^\d+$/.test(k));
     if (!nums.every(got)) return false;
